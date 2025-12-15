@@ -1,0 +1,3247 @@
+
+
+SALIENT FEATURES OF THE DEPARTMENT
+HISTORY OF THE DEPARTMENT
+Programme
+Academic Year
+Duration
+Sanction Intake
+B.E (CSE)	
+1997-98
+4 Yrs
+40
+1998-99
+4 Yrs
+60
+2007-08
+4 Yrs
+120
+M.E (CSE)	
+2011-12
+2 Yrs
+18
+2012-13
+2 Yrs
+24
+
+ABOUT THE DEPARTMENT
+General
+The Computer Science and Engineering Department was established in the year 1997 and is four times accredited by NBA, New Delhi.
+The department is a recognized Research Centre under Anna University, Chennai. M.E (CSE) Programme was started since Academic year 2010-11.
+Experienced faculty members transform their expertise through state of art facilities available in the department.
+The department focuses not only on academic excellence but also motivates the students towards skill enhancement in recent technological advancements.
+The department has good rapport with industry and motivates the stakeholders to contribute effectively through innovative research, curriculum design etc.
+Each batch of students secure more number of placements offers in the premier organizations.
+Facilities in the department
+The department has competent and experienced faculty members catering to the needs of the students.
+The department has 6 doctorates, 2 recognized research supervisors and 6 faculty members pursuing Ph.D.
+The faculty members are well trained to bridge the industry academia gap.
+The department has 5 well equipped laboratories providing skill enhancement to the students and faculty member. The laboratories used exclusively for student academic skill development are Programming and Data Structures Laboratory, Advanced Computing Laboratory, Software Development and Simulation Laboratory, Project Laboratory.
+The department also has an exclusive Research Laboratory catering to the research and consultancy needs of the faculty members and students.
+The department has an extensive well stocked library, exclusive seminar hall for the conduct of technical events, Research Reading Hall for research scholars of the research centre.
+All the classrooms are well equipped with smart teaching aids.
+
+AICTE APPROVAL DETAILS
+Year
+Intake
+AICTE Approval Reference
+UG
+PG
+2011 – 2012
+120
+18
+F. No. Southern / 1- 400215781/ 2011 / EOA dated 01.09.2011
+2012 – 2013
+120
+24
+F. No. Southern / 1- 687512981 / 2012 / EOA  dated 10.05.2012
+2013 – 2014
+120
+24
+F. No. Southern / 1-1347904424/2013/  EOA/ Corrigendum-1 dated 14.06.2013
+2014 – 2015
+120
+24
+F. No. Southern /1-2016364919/2014/EOA dated 04.06.2014
+2015 – 2016
+120
+24
+F. No. Southern /1-2449955961/2015/EOA dated 07.04.2015
+2016 – 2017
+120
+24
+F. No. Southern /1- 2810916802/2016/EOA dated 25-04-2016
+2017 – 2018
+120
+24
+F. No. Southern /1-1-3328278462/2017/EOA dated 30-03-2017
+2018 – 2019
+120
+24
+F. No. Southern /1-3516199641/2018/EOA dated 04-04-2018
+2019 – 2020
+120
+24
+F. No. Southern / 1- 4262069482/ 2019 / EOA dated 10.04.2019
+2020 - 2021
+120
+-
+F. No. Southern/1-7007371204/2020/EOA dated 15.06.2020
+2021 - 2022
+120
+-
+F. No. Southern/1-9319097910/2021/EOA dated 14.07.2021
+2022 - 2023
+120
+-
+F.No. Southern/1-109759620641/EOA dated 07.07.2022
+
+ANNA UNIVERSITY AFFILIATION DETAILS
+
+PROVISIONAL AFFILIATION
+Year
+Intake
+Anna University Provisional Affiliation Reference
+UG
+PG
+2011 – 2012
+120
+18
+Lr. No: AUTMDU/REG/AFF/2011-07/1529 dated 25.08.2011
+2012 – 2013
+120
+24
+Lr. No.02/AFFLN/CAI/AU/MDU/2012-13/9106 dated 10.05.2013
+2013 – 2014
+120
+24
+Lr. No.02/AFFLN/CAI/AU/MDU/2013-14/9106 dated 15.05.2013
+2014 – 2015
+NA
+24
+Lr. No.02/AFFLN/CAI/AU/MDU/2014-15/9106 dated 23.06.2014
+2015 - 2016
+NA
+24
+Lr. No.02/AFFLN/CAI/AU/MDU/2015-16/9106 dated 12.05.2015
+2016 - 2017
+NA
+24
+Lr. No.02/AFFLN/CAI/MDU/AU/2016-17/9106 dated 12.05.2016
+2017 - 2018
+NA
+24
+Lr. No.02/AFFLN/CAI/MDU/AU/2017-18/9106 dated 15.05.2017
+2018 - 2019
+NA
+24
+Lr. No.02/AFFLN/CAI/MDU/AU/2018-19/9106 dated 15.05.2018
+2019 - 2020
+NA
+24
+Lr. No.02/AFFLN/CAI/MDU/AU/2019-20/9106 dated 15.05.2019
+
+PERMANENT AFFILIATION
+Year from which permanent affiliation sanctioned by AU
+Programme
+Sanctioned Intake
+Anna University Permanent  Affiliation Reference
+2013 – 2014
+B.E (CSE)
+120
+Lr. No.087/CAI/Permanent Affln./2013-14 dated 21.04.2014
+
+ACCREDITATION DETAILS
+Accreditation
+Years / period
+NBA Approval Reference
+First Accreditation	3 Years / W.E.F. 04.05.2007	F. No. NBA/ACCR-242/2003 Dated 22-05-2007
+Second Accreditation	2 Years / W.E.F. 05.08.2013	F.No.33-01/2010-NBA,dated 14th Aug.2013
+Third Accreditation	3 Years / W.E.F. 01.02.2017	F.No.33-01/2010-NBA,dated  04th Feb.2017
+Fourth Accreditation	3 Years / W.E.F. Feb 2019 to 30.06.22	F.No.33-01/2010-NBA,dated 22nd Mar.2019
+
+RESEARCH CENTRE RECOGNITION BY ANNA UNIVERSITY, CHENNAI
+Department Centre Reference Number
+Period
+Years
+Approval Reference
+4490406	With Effect From 17.02.2015	3 Years	Lr.No.904/IR/CSE/ARI dated 17.02.2015
+4490406	With Effect From 26.10.2017	3 years	Lr.No. 4904/IR/CSE/AR2 dated 26.10.2017
+4590406	With Effect From 27.02.2023	3 years	Lr.No.5904/IR/CSE/AR2 dated 27.02.2023
+
+DETAILS OF RECOGNIZED SUPERVISORS BY CENTRE FOR RESEARCH, ANNA UNIVERSITY
+Name of the Supervisor
+Reference Number
+Faculty
+Approval Reference
+Dr.S.Miruna Joe Amali	
+2340195
+Information and Communication Engineering.	Lr. No: SUPR/23rd  RB/DB  dated 08.05.2014
+Dr.R.Lakshmi	
+3540023
+Information and Communication Engineering.	Lr. No: SUPR/34th / AR2,  dated 30.01.2020
+
+STUDENT ADMISSION DETAILS
+B.E (CSE) PROGRAM
+DESCRIPTION
+ACADEMIC YEAR
+2022-2023
+2021-2022
+2020-2021
+2019-2020
+2018-2019
+2017-2018
+2016-2017
+2015-2016
+2014-2015
+2013-2014
+Sanctioned intake of the program	
+120
+120
+120
+120
+120
+120
+120
+120
+120
+120
+Total number of students admitted in first year	
+119
+119
+111
+102
+99
+93
+115
+100
+103
+95
+No. of students admitted in 2nd year via lateral entry	
+-
+13
+11
+1
+3
+1
+3
+3
+8
+13
+Separate division students, if applicable	
+-
+-
+-
+-
+2
+1
+1
+0
+-
+-
+Total number of students admitted in the B.E (CSE) Program	
+119
+132
+122
+103
+104
+95
+119
+103
+111
+108
+
+M.E (CSE) PROGRAM
+DESCRIPTION	
+ACADEMIC YEAR
+2019-2020
+2017-2018
+2016-2017
+2015-2016
+2014-2015
+2013-2014
+2012-2013
+Sanctioned intake of the program	
+24
+24
+24
+24
+24
+24
+24
+Total no. of students admitted in first year	
+1
+3
+5
+9
+18
+21
+24
+
+
+DESCRIPTION	Academic Year	Student Count
+Total number of students admitted in first year	2025 - 2026	120
+Total number of students admitted in first year	2024 - 2025	120
+Number of students admitted in 2nd year via lateral entry	2024 - 2025	6
+Total number of students admitted in first year	2023 - 2024	115
+Number of students admitted in 2nd year via lateral entry	2023 - 2024	8
+Total number of students admitted in first year	2022 - 2023	119
+Number of students admitted in 2nd year via lateral entry	2022 - 2023	3
+Total number of students admitted in first year	2021 - 2022	114
+Number of students admitted in 2nd year via lateral entry	2021 - 2022	13
+Total number of students admitted in first year	2020 - 2021	111
+Number of students admitted in 2nd year via lateral entry	2020 - 2021	10
+Total number of students admitted in first year	2019 - 2020	102
+Number of students admitted in 2nd year via lateral entry	2019 - 2020	1
+Total number of students admitted in first year	2018 - 2019	98
+Number of students admitted in 2nd year via lateral entry	2018 - 2019	5
+Total number of students admitted in first year	2017 - 2018	94
+Number of students admitted in 2nd year via lateral entry	2017 - 2018	1
+Total number of students admitted in first year	2016 - 2017	115
+Number of students admitted in 2nd year via lateral entry	2016 - 2017	3
+Total number of students admitted in first year	2015 - 2016	100
+Number of students admitted in 2nd year via lateral entry	2015 - 2016	3
+Total number of students admitted in first year	2014 - 2015	102
+Number of students admitted in 2nd year via lateral entry	2014 - 2015	8
+Total number of students admitted in first year	2013 - 2014	95
+Number of students admitted in 2nd year via lateral entry	2013 - 2014	13
+
+
+
+
+B.E Course Outcome(CO) I- VIII semester subjects(R2020). click here...
+
+
+B.E. Course Outcome(CO) for I-VIII Semester Subjects(R2013). Click here...
+
+B.E. Course Outcome(CO) for I-VIII Semester Subjects(R2017). Click here...
+
+VISION
+To evolve in the field of Computer Science & Engineering through sustainable technical education with innovative research and to foster competent professionals to serve and lead the society.
+MISSION
+• Imparting demand based proficient education through quality teaching – learning process in tune with the interdisciplinary needs of global work environment.
+• Inculcating the attitude of continuous learning through industry institution interaction, consultancy and research activities.
+• Cultivating professionalism, ethics and integrity of character for positive contributions to society.
+
+
+Program Educational Objectives(PEO's)
+PEO I	Contribute effectively to the society by applying principles of Computer Science and Engineering for analyzing the real world problems to produce optimal and sustainable technical solutions.
+PEO II	Sustain as good professionals by pursuing career / advanced studies and practice innovation in emerging technologies and current trends through lifelong learning.
+PEO III	Build professionalism, team work, effective communication, ethical values and leadership qualities.
+
+Program Specific Outcomes (PSOs)
+PSO1	Ability to apply good analytical, design and implementation skills to formulate and solve scientific and business applications pertaining to Algorithms, Computer Systems, Networks, Security, Data Analytics and Artificial Intelligence.
+PSO2	Ability to update knowledge continuously in various domains like Virtualization, Mobile Application Development, Data Visualization, Machine Learning and Technologies like Storage, Computing, Communication to meet the industry requirements.
+
+CSE DEPARTMENT PROGRAM OUTCOMES
+
+COMPUTER SCIENCE AND ENGINEERING GRADUATES ARE ABLE TO:
+
+PO1:Engineering knowledge: Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialization to the solution of complex engineering problems.
+
+PO2:Problem analysis:Identify, formulate, research literature, and analyze complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.
+
+PO3:Design/development of solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for the public health and safety, and the cultural, societal, and environmental considerations.
+
+PO4:Conduct investigations of complex problems: Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.
+
+PO5:Modern tool usage: Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modeling to complex engineering activities with an understanding of the limitations.
+
+PO6:The engineer and society: Apply reasoning informed by the contextual knowledge to assess societal, health, safety, legal and cultural issues and the consequent responsibilities relevant to the professional engineering practice.
+
+PO7:Environment and sustainability:Understand the impact of the professional engineering solutions in societal and environmental contexts, and demonstrate the knowledge of, and need for sustainable development.
+
+PO8:Ethics: Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice.
+
+PO9:Individual and team work: Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings.
+
+PO10:Communication:Communicate effectively on complex engineering activities with the engineering community and with society at large, such as, being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions.
+
+PO11:Project management and finance:Demonstrate knowledge and understanding of the engineering and management principles and apply these to one’s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments.
+
+PO12:Life-long learning:Recognize the need for, and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change.
+
+
+
+B.E. (Computer Science and Engineering)
+B.E. REGULATIONS R2017
+B.E. REGULATIONS R2013
+B.E. REGULATIONS R2008
+B.E. CSE. ENGG. CURRICULAM & SYLLABUS R2020
+B.E. CSE. ENGG. CURRICULAM & SYLLABUS R2013
+B.E. CSE. ENGG. CURRICULAM & SYLLABUS R2008
+
+M.E. (Computer Science and Engineering)
+M.E. REGULATIONS R2017
+M.E. REGULATIONS R2013
+M.E.(Part Time) REGULATIONS R2013
+M.E. CSE. ENGG. CURRICULAM & SYLLABUS R2009(1st Sem)
+M.E. CSE. ENGG. CURRICULAM & SYLLABUS R2009(2nd - 4th Sem)
+M.E.(Part Time) CSE. ENGG. CURRICULAM & SYLLABUS R2009(1st & 4th Sem)
+
+
+
+Sl.No.	Name	Designation	Qualification	Date of Joining	Exp. (Y.M)	
+1	DR. S. MIRUNA JOE AMALI
+[10409003]
+	Professor & Head	B.E.(CSE), M.E.(CSE), PH.D.(CSE)	10-04-2013	18.1	
+2	DR. R. KARTHICK
+[10410012]
+	Professor	B.E.(ECE), M.E. (COMM.SYSTEM), PH.D.	16-08-2022	13.2	
+3	DR. A. ASKARUNISA
+[10410013]
+	Professor	B.E. (CSE), M.E. (SOFTWARE ENGG.), PH.D.	16-06-2025	30.4	
+4	PRAVIN KUMAR D
+[10420008]
+	Associate Professor 1	B.E.(ECE).,M.E.(DIG.COMMN.&N/W ENGG),M.B.A.,(PH.D)	10-08-2005	20.2	
+5	DR. S.SUBASHINI
+[10420014]
+	Associate Professor 1	B.E.(CSE), M.E.(CSE), PH.D.	15-11-2021	18.10	
+6	KARPAGAM V
+[10420019]
+	Associate Professor 1	B.E.(CSE), M.E. (CSE), (PH.D)	08-08-2008	18.9	
+7	VENKATA LAKSHMI S
+[10420020]
+	Associate Professor 1	B.E.(CSE), M.E.(CSE)	29-06-2015	12.10	
+8	RAJESWARI G
+[10435056]
+	Assistant Professor 2	B.E.(CSE), M.TECH.(CSE)	19-06-2013	17.3	
+9	SANGAMITHRA S
+[10435063]
+	Assistant Professor 2	B.E.(CSE), M.E. (CSE)	09-04-2021	4.6	
+10	ARUL SELVAN M
+[10435067]
+	Assistant Professor 2	B.E. (CSE), M.E.CSE. (WSN)	03-01-2022	6.8	
+11	YOHESWARI S
+[10435069]
+	Assistant Professor 2	B.E. (CSE), M.E. (CSE)	11-04-2022	4.6	
+12	VANITHA MANI K
+[10435071]
+	Assistant Professor 2	B.E.(CSE), M.E.(CSE)	11-08-2022	14.2	
+13	USHA RANI K
+[10435072]
+	Assistant Professor 2	B.E. (CSE), M.E. (CSE)	16-08-2022	20.4	
+14	SASIKALA M
+[10435073]
+	Assistant Professor 2	B.E. (CSE), M.E. (CSE)	20-09-2023	11.10	
+15	ALAGAR A
+[10435076]
+	Assistant Professor 2	B.E.(CSE), M.E.(CSE)	02-09-2024	14.8	
+16	NIVETHITHA R
+[10435077]
+	Assistant Professor 2	B.E.(ECE), M.E.(COMMN.SYST), (PH.D.)	04-10-2024	8.6	
+17	NAZMUNISHA N
+[10435078]
+	Assistant Professor 2	B.E.(ECE), M.E. (COMMN.SYS.) (PH.D.)	02-12-2024	0.10	
+18	AKILESHWARI A
+[10435079]
+	Assistant Professor 2	B.E.(CSE)., M.E.(CSE).,	10-02-2025	0.8	
+19	SINDHIYA R
+[10435080]
+	Assistant Professor 2	B.TECH. (I.T.)., M.E. (CSE)	23-06-2025	0.10	
+20	NITHYA M
+[10435081]
+	Assistant Professor 2	B.E.(CSE)., M.E.(CSE)., (PH.D.).,	04-07-2025	2.6	
+21	KARTHIGA DEVI R
+[10435082]
+	Assistant Professor 2	B.E.(ECE), M.E. (VLSI DESIGN)	10-07-2025	0.3	
+22	SUGANTHI SHYAM S
+[10435083]
+	Assistant Professor 2	A.M.I.E.(ECE), M.TECH. (DIGITAL COMMN.)	21-07-2025	7.6	
+23	MUTHEESWARI K
+[10435084]
+	Assistant Professor 2	B.E.(CSE), M.E.(CSE)	11-08-2025	0.2	
+24	SUNITHA S
+[10435085]
+	Assistant Professor 2	B.TECH (I.T.), M.E.(CSE)	01-09-2025	0.6	
+Supporting Faculty
+Sl.No.	Name	Designation	Qualification	Date of Joining	Exp. (Years)	
+1	SIVAKUMAR K N D
+[20419003]
+	Senior Lab Instructor	B.SC (PHYSICS), M.SC (COMP.SCIENCE), PBDIT	01-03-2024	29.10	
+2	GANESAMOORTHY P K
+[20426005]
+	Lab Instructor	B.SC.(MATHS), PGDCS, DPCS, DHT	09-04-2007	27.0	
+3	VASUMATHI K S
+[20426008]
+	Lab Instructor	B.SC (COMP.SCI.), M.C.A.	11-04-2011	16.11	
+4	NIRMALA T S
+[20445015]
+	Lab Assistant	B.C.A.,	01-11-2007	32.7	
+
+
+
+Reg.No.	Name	Quota	Sex	Community	Cut of Mark	State	Parent Yearly Income
+286262	ABINAYA K	GOVT SEAT CATEGORY - I ACTD	F	BC	188.50	TAMILNADU	70000.00
+261337	KEERTHIGA K S	GOVT SEAT CATEGORY - I ACTD	F	BC	185.50	MADURAI	180000.00
+322582	SHOBIKA S A	GOVT SEAT CATEGORY - I ACTD	F	BC	185.50	TAMILNADU	400000.00
+369193	NITHYA U	GOVT SEAT CATEGORY - I ACTD	F	OC	182.00	TAMILNADU	180000.00
+224449	MADESH M	GOVT SEAT CATEGORY - I ACTD	M	BC	178.50	MADURAI	96000.00
+272789	KISHORE KUMAR V G	GOVT SEAT CATEGORY - I ACTD	M	BC	178.50	TAMILNADU	72000.00
+339834	RAMESH M S	GOVT SEAT CATEGORY - I ACTD	M	BC	178.00	TAMILNADU	 
+239603	ARINII M K	GOVT SEAT CATEGORY - I ACTD	F	BC	177.50	TAMILNADU	96000.00
+226723	DHIVYA S	GOVT SEAT CATEGORY - I ACTD	F	BC	177.50	TAMILNADU	96000.00
+209763	THIRAVIDAN P M	GOVT SEAT CATEGORY - I ACTD	M	BC	175.50	TAMILNADU	100000.00
+274444	ISWARYA A	GOVT SEAT CATEGORY - I ACTD	F	BC	174.00	MADURAI	72000.00
+217830	ASOKA INDRAJITH A K	GOVT SEAT CATEGORY - I ACTD	M	BC	174.00	TAMILNADU	450000.00
+218047	MOHAMMED ABUTHAHIR U	GOVT SEAT CATEGORY - I ACTD	M	BCM	174.00	TAMILNADU	72000.00
+276402	RESHMAA S	GOVT SEAT CATEGORY - I ACTD	F	BC	173.50	TAMILNADU	72000.00
+209322	KARTHIKEYAN T B	GOVT SEAT CATEGORY - I ACTD	M	BC	173.00	TAMILNADU	72000.00
+270258	DHARSHINI K	GOVT SEAT CATEGORY - I ACTD	F	BC	171.00	MADURAI	72000.00
+358331	UDHAYARANI K S	GOVT SEAT CATEGORY - I ACTD	F	BC	171.00	TAMILNADU	72000.00
+291408	RANGANAYAGI T T R	GOVT SEAT CATEGORY - I ACTD	F	BC	171.00	TAMILNADU	 
+275451	DHARSHINI T K	GOVT SEAT CATEGORY - I ACTD	F	BC	170.50	TAMILNADU	84000.00
+284205	SRIDHARSHAN J	GOVT SEAT CATEGORY - I ACTD	M	BC	170.50	MADURAI	 
+370580	MADHU PRIYAA S	GOVT SEAT CATEGORY - I ACTD	F	BC	170.00	MADURAI	120000.00
+224937	SANTHOSH S	GOVT SEAT CATEGORY - I ACTD	M	MBC	169.50	TAMILNADU	70000.00
+271985	KEERTHIKA P	GOVT SEAT CATEGORY - I ACTD	F	BC	169.50	TAMILNADU	60000.00
+301337	PRAMILA A	GOVT SEAT CATEGORY - I ACTD	F	MBC	169.00	TAMILNADU	84000.00
+208504	ANANTH M	GOVT SEAT CATEGORY - I ACTD	M	BC	169.00	TAMILNADU	72000.00
+299010	ASHQAR A	GOVT SEAT CATEGORY - I ACTD	M	BCM	168.50	MADURAI	 
+439689	VAISHALI K S	MINORITY SEAT ACTD CATEGORY III	F	BC	168.50	TAMILNADU	600000.00
+249040	AKASH A	GOVT SEAT CATEGORY - I ACTD	M	BC	168.00	TAMILNADU	400000.00
+338911	VISWESHKISHAN V	GOVT SEAT CATEGORY - I ACTD	M	BC	167.00	MADURAI	800000.00
+231937	YOGESHWARI N O	GOVT SCHOOL STUDENTS ACTD	F	BC	167.00	TAMILNADU	72000.00
+232509	ISWARYA A	GOVT SEAT CATEGORY - I ACTD	F	DNC	166.50	MADURAI	650000.00
+338463	YOGASRI J	GOVT SEAT CATEGORY - I ACTD	F	BC	165.00	TAMILNADU	60000.00
+385576	SRI PRASANNA K L	GOVT SEAT CATEGORY - I ACTD	M	BC	164.50	TAMILNADU	200000.00
+325058	SANTHOSHINI S G	GOVT SEAT CATEGORY - I ACTD	F	BC	164.00	TAMILNADU	72000.00
+245575	JAYASURIYA G	GOVT SEAT CATEGORY - I ACTD	M	BC	164.00	TAMILNADU	72000.00
+255760	PRAVEEN KUMAR A	GOVT SEAT CATEGORY - I ACTD	M	SC	163.00	TAMILNADU	72000.00
+2210329	KRUTHIGA T B	MINORITY SEAT ACTD CATEGORY III	F	BC	161.50	TAMILNADU	200000.00
+339340	NITHILAN K	GOVT SEAT CATEGORY - I ACTD	M	DNC	161.50	TAMILNADU	215000.00
+439692	PAVITHRA R	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	159.50	TAMILNADU	350000.00
+300712	DHANUSHA BHARATHI P	GOVT SEAT CATEGORY - I ACTD	F	DNC	158.50	TAMILNADU	72000.00
+439694	JEYAN K	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	157.70	TAMILNADU	96000.00
+ 	DIVYA T K	MINORITY SEAT ACTD CATEGORY III	F	BC	157.50	TAMILNADU	300000.00
+392382	SANTHOSHINI E	GOVT SEAT CATEGORY - I ACTD	F	DNC	157.50	TAMILNADU	140000.00
+348759	VAIRAJOTHI P	GOVT SCHOOL STUDENTS ACTD	F	BC	157.00	TAMILNADU	84000.00
+439798	AJAAY PRANAV O B	MINORITY SEAT ACTD CATEGORY III	M	BC	157.00	TAMILNADU	 
+302242	HARISH K	GOVT SEAT CATEGORY - I ACTD	M	DNC	156.50	TAMILNADU	100000.00
+439702	SUJITHA P	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	155.50	TAMILNADU	120000.00
+439756	AJAI P K	MINORITY SEAT ACTD CATEGORY III	M	BC	154.50	TAMILNADU	400000.00
+298040	GURUMOORTHI P	GOVT SEAT CATEGORY - I ACTD	M	DNT	154.50	TAMILNADU	240000.00
+ 	SANDHOSINI T S	MINORITY SEAT ACTD CATEGORY III	F	BC	153.50	TAMILNADU	96000.00
+2210067	DHARSHINI T S	MINORITY SEAT ACTD CATEGORY III	F	BC	151.50	TAMILNADU	96000.00
+2210076	SOORIYA S S	MINORITY SEAT ACTD CATEGORY III	M	BC	151.00	TAMILNADU	150000.00
+ 	SWASTHIGA B S	MINORITY SEAT ACTD CATEGORY III	F	BC	149.50	TAMILNADU	300000.00
+439698	JEPHITA JANISH J	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	148.50	TAMILNADU	100000.00
+2210045	VIKASHINI K B	MINORITY SEAT ACTD CATEGORY III	F	BC	148.00	TAMILNADU	500000.00
+ 	AJITA N U	MINORITY SEAT ACTD CATEGORY III	F	BC	147.00	TAMILNADU	 
+ 	SAHANA P S	MINORITY SEAT ACTD CATEGORY III	F	BC	146.50	TAMILNADU	500000.00
+207463	ROOBAVANI P	GOVT SCHOOL STUDENTS ACTD	F	MBC	146.50	TAMILNADU	72000.00
+439755	MURUGESH S	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	145.00	TAMILNADU	200000.00
+439637	ALLWIN JOEL V	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	144.50	TAMILNADU	600000.00
+323905	DHARANI RAJA M	GOVT SEAT CATEGORY - I ACTD	M	SC	144.50	TAMILNADU	72000.00
+2210040	BHARATH J B	MINORITY SEAT ACTD CATEGORY III	M	BC	144.50	TAMILNADU	80000.00
+251843	SWATHI S	GOVT SEAT CATEGORY - I ACTD	F	SC	144.00	TAMILNADU	96000.00
+439661	DANIEL GLADWIN W	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	144.00	TAMILNADU	 
+2210246	NAVEEN RAJ P	MANAGEMENT SEAT ACTD CATEGORY III	M	MBC	143.00	TAMILNADU	150000.00
+2210072	VISHNU R B	MINORITY SEAT ACTD CATEGORY III	M	BC	142.00	TAMILNADU	70000.00
+439636	YAZHINI M	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	141.50	TAMILNADU	120000.00
+2210060	DIVYA DHARSHINI T R	MINORITY SEAT ACTD CATEGORY III	F	BC	141.00	TAMILNADU	360000.00
+2210507	DHANUSH KUMARAN P V Y	MINORITY SEAT ACTD CATEGORY III	M	BC	140.50	TAMILANADU	85000.00
+2210020	SHYLAJA S K M	MINORITY SEAT ACTD CATEGORY III	F	BC	140.50	TAMILNADU	150000.00
+439647	DEEPIKA A	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	140.00	TAMILNADU	140000.00
+2210036	JITHAMANYU BABU M G I	MINORITY SEAT ACTD CATEGORY III	M	BC	139.50	TAMILNADU	150000.00
+326575	SAHADEVI M	GOVT SEAT CATEGORY - I ACTD	F	DNC	139.50	TAMILNADU	48000.00
+2210344	ABINAYA J	MINORITY SEAT ACTD CATEGORY III	F	BC	139.50	TAMILNADU	400000.00
+439641	SHRI LEKHA S	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	139.50	TAMILNADU	200000.00
+439769	KANISHKA M	MANAGEMENT SEAT ACTD CATEGORY III	F	MBC	138.50	TAMILNADU	100000.00
+288781	LAVANYA S	GOVT SCHOOL STUDENTS ACTD	F	BC	137.00	TAMILNADU	200000.00
+439781	ALAGESHWARAN P	MANAGEMENT SEAT ACTD CATEGORY III	M	DNC	137.00	TAMILNADU	200000.00
+ 	SHALINI K S	MINORITY SEAT ACTD CATEGORY III	F	BC	136.00	TAMILNADU	180000.00
+ 	HARISH RAGAVENDRAN K K	MINORITY SEAT ACTD CATEGORY III	M	BC	136.00	TAMILNADU	400000.00
+439533	ANUSIYA S	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	134.50	TAMILNADU	100000.00
+439577	SUNDARA VIGNESH E	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	134.00	TAMILNADU	100000.00
+439581	MANIKAVASAGAM S	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	134.00	TAMILNADU	350000.00
+439560	MOHANA BRINTHA R	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	133.00	TAMILNADU	75000.00
+439795	PADMA K	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	132.50	TAMILNADU	300000.00
+439696	NIVETHA R S	MINORITY SEAT ACTD CATEGORY III	F	BC	128.00	TAMILNADU	300000.00
+2210574	GOKUL NATH T A	MINORITY SEAT ACTD CATEGORY III	M	BC	127.50	TAMILNADU	120000.00
+227179	JERVIN C J	GOVT SEAT CATEGORY - I ACTD	M	BC	127.00	TAMILNADU	275000.00
+ 	AFRIN MEKHANAS A	MANAGEMENT SEAT ACTD CATEGORY III	F	BCM	126.00	TAMILANADU	 
+2210502	SAAI RUBA N B	MINORITY SEAT ACTD CATEGORY III	F	BC	125.00	TAMILNADU	300000.00
+439779	JAISURYA N M	MINORITY SEAT ACTD CATEGORY III	M	BC	124.00	TAMILNADU	300000.00
+439712	PRAVIN R	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	122.00	TAMILNADU	72000.00
+ 	AMRITHA MAHALAKSHMI P G	MINORITY SEAT ACTD CATEGORY III	F	BC	121.50	TAMILNADU	500000.00
+2210002	SARANDEEP P S	MINORITY SEAT ACTD CATEGORY III	M	BC	121.00	TAMILNADU	200000.00
+2210341	SRESHTA SRIDHAR	MINORITY SEAT ACTD CATEGORY III	F	BC	120.50	TAMILNADU	250000.00
+303347	VISHNU PRIYAN S	MANAGEMENT SEAT ACTD CATEGORY III	M	DNC	120.50	TAMILNADU	0.00
+ 	GOKUL M S	MINORITY SEAT ACTD CATEGORY III	M	BC	120.00	TAMILNADU	150000.00
+2210242	LAKKSHITA K P	MINORITY SEAT ACTD CATEGORY III	F	BC	118.00	TAMILNADU	350000.00
+439556	LOKESHWARAN G C	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	117.50	TAMILNADU	120000.00
+2210631	SRIRAM S	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	117.50	TAMILNADU	120000.00
+2210354	VYSYAA V	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	116.50	TAMILNADU	1000000.00
+439553	JOEL LENSON J	MANAGEMENT SEAT ACTD CATEGORY III	M	OC	116.00	TAMILNADU	 
+2210086	NILESH K S J	MINORITY SEAT ACTD CATEGORY III	M	BC	115.00	TAMILNADU	500000.00
+439773	SRI SIVARAMAN M	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	114.00	TAMILNADU	 
+2210515	VISHWARAJ M K	MINORITY SEAT ACTD CATEGORY III	M	BC	113.50	TAMILNADU	 
+439626	KANNAN G	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	111.00	TAMILNADU	500000.00
+439520	ATCHAYA S S	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	110.50	TAMILNADU	150000.00
+2210017	ESWAR M S	MINORITY SEAT ACTD CATEGORY III	M	BC	110.00	TAMILNADU	360000.00
+439582	SANTHOSH RAM S	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	109.50	TAMILNADU	 
+380315	SANTHOSH KUMAR N	GOVT SEAT CATEGORY - I ACTD	M	SC	108.00	TAMILNADU	84000.00
+244590	RAMKUMAR P	GOVT SEAT CATEGORY - I ACTD	M	SC	105.50	TAMILNADU	60000.00
+2210027	NAVYA S R	MINORITY SEAT ACTD CATEGORY III	F	BC	103.50	TAMILNADU	250000.00
+ 	PRIYADHARSHINI T	GOVT SCHOOL STUDENTS ACTD	F	SC	100.00	TAMILNADU	72000.00
+439713	ABISHEK G P	MINORITY SEAT ACTD CATEGORY III	M	BC	97.00	TAMILNADU	72000.00
+439519	JIYAUDEEN N	MANAGEMENT SEAT ACTD CATEGORY III	M	BCM	94.50	TAMILNADU	100000.00
+439570	AYYANAR K	MANAGEMENT SEAT ACTD CATEGORY III	M	DNC	94.50	TAMILNADU	50000.00
+2210370	SANJAY V	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	94.00	TAMILNADU	78000.00
+439583	SHERLIN A	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	93.50	TAMILNADU	150000.00
+ 	PREETHISH M S	MINORITY SEAT ACTD CATEGORY III	M	BC	83.50	TAMILNADU	100000.00
+
+Consultancy
+
+Our department is very keen to have close association with Industry. Our department has strong relationship with Premier industries like Infosys, ICTACT, IBM, Wipro, Keane, TCS, Hexaware, Slash support etc. Based on the relations our department completed the following Industrial projects and consultancy.
+
+"Membership Data Survey" from MADITISSIA
+
+Workshop for IBM The Great mind challenge
+
+INFOSYS campus connect program
+
+Basic computer training for Police personnel
+
+Basic computer training for TNEB, Madurai
+
+Basic computer training SHG(Self Help Group)
+
+Basic Computer Training for Women police Personnel
+
+Awareness on Computer and internet to Madurai National Information Center
+
+Business Process Training o E-Commerce to Employees of Madura Coats.
+
+ACADEMIC YEAR
+TITLE OF THE CONSULTANCY
+INDUSTRIES VISITED
+AMOUNT
+FACULTY INCHARGE(S)
+STATUS
+2015-2016
+Web Site Development and Deployment	Srivaari Skill Development, Madurai	
+INR.10,000
+Dr.R.Alageswaran, Prof./CSE
+Mr. G. Prempaul, AP/CSE	
+Completed
+Design and Development of "RFID Based Product Tracking"	Effikas, MA,   USA	
+INR.85,500
+Dr.R.Alageswaran, Prof./CSE
+Mr.R.Anandha Murugan, AP/CSE	
+Completed
+Business Process Training E-Commerce	Madura Coats	
+INR.10,000
+DR. N. Lakshmi Narasimman
+Mr. J. RajeshKumar, AP/CSE
+Mr.B. Chandran Sekaran AP/CSE
+Mr.R. Anandha Murugan, AP/CSE	
+Completed
+2016-2017
+Design of IoT based Secure and Smart E- Campus (SSE) Using Deep Learning	Advance Research and Development (QC-ARD)	
+INR.2,20,000
+R.Anandha Murugan, AP/CSE	
+Completed
+2017-2018
+Web Site Development and Deployment	Merit Engineering at Madurai.	
+INR.10,000
+G.Prem Paul,  AP /CSE
+P.Velvizhi, AP(Sr.Gr) / CSE	
+Completed
+Web Site Development and Deployment	Madurai Perfect Plastics	
+INR.10,000
+G.Prem paul, AP/CSE
+S.Suresh Raja, ASP/CSE	
+Completed
+2021-2022
+Billing Software	Win Institute ,
+Madurai	
+INR.10,000
+Mrs.N.Gajalakshmi, ASP/CSE
+Mr.J.Sulthan  Alikhan, AP(Sr.Gr)/CSE
+Mrs.S.Gayathri,AP/CSE	
+Completed
+
+
+
+
+Consultancy Projects during 2015-16
+
+Title of the Consultancy
+Name of the organization
+Name(s) of the Students Involved
+Faculty Incharge(s)
+Outcome
+Status
+Web Site Development and Deployment
+Srivaari Skill Development, Madurai
+Arjun R R
+Dilip Kumar K K
+Adithya N J
+Dr.R.Alageswaran,
+Prof./CSE
+Mr. G. Prempaul,
+AP2/CSE
+Students designed the solution for the requirements given using open source software package. Students as a team developed this project.
+
+PO: PO1, PO2, PO3, PO5 and PO11
+  PSO: PSO1 and PSO3	Completed.
+Website URL:
+  http://sparksacademy.in
+Design and Development of "RFID Based Product Tracking"
+Effikas, MA, USA
+Mr.VARUN KUMAR T R
+Mr.SRIVATSHAN  B R
+Mr.VISHNU LAL T J
+III Year CSE
+Dr.R.Alageswaran,
+Prof./CSE
+Mr.ANANDHA MURUGAN R
+AP2/CSE
+Students designed the solution for the real time project  requirements. Students as a team developed this project.
+
+PO:PO1, PO2, PO3, PO5 and PO11
+PSO:PSO1 and PSO3	Completed
+Business Process Training E-Commerce
+Madura Coats
+-
+DR. DR. N. LAKSHMI NARASIMMAN
+Mr. J. RajeshKumar,
+AP2/CSE
+Mr.B. Chandran Sekaran AP2/CSE
+Mr.ANANDHA MURUGAN R,AP2/CSE
+-	Completed
+
+About KRISH
+KRISH is an IT consultancy division of CSE department of KLNCE started in the year academic year 2015-16 and is one of the pioneers in providing IT solutions on various latest platforms. As an IT solutions provider KRISH manages, builds and implements IT environments of business systems critical to success in today's challenging and changing market. Having the faculty experts trained in recent technological advancements and full-fledged IT resources such as High End Servers and High Speed Internet, the team working for KRISH assures that the solutions provided for the industry problems will improve the productivity and efficiency in terms of reduced man power and turn over.
+
+KRISH IT Consultancy provides solutions such as training in latest technologies, development of personal and commercial website (both static and dynamic website), mobile application development, IT infrastructure development and other solutions which help to grow the business and to achieve the target in the industry by step by step strategic planning within the time, budget and quality standards.
+
+
+KRISH IT Solutions
+KRISH IT Solutions
+
+
+Industrial Visits
+In order to inculcate professional practices and ethical approaches among our students our department organizes industrial visit every year. Students get awareness about the processes and practices followed in the industry. The details of Industrial visit organized by CSE 
+Academic year: (2022 - 2023)
+S.No
+Name of the Industry with Venue
+Date
+Student Batch & Year
+Number of Students
+1.
+SNP Dairy Farm, Vadipatti, Tamil Nadu.
+
+14-10-2022
+2020-2024 & III Year
+41
+
+Academic year: (2021 - 2022)
+S.No
+Name of the Industry with Venue
+Date
+Student Batch & Year
+Number of Students
+1.
+Kudankulam nuclear power plant, KudankulamPO,Radhapuram,Tamil Nadu - 627106
+
+26-10-2021
+2020-2024& II year
+40
+2.
+Solar Observatory Museum in Kodaikanal
+
+13-05-22
+2020-2024 & II Year
+97
+3.
+Solar Observatory Museum in Kodaikanal
+
+07-06-22
+2019-2023& III Year
+78
+
+Academic year: (2020 - 2021)
+S.No
+Name of the Industry with Venue
+Date
+Student Batch & Year
+Number of Students
+1
+Invento Robotics	
+05-03-2021
+2020-2024 & I year
+30
+2
+Kudankulam Nuclear Power Plant
+17-03-2021
+2020-2024 & I Year
+40
+
+
+Academic year: (2019 - 2020)
+S.No
+Name of the Industry with Venue
+Date
+Student Batch & Year
+Number of Students
+1
+Kwality Coil Product (Surya nagar), Madurai
+
+01.08.2019
+2019-2023 & I year
+80
+
+Academic year: (2018-2019)
+S.No.
+Name OF THE INDUSTRY WITH VENUE
+Date
+Student batch& year
+Number of students
+1
+ADANI SOLAR
+SYSTEM, Kamudhi
+13-12-18
+2017-2021 & II
+35
+2
+ISRO, Tirunelveli	
+01.03.2019
+2016-2020 & III year
+105
+Academic year: (2017-2018)
+S.No.
+Name OF THE INDUSTRY WITH VENUE
+Date
+Student batch& year
+Number of students
+1
+Mas Solar System, Coimbatore
+
+28.09.17
+2015-2019 & III
+72 
+2
+BSNL, Madurai
+
+29.08.17
+2016-2020 & II
+30
+Academic year: (2016-2017)
+S.No.
+Name OF THE INDUSTRY WITH VENUE
+Date
+Student batch& year
+Number of students
+1
+Doordharshan,Madurai
+
+9.9.16
+2015-2019 & II
+88
+2
+Kudankulam Power Plant
+
+27.03.17
+2014-2018 & III
+82
+Academic year: (2015-2016)
+S.No.
+Name OF THE INDUSTRY WITH VENUE
+Date
+Student batch& year
+Number of students
+1
+BSNL, Tallakulam, Madurai
+21.8.2015
+2014-2018 & II
+66
+Academic year: (2014-2015)
+S.No.	Name OF THE INDUSTRY WITH VENUE	Date	Student batch& year	Number of students
+1
+BSNL, Tallakulam, Madurai
+06.03.2015
+2015-2017 & I
+32
+2
+BSNL, Tallakulam, Madurai
+28.08.2014
+2012-2016 & III
+68
+3
+VIN TECHNOLOGIES
+23.08.2014
+2011-2015 & IV
+118
+
+
+MoU Signed
+
+Academic Year – 2022-2023
+S.No.
+Name of the Company
+MOU Signed
+Renewed Date
+Duration.
+1.
+Infosys – Campus Connect Program	
+24-03-2022
+24-03-2024
+2 years
+2.
+ICTACT	
+22-08-2019
+22-08-2024
+5 Years
+
+Academic Year – 2021-2022
+S.No.
+Name of the Company
+MOU Signed
+Renewed Date
+Duration.
+1.
+Infosys – Campus Connect Program	
+24-03-2022
+24-03-2024
+2 years
+2.
+ICTACT	
+22-08-2019
+22-08-2024
+5 Years
+
+Academic Year – 2020-2021
+S.No.
+Name of the Company
+MOU Signed
+Renewed Date
+Duration.
+1.
+Infosys – Campus Connect Program	
+20-02-2017
+19-02-2019
+2 years
+2.
+Oracle	
+14-08-2018
+10-01-2021
+3 Years
+3.
+ICTACT	
+22-08-2019
+22-08-2024
+5 Years
+
+Academic Year – 2019-2020
+S.No.
+Name of the Company
+MOU Signed
+Renewed Date
+Duration.
+1.
+Infosys – Campus Connect Program	
+20-02-2017
+19-02-2019
+2 years
+2.
+Oracle	
+14-08-2018
+10-01-2021
+3 Years
+3.
+ICTACT	
+22-08-2019
+22-08-2024
+5 Years
+
+Academic Year – 2018-2019
+S.No.
+Name of the Company
+MOU Signed
+Renewed Date
+Duration.
+1.
+Infosys – Campus Connect Program	
+20-02-2017
+19-02-2019
+2 years
+2.
+Red Hat	
+29-05-18
+28-05-19
+1 Year
+3.
+Oracle	
+14-08-2018
+10-01-2021
+3 Years
+4.
+ICTACT	
+15-07-14
+15-07-19
+5 Year
+
+S.No
+Company Name
+Academic year
+List of MOU Activities
+1. 
+Palo  Alto	
+2017-18
+Network Security Certification Course has been conducted to staff and students by using the softwares which is issued by the company.
+2. 
+Oracle
+Academy	
+2017-18
+Free educator professional Development access to its leading software for use in teaching and academics on database design, SQL, and object oriented programming.
+3. 
+ICTACT	
+2017-18
+It has given Centre of Excellence(COE) to our college for conducting the certification courses based on industrial needs.
+4. 
+Vmware
+Academic Alliance	
+2017-18
+Certification Course like Big data and Cloud Infrastructure
+5. 
+EMC2 Academic Alliance	
+2017-18
+Certification Course like Big data and Cloud Infrastructure
+6. 
+Infosys 2017-18	
+2017-18
+Infosys Campus connect program for the betterment of the faculty and students was evolved, by providing them with high calibre knowledge.
+
+S. No.
+Company Name
+Academic Year
+MoU Activities
+1.
+Infosys Campus Connect
+2009 -2010
+Infosys Foundation Program
+2.
+IBM
+2011-2012
+DB2/RAD/TDS/LOTUS/WID Certifications
+3.
+HP
+2013-2014
+HP Accredited Technical Associate (ATA)Certification Courses
+4.
+ICTACT
+2014-2015
+Industry and Institute interactions & International Certification Course s
+5.
+Oracle
+2015-2016
+Oracle Academy
+6.
+EMC2 Academic Alliance
+2016-2017
+Certification Course like Big data and Cloud Infrastructure
+
+
+In plant training
+ ACADEMIC YEAR ( 2017-2018 )
+1
+B.LAKSHMI PRIYA	HP INPLANT TRAINING	
+5 DAYS
+2.7.17-6.7.17
+HP ,CHENNAI
+2
+T.K.SAIESWARI
+3
+V.LOSHNI
+4
+P.INFANTA PRISHIKA
+5
+K.B.AMRUTHA
+6
+T.P.PAVITHRA	ZEALSOFT TECHNOLOGY INPLANT TRAINING	
+5 DAYS
+12.12.17-16.12.2017
+ZEALSOFT TECHNOLOGY SOLUTIONS,
+7
+I.RAESHMI
+8
+N.J.Deepikashree	RENINFO
+INPLANT TRAINING	
+3 days
+30.11.17-2.11.17
+RENINFO, CHENNAI
+9
+J.P.BhanyaMaanasha
+10
+K.B.AjeyChandhan
+11
+P.Abinaya	PHOENIX SOFTECH
+INPLANT TRAINING	
+15 days
+5.6.17-20.6.17
+PHOENIX SOFTECH,CHENNAI
+12
+S.Aishwaryadevi
+13
+K.Gowsalya
+14
+K.AnuKeerthana
+15
+K.AnuKeerthana	UNIQ TECHNOLOGIES
+INPLANT TRAINING	
+2 days
+7.1.17-8.1.17
+UNIQ TECHNOLOGIES,CHENNAI
+16
+K.S.Indhira
+17
+S.Jamuna
+18
+K.Deepika
+19
+A.J.Abirami
+20
+S.Karthiga
+21
+P.Abinaya
+
+ACADEMIC YEAR ( 2016-2017 )
+1
+S.LAKSHMI PRIYA	HCL TECHNOLOGIES INPLANT TRAINING	
+5 DAYS
+21.1.16-25.1.16
+HCL TECHNOLOGIES,CHENNAI
+2
+K.MANSHA
+3
+D. MAYURI BALAJINI
+4
+S.KARTHIGA
+5
+N.M.S.VINITAA	KAASHIV INFO TECH  INPLANT TRAINING	
+5DAYS
+25.12.16-29.12.16
+KAASHIV INFO TECH,CHENNAI
+6
+M.VAISHNAVI
+7
+G.VHARSHENY
+8
+P.K.VASANTH KUMAR	UNIQ TECHNOLOGIES  INPLANT TRAINING	
+1.12.16-10.12.16
+10 DAYS
+UNIQ TECHNOLOGIES
+9
+J.B.GOWRI VASAVAN	KAASHIV INFO TECH  INPLANT TRAINING	
+5 DAYS
+25.12.16-29.12.16
+KAASHIV INFO TECH,CHENNAI
+10
+K.L.DEEPAK KUMAR
+11
+R.K.KARTHICK
+
+
+Academic Year(2015-2016)
+Santhosh sabarish, Kayalvizhi.G	PROJECT INTENSHIP	January – March 2016	Tata Digital health care
+Bala vasu.K.P ,
+Mary Dhanushya.T	January – March 2016	Fleet Studio
+Karunya.S	January – March 2016	Scitus Codeurs
+
+Academic Year(2014-2015)
+1	S.V.Hema	HCL Inplant Training	01-06-2015
+03-06-2015	HCL CDC,Chennai
+2	T.M Darsan
+3	M.S.Arjune
+4	R.R.V.Harish Kumar
+5	K.J.Sushmitha
+6	S.C.Vaishali
+7	Vishalini
+ 
+Academic Year(2013-2014)
+1	A.E.Monica	Inplant training	23.12.2013 to
+28.12.2013	Railnet software solutions
+2	K.H.Niranjana
+ 
+Academic Year(2013-2014)
+1	A.E.Monica	Inplant Training
+Network	17.06.2013
+to
+21.06.2013	 
+BSNL,Madurai
+2	P.V.Vigneswari
+3	P.K.Gujhambika	Special Training in
+Oracle DBA	24.06.2013
+to
+28.06.2013
+4	P.V.Vigneswari
+
+Project Internships
+
+Intern Students List from 2019 to 2023 Batch
+S.No
+Topic
+Batch
+Participants
+Industry
+1
+Internship	
+2019-2023
+PRADICSHA.C.A	Aptean India Private Limited, Madurai
+2
+Internship	VIJAYAHARINI C	ZOHO,plot140,151,Estancia IT Park,Vallancheri,chengalpattu district,Tamil Nadu
+3
+Internship	SANTHYA S	ZOHO,plot140,151,Estancia IT Park,Vallancheri,chengalpattu district,Tamil Nadu
+4
+Internship	SHRUTHI A D	Aptean India Private Limited, Madurai
+5
+Internship	ARVIND P	Aptean India Private Limited, Madurai
+6
+Internship	VISHWAS CV	Vadoo Internet Services Private Limited
+7
+Internship	SAMUEL JEBADURAI J	Egrove systems, Madurai
+8
+Internship	SAJJAN AMARNATH SITHU	Shiash Info Solutions Private Limited,Chennai
+9
+Internship	SHALINI DEVI	Getinz Techno Services
+10
+Internship	DANIEL AMIRTHARAJ .P	SNYD TECH
+11
+Internship	SAMUEL JEBADURAI J	Aparajitha,BB kulam,Madurai
+12
+Internship	PRASANNA KUMAR M M	Aparajitha,BB kulam,Madurai
+13
+Internship	RAM BALAJI OLYMIA T S	Aparajitha,BB kulam,Madurai
+14
+Internship	Harini K.B	Advertyzement,Bangalore
+15
+Internship	Dheeraj T.B	Shiash Info Tech,Chennai
+16
+Internship	Ajay M	SRF-Technology Centre,
+Haryana, India
+17
+Internship	Sowmiya.N.K	Great Innovus,Thiruparankundram,Madurai
+18
+Internship	Divya Bharathi G G	Great Innovus,Thiruparankundram,Madurai
+19
+Internship	Ishwarya G K	Great Innovus, Thiruparankundram,Madurai
+20
+Internship	Swedhika K A D	Great Innovus, Thiruparankundram,Madurai
+21
+Internship	Divya Bharathi G G	ERNET India,Chennai
+22
+Internship	Deepika A N	ERNET India,Chennai
+
+Intern Students List from June 2021- December 2022
+S.No
+Topic
+Batch
+Participants
+Industry
+1
+Internship
+2018-2022
+Deepsaran N S	RapidData,Chennai
+2
+Internship
+Dhaithiya Soodhan T S	ADF Data Science Private Limited, Chennai
+3
+Internship
+Divyalakshmi N	ADF Data Science Private Limited, Chennai
+4
+Internship
+Yuva Shree R A	ADF Data Science Private Limited, Chennai
+5
+Internship
+Praveen K R	VURAM,Chennai
+6
+Internship
+Vaishali Sri A R	VURAM,Chennai
+7
+Internship
+Ramya S	ZOHO,Chengalpattu
+8
+Internship
+Shwetha S N	VERYX TECHNOLOGIES PVT. LTD.
+Chennai
+9
+Internship
+Nithya Vasanthi	Pruvity HR solutions Pvt. Ltd,Madurai
+10
+Internship
+Miruthun Jaya	Wipro Limited,Chennai
+11
+Internship
+Vasupradha R	WALFIN TECH PRIVATE LIMITED  
+Bengaluru (Bangalore) Urban
+12
+Internship
+Yogalakshmi S G	GOFRUGAL Technologies,Uthangudi
+13
+Internship
+Bharath R	GOFRUGAL Technologies,Uthangudi
+14
+Internship
+Mr. Arun RS	Xmplar Management Solutions (P) Ltd 760
+Bengaluru 
+15
+Internship
+Ms.Aishwarya Lakshmi S G	ZOHO,Chengalpattu
+16
+Internship
+Vishnu T.K	iPRIMED Education Solutions Pvt. Ltd,
+Bangalore
+17
+Internship
+Abishek	Lucid Imaging Private Limited, Bangalore
+18
+Internship
+Anandhan P Y	Wipro Limited,Chennai
+19
+Internship
+Sharmila Yoha Malar J	Wipro Limited,Chennai
+20
+Internship
+Kaushika Lakshmi	Wipro Limited,Chennai
+21
+Internship
+Sibi Vishtan	MLGround,Banglore
+22
+Internship
+Valliammai	Tata Consultancy Services Limited , Thane
+23
+Internship
+Arun Balaji	Kaar Technologies,Chennai
+24
+Internship
+Balarubinan N	Kaar Technologies,Chennai
+25
+Internship
+Varun Bharadwaj N A	Harman Connected Services iPRIMED Education Solutions Pvt. Ltd.| Bangalore
+26
+Internship
+Kamalesh T K	Thirdware Technical Services (A Div of Third ware Solution Limited) Chennai
+27
+Internship
+Apoorva Devi M	Harman Connected Services iPRIMED Education Solutions Pvt. Ltd.| Bangalore
+28
+Internship
+Vinitha V	Solverminds,Kancheepuram District
+29
+Internship
+Sabarish Kumar S	Harman Connected Services ,Bangalore
+30
+Internship
+Deepthy B S	Solverminds,Kancheepuram
+31
+Internship
+Arun Kumar M	Wipro Limited,Chennai
+32
+Internship
+A Dinesh	Bhive Technologies,Madurai
+33
+Internship
+Akash P	Bhive Technologies,Madurai
+
+Intern Students List from June 2020- December 2021
+S.No
+Topic
+Batch
+Participants
+Industry
+1
+Internship
+2017-2021
+Aarthy Kannan	CIVIAC,Madurai
+2
+Internship
+V Kiruba Nandhini	CIVIAC,Madurai
+3
+Internship
+B Deepika	Madurai Startups Pvt Ltd,(TELEGRAM-BOT)
+Madurai
+4
+Internship
+P J Jeyashree	Madurai Startups Pvt Ltd,(TELEGRAM-BOT)
+Madurai
+5
+Internship
+T J Karthick	Arwizon Digital Private Limited,  Bengaluru
+6
+Internship
+Mohamed Riyaz	Fusion,Ahmedabad, Gujarat
+7
+Internship
+K Nithyasri	Loveonn Innovation Program (Artificial Intelligence),Madurai
+8
+Internship
+Viswanathan G	Loveonn Innovation Program (Artificial Intelligence),Madurai
+9
+Internship
+Saranya	Shiash Info Solutions Pvt Ltd,Chennai
+10
+Internship
+Vaishanavi K S	Internshala (Web Development),Madurai
+11
+Internship
+Vijay Krishnan S	SpiderG(Visual Content Designer), Pune, Maharashtra
+
+Intern Students List from June 2019- December 2020
+S.No
+Topic
+Batch
+Participants
+Industry
+1
+Internship
+2016-2020
+M Ponhariharan	WebGapp,Madurai
+2
+Internship
+S.V Priyadharshini	WebGapp,Madurai
+3
+Internship
+S S Harish Kumar	Freshworks Technologies,Chennai
+4
+Internship
+AG Keerthiga	SMI,Tiruppalai
+5
+Internship
+NS Vaishnavi	SMI, Tiruppalai
+6
+Internship
+KSC Soundarya	SMI,Tiruppalai
+7
+Internship
+D Vidhyasagar	SMI,Tiruppalai
+8
+Internship
+TK Saishree	SMI,Tiruppalai
+9
+Internship
+TRS Nithyadharshini	SMI,Tiruppalai
+10
+Internship
+SV Priyadharshini	SMI,Tiruppalai
+11
+Internship
+M Yuvasree	SMI,Tiruppalai
+12
+Internship
+Mr.Vignesh Kannan	Geons Logix Pvt Ltd,Kovilpatti
+
+S.No
+Batch
+Date of Activity
+Participants
+Industry
+1
+2015 - 2019
+2018- 2019 /
+VIII semester
+Nanthakumar R (154028)	Aricent,
+Chennai
+2
+DeepikaShree N J(154126)	Lucid Image,
+Coimbatore
+3
+K.Sivakami (154033)	Lucid Image,
+Bangalore
+4
+Ajith K A (154017)	Zencode, Chennai
+5
+Santoshi V S (154105)	Treniq, Banglore
+6
+Nisha N (154031)	Aricent ,Chennai
+7
+Bhavyamansha J P (154132)	Deity, Madurai
+8
+Anu  S (154301)	Happiest Minds,
+Bangalore
+9
+Aishwarya M K (154110)	Aricent,Chennai
+
+S.No
+Topic
+Date of Activity
+Participants
+Industry
+1
+Internship
+2010-2014
+T.R.Prasanna Kumar	CommVault Systems India Pvt Ltd, Hyderabad
+2
+Internship
+RathnaSowmya N	CommVault Systems India Pvt Ltd, Hyderabad
+3
+Internship
+2011-2015
+Sruthi	IIT Delhi
+4
+Internship
+T. BanuPriya	Honeywell Technologies, Madurai
+5
+Internship
+Dharshini	Info faces Pvt Ltd, Chennai
+6
+Internship
+2012-2016
+Santhosh sabarish, Kayalvizhi.G	Tata Digital health care,Bengaluru
+7
+Internship
+Balavasu.K.P ,
+Mary Dhanushya.T	Fleet Studio,Chennai
+8
+Internship
+Karunya.S	Scitus Coders, Visakhapatnam
+9
+Internship
+2013-2017
+Raghul	SansPareil,Chennai
+10
+Internship
+Ram Kumar	SansPareil, Chennai
+11
+Internship
+Sabari	SansPareil, Chennai
+12
+Internship
+2014-2018
+Parvathy	Aricent,Chennai
+13
+Internship
+Balakrishnan	Aricent,Chennai
+14
+Internship
+Hariharan	Zoho,Chennai
+15
+Internship
+Aprajithan	Chargebee,Chennai
+16
+Internship
+AadharshRoshan	Metaverse,Chennai
+17
+Internship
+Nithishkumar	Metaverse,Chennai
+
+
+Approved Research Centre
+Our department applied for research center status during August 2014 to Anna University, Chennai. After the inspection and other statutory process, Anna University recognizes the department as research center from Jan 2015 with reference number 4490406. The department establishes an exclusive a research and development lab for the benefit of student and research scholars. The R& D Lab consists of the latest configuration system and accessories.
+
+Faculty with Ph.D In our Department
+S.No
+Faculty
+Specialization
+1
+Dr. P.R.Vijayalakshmi	Network Security
+2
+Dr. S.Miruna Joe Amali	Optimization Techniques
+3
+Dr.R.Lakshmi	Data Mining, Information Retrieval, Soft Computing, Algorithms
+4
+Dr.P.Premkumar	Cloud Computing
+5
+Dr.S.Subashini	Data Mining
+6
+Dr.R.Karthick	VLSI
+
+Research Center [Show Details...]	Show Details...
+Ph.D - RESEARCH GUIDANCE [Show Details...]	Show Details...
+Faculty pursuing PhD [Show Details...]	Show Details...
+Research Proposal submission [Show Details...]	Show Details...
+
+Academic Year 2018-2019
+Name of the Proposal /  Consultancy Work
+  Duration or Date
+Name of the Organization
+Description
+Stock Verification using Line Follower Robot	
+1 year
+KLNCE-QCARD	Dr. S. Miruna Joe Amali, Prof
+Dr.M.Raghini AP(Sr.Gr)/CSE
+Ms.S.Brindha,AP/CSE
+An effective pedagogy training	
+6 days
+AICTE-ISTE	Mrs.B.Buvaneswari ASP/CSE
+Securing Internet of Things (IoT) with Software Defined Networking (SDN)	
+1 Year
+KLNCE
+QCARD	Dr.V.Akilandeswari AP(sr.Gr)/CSE
+Mrs.K.Aruna Sakthi AP/CSE
+Mr.D.Prabhu APCSE
+Eco Friendly Sanitary Napkin incinerator	
+1 Year
+KLNCE
+QCARD	Mrs.B.Buvaneswari ASP/CSE
+SMART INTELLIGENT CAMERA FOR CRIMINALS MONITORING	
+1 year
+TNSCST	Dr.V.Akilandeswari AP(sr.Gr)/CSE
+Anomaly detection in remote sensed hyperspectral
+Images using deep learning	
+1 year
+TNSCST	
+Dr. S. Miruna Joe  Amali, Prof
+Hyperspectral image classification using deep learning based technique and security enhancing for forensic applications	
+1 Year
+DST – Swarna Jayanthi Fellowship	Dr. S. Miruna Joe Amali, Prof
+Chapter level Financial Assistance for getting for chapter level-Industry Institute Partnership	
+One day
+ISTE	Dr.V.Akilandeswari AP(sr.Gr)/CSE
+
+Details of Research and Development lab
+Name of the Important Equipment
+Utilization Status
+Wipro core i32100 3.10 GHz, 3 MB/320 GB SATA 2, 7200 RPM, HDD/4 GB DDR3, 1333 Memory/TFT 18.5 wide monitor – 20 Nos	
+PG Project Work
+Research Work
+Wipro ivalue Desktop
+Intel core i3-2120(3M Cache, 3.30GHz) Intel H61 Chipset, 4 GB DDR3 1333 MHz RAM, 500 GB SATA HDD@7200 rpm, 18.5” Wide TFT Monitor Multimedia keyboard, Optical Mouse, Windows 7 Home Basic Preloaded – 4 Nos
+XGA 1024 x 768 Resolution 2,500 ANSI Lumens light output 2500:1 contrast Ratio, 4.500 hours Lamp life 6,000 hours Lamp Life, Ceiling Mount Kit, VGA Cable & 8x6
+Wall mount Screen, Model : HITACHI, Make : CPDX250 – 2 Nos	
+HP Laser Monocolur Printer – HP1020+ - 2 Nos
+Liebert power Bank Model 6.0 KVA (192 V DC) KVA
+IGBT Based Pure Online UPS with Battery Back-up using
+16 Nos. of Exide/Quanta 12 V, 26 Ah SMF-VRLA Type – 1 No
+
+
+
+S.No.
+Name of the faculty
+Project Title
+Funding Agency
+Amount
+(Rs.)
+Duration
+1.
+Dr. R. Alageswaran, Prof.
+Dr.S.Miruna Joe Amali, Prof.
+Mr.R.AnandhaMurugan, AP	RFID Based Product Tracking using Beacon for indoor map Generation	QC-ARD	85,500	2016-2017
+(1 year)
+2.
+Mr.R.AnandhaMurugan, AP	Smart Home Tech for Elders	Honeywell Eureka Challenge	50,000	2016-2017
+(2 days)
+3.
+Mr.R.AnandhaMurugan, AP	Smart Home Assistance Reachable to the Physically challenged	Smart India Hackathon	10,000	2016-2017
+4.
+Mrs.S.Venkata Lakshmi, AP	Natural Language Processing	Honeywell (HTS) Hackathon	60,000	2017-2018
+5.
+Mrs. S.S. Sarmila, AP	Agriculture Embracing the IoT	IPC	10,000	2017-2018
+(1 year)
+6.
+Mr.R.AnandhaMurugan, AP	Automated Waste Segregation System for Madurai Corporation	IPC	12,000	2017-2018
+(1 year)
+9.
+Mr.R.AnandhaMurugan, AP	Smart Home Assistance Reachable to Physically challenged and Elderly	IPC 	15,000	2017-2018
+(1 year)
+10.
+Dr.S.Miruna Joe Amali, Prof.
+Mr.R.AnandhaMurugan, AP	Design of IoT based Secure and Smart E- Campus (SSE) Using Deep Learning	QC-ARD	2,20,000	2017-2019
+(2 year)
+11.
+Dr.S.Miruna Joe Amali, Prof
+Dr.M.Raghini, ASP
+Ms. S. Brindha, AP	Design of an IOT based Health Monitoring and Awareness System	QC-ARD	18,990	2017-2018
+12.
+Mr.R.AnandhaMurugan, AP	Natural language Processing	Honeywell (HTS) Hackathon	Participated in final review	2017-2018
+13.
+Mr.R.AnandhaMurugan, AP	Mobile App Development 	Honeywell (HTS) Hackathon	Participated in final review	2017-2018
+14.
+Ms. S. Brindha, AP	Educating bot – A chatbot that helps in learning subjects and answers queries	HCL
+Hackathon	Participated in final review	2017-2018
+15.
+Dr. M. Raghini, ASP
+Ms. S. Brindha, AP
+Dr. S.Miruna Joe Amali, Prof	Stock Verification In Library using Line
+Follower Robot	QC-ARD	 20,000	2018-2019
+(1 year)
+16.
+Dr. P.R.Vijayalakshmi, Prof & HOD
+Dr.V.Akilandesewari, AP(Sr.Gr)
+Mr. D.Prabhu, AP
+Mrs. K.Arunasakthi, AP	Securing Internet of Things(IoT) with software defined networking(SDN)	QC-ARD	11,599	2018–2019
+(1 year)
+17.
+Mrs.B.Buvaneswari, ASP	Eco-Friendly Sanitary Napkin Incinerator	QC-ARD	50,000	2018–2019
+(1 year)
+18.
+Mrs .S.S.Sarmila, AP	Agriculture Embracing the IoT	8th project innovation contest, Kalinga Institute of Industrial Technology, Odisha	Selected for presentation	2018-2019
+Jan10th – 12th, 2019
+19.
+Mr.R.AnandhaMurugan, AP	E-mail Automation	Honeywell Technology Solutions, Madurai	Selected for final presentation	2018 - 2019
+20.
+Mrs.S.Venkata Lakshmi, AP	Bot Store	Honeywell Technology Soluti
+ons, Madurai	Selected for final presentation	2018 - 2019
+21.
+Mr.R.AnandhaMurugan	Smart Home Assistance Reachable to Elderly and People with Disabilities	ICTACT student innovator award 2018	5,000	2018 - 2019
+Total = Rs. 5,68,089/-
+
+
+
+Click here to get the Form
+Alumni Survey Form
+Employer Survey Form
+PEO Form
+
+
+It is a great pleasure to communicate to our alumni students who have brought laurels to the institution. In an effort to improve the standard of education and enhance the wholesome development of our graduates, our renowned institution has adapted the Outcome Based Education model of National Board of Accreditation (NBA). Based on their scheme, the Department of Computer Science and Engineering has designed its Vision, Mission, Programme Educational Objectives (PEOs) and Programme Outcomes (POs). A crucial step in this procedure is to identify and assess the PEOs.
+
+PEOs are defined as the statements those describe the expected accomplishments of graduates, three to five years after graduation. In this regard, we invite your feedback regarding your learning experience and how well the Programme met your expectation in your work environment. We value your honest and detailed response. The survey aims at obtaining information to be helpful in further enhancing the B.E. (CSE) Programme for the current students.
+
+
+
+It is a great pleasure to be associated with your esteemed organization through our graduates. On this regard, I wish to inform that, National Board of Accreditation (NBA), New Delhi, the Accrediting board for Engineering and Technology, has created an outcome based accreditation procedure to promote continual improvement in Engineering programmes. A crucial step in this procedure is to identify and assess the Program Educational Objectives (PEOs). PEOs are defined as the statements those describe the expected accomplishments of graduates, three to five years after graduation. In order to continuously improve the B.E. (CSE) Programme of K.L.N. College of Engineering, Sivagangai, we invite your feedback regarding the performance of our graduates and how well they are able to contribute in work environment for assessing the PEOs. We value your honest and detailed response. The survey aims at obtaining information to be helpful in further enhancing the quality of the graduates to be industry ready. Please fill individual forms for all the employees from our college.
+
+
+
+
+It is a great pleasure to communicate with our main stakeholders - parents of our students/graduates. Our college has adapted the Outcome Based Education model of National Board of Accreditation (NBA) to improve the quality of education. Based on their scheme the CSE Department has designed Vision, Mission Programme Educational Objectives (PEOs) and Program Outcomes (POs). You are requsted to assess the PEOs which are defined as the expected accomplishments of graduates, three to five years after graduation. We invite your feedback regarding your ward’s acquired knowledge and skills. We value your honest and detailed response.
+Parent Survey Form - Click to download the form Fill it and sent to Emailid: csedept@klnce.edu
+
+
+
+Graduation details 2018-2022 
+Items
+2018-2022 
+Number of students admitted in the corresponding First Year + admitted in 2nd year via lateral entry and separate division, if applicable	
+104
+Number of students who have graduated in the stipulated period	
+103
+
+SUCCESS RATE FOR THE LAST THREE ACADEMIC YEARS
+ 	
+2018-2022
+2017-2021
+2016-2020
+2015-2019
+Number of students admitted in the corresponding First Year + admitted in 2nd year via lateral entry and separate division, if applicable	
+104
+95
+119
+103
+Number of students who have graduated in the stipulated period	
+103
+94
+112
+86
+Success Index (SI)	
+0.99
+0.98
+0.94
+0.83
+Average Success Index (Last 3 Batches)	
+0.97
+
+
+Batch
+Strength
+FWD
+FC
+SC
+Rank
+Graduates / Appeared
+2018-2022
+104
+27
+103
+-
+-
+103/104
+2017-2021
+95
+7
+94
+-
+-
+94/95
+2016-2020
+119
+13
+119
+-
+-
+112/119
+2015-2019
+103
+3
+84
+2
+-
+86/103
+2014-2018
+110
+1
+79
+8
+1
+87/110
+2013-2017
+108
+3
+92
+5
+3
+97/108
+2012-2016
+126
+-
+85
+3
+-
+88/126
+2011-2015
+136
+4
+96
+19
+3
+115/136
+2010-2014
+137
+9
+116
+13
+14
+129/137
+2009-2013
+127
+10
+99
+18
+15
+117/127
+2008-2012
+130
+14
+114
+7
+19
+121/130
+2007-2011
+127
+52
+118
+4
+4
+122/127
+2006-2010
+66
+28
+60
+3
+1
+63/66
+2005-2009
+65
+27
+58
+4
+2
+62/65
+2004-2008
+66
+7
+62
+2
+2
+64/66
+2003-2007
+60
+9
+58
+2
+-
+60/60
+2002-2006
+69
+17
+57
+7
+-
+64/69
+2001-2005
+61
+18
+46
+4
+-
+50/61
+2000-2004
+66
+25
+57
+4
+-
+61/65
+1999-2003
+67
+25
+58
+3
+61/67
+1998-2002
+65
+20
+52
+4
+56/65
+1997-2001
+42
+1
+26
+1
+27/42
+
+
+Academic year 2022 - 2023
+NO.
+BOOK NO.
+BOOK NAME
+AUTHOR NAME
+PUBLICATIONS
+1
+CS23001
+Cyber Security and CyberSpace in International Relations	Gautam Sen	Viji Books India Pvt Ltd
+2
+CS23002
+Cryptography & Encryption Break the Chain A Practical Guide	Matthew D Green	Hack Book Works
+3
+CS23003
+Mastering Cyber Security	A.Khan	Hack Book Works
+4
+CS23004
+Cyber Crimes	Kant Mani	Kamal Publishers
+5
+CS23005
+Fundamentals of Cyber Security	Mayank Bhushan, Rajkumar Singh Ra, Aatif Jamshed	BPB Publications
+6
+CS23006
+War Driving  Drive, Detect, Defend	Chris Hurley	Syngress Publishing Inc.,
+
+Department Library Books AY 2021-2022
+S.NO.
+BOOK NO.
+BOOK NAME
+AUTHOR NAME
+PUBLICATIONS
+1
+CS086204
+Problem Solving and Python Programming	Dr.A.Kannan, Dr.L.Sai Ramesh	United Global Publishers Pvt Ltd 
+2
+CS086205
+Digital Principles and System Design	A.P. Godse Dr.D.A. Godse 	Technical Publications
+3
+CS086206
+Object Oriented Analysis and Design	A.A. Puntambekar	Technical Publications
+4
+CS086207
+Data Structures	Dr. K. Brindha	Suchitra Publications
+5
+CS086208
+Problem Solving and Pytthon Programming	A.A. Puntambekar	Technical Publications
+6
+CS086209
+Theory of Computation	A.A. Puntambekar	Technical Publications
+7
+CS086210
+Computer Networks	V.S.Bagad I.A. Dhotre	Technical Publications
+8
+CS086211
+Microprocessors & Microcontrollers	A.P.Godse Dr.D.A. Godse	Technical Publications
+9
+CS086212
+Cryptography and Network Security	sudha sridhar	Charulatha Publications
+10
+CS086213
+Soft Computing with MATLAB Programming	N.P. Padhy S.P. Simon	Oxford Higher Education
+11
+CS086214
+Microprocessors and Microcontrollers  - Second Edition	N. Senthilkumar, M.Saravanan, S. Jeevananthan	Oxford Higher Education
+12
+CS086215
+Placementor- Test of Aptitude for placement readiness	Archana Ram	Oxford Higher Education
+13
+CS086216
+Microprocessors and Microcontrollers - New Edition	D. Ferlin Deva Shahila	Sri Krihna Hitech Publishing Company Pvt Ltd
+14
+CS086217
+Data Structures 	S. TamilSelvan Dr. P. Balamurugan K.N. Sivakumar	Sri Krihna Hitech Publishing Company Pvt Ltd
+15
+CS086218
+Information Management	Dr. J. Paranthaman Dr. S. Senthilkumar A. Ramachandran	Sri Krihna Hitech Publishing Company Pvt Ltd
+16
+CS086219
+Object Oriented Programming 	T. Sathya S. Suresh	Sri Krihna Hitech Publishing Company Pvt Ltd
+17
+CS086220
+Information Retrieval	Dr. P. Selvi Rajendran	Sri Krihna Hitech Publishing Company Pvt Ltd
+18
+CS086221
+Cryptography and Network Security	Dr. P. Kannan S.I. Padma	Sri Krihna Hitech Publishing Company Pvt Ltd
+19
+CS086222
+Fundamentals of Data Structure in C	S. Tamil Selvan K.M. Sivakumar B. Shanmuga Sundari	Sri Krihna Hitech Publishing Company Pvt Ltd
+20
+CS086223
+Web Technology	S. Sureshkumar Dr. J. Janet M. Nithya	Sri Krihna Hitech Publishing Company Pvt Ltd
+21
+CS086224
+Operating Systems 	R. Barona Dr. S. Uma Maheswari A. Shobana	Sri Krihna Hitech Publishing Company Pvt Ltd
+22
+CS086225
+Object Oriented Analysis and Design	R. Barona Dr. S. Uma Maheswari A. Shobana	Sri Krihna Hitech Publishing Company Pvt Ltd
+23
+CS086226
+Data Warehousing and Data Mining 	Dr. R. Jemila Rose A. Anisha P.R. Sheeba Rani	Sri Krihna Hitech Publishing Company Pvt Ltd
+24
+CS086227
+Computer Networks 	A. Prasanth Dr. S. Vijayaprasath K.K. Devi Sowndarya 	Sri Krihna Hitech Publishing Company Pvt Ltd
+25
+CS086228
+AD HOC Sensor Networks 	T.V. Chitra E.P. Kannan V. Kasthuri	Sri Krihna Hitech Publishing Company Pvt Ltd
+26
+CS086229
+Service Oriented Architecture 	B. shanmuga Sundari	Sri Krihna Hitech Publishing Company Pvt Ltd
+27
+CS086230
+Problem Solving and Python Programming 	Dr. M.K. Sandhya , R. Viswanath 	Dhanam Publications 
+28
+CS086231
+Problem Solving and Python Programming 	R. Viswanath 	Dhanam Publications 
+29
+CS086232
+Problem Solving and Programming with Python	Reema Thareja	Oxford University Press
+30
+CS086233
+Computer Networks	Dr/ K. Muralibabu, Dr. L. Agilandeeswari	Suchitra Publications
+31
+CS086234
+Operating Systems - Third Edition	Achyut S Godbole, Atul Kahate	MC Graw Hill Education
+32
+CS086235
+Software Testing – Principles and Practices‖	Srinivasan Desikan and Gopalaswamy Ramesh	Pearson Education, 2006.
+33
+CS086236
+Software Testing – Principles and Practices‖	Srinivasan Desikan and Gopalaswamy Ramesh	Pearson Education, 2006.
+34
+CS086237
+Software Testing – Principles and Practices‖	Srinivasan Desikan and Gopalaswamy Ramesh	Pearson Education, 2006.
+35
+CS086238
+Software Testing 	Ron Patton	Pearson Education, 2007
+36
+CS086239
+Software Testing 	Ron Patton	Pearson Education, 2008
+37
+CS086240
+Software Testing 	Ron Patton	Pearson Education, 2009
+38
+CS086241
+Artificial Intelligence : A Modern approach -  3rd Edition	Stuart J. Russell and Peter Norvig	Pearson Education
+39
+CS086242
+Artificial Intelligence : A Modern approach -  3rd Edition	Stuart J. Russell and Peter Norvig	Pearson Education
+40
+CS086243
+Artificial Intelligence : A Modern approach -  3rd Edition	Stuart J. Russell and Peter Norvig	Pearson Education
+41
+CS086244
+Internet and World Wide Web - How to Program	Deitel and Deitel and Nieto	Prentice Halll, 5th Edition, 2011
+42
+CS086245
+Internet and World Wide Web - How to Program	Deitel and Deitel and Nieto	Prentice Halll, 5th Edition, 2011
+43
+CS086246
+Internet and World Wide Web - How to Program	Deitel and Deitel and Nieto	Prentice Halll, 5th Edition, 2011
+44
+CS086247
+Computer Organization and Design: The Hardware/Software Interface 	David A. Patterson and John L. Hennessy	Morgan Kaufmann Elsevier, 2014.  Fifth Edition
+45
+CS086248
+Computer Organization and Design: The Hardware/Software Interface 	David A. Patterson and John L. Hennessy	Morgan Kaufmann Elsevier, 2014.  Fifth Edition
+46
+CS086249
+Computer Organization and Design: The Hardware/Software Interface 	David A. Patterson and John L. Hennessy	Morgan Kaufmann Elsevier, 2014.  Fifth Edition
+47
+CS086250
+Database System Concepts	Abraham Silberschatz, Henry F. Korth, S. Sudharshan	Sixth Edition, Tata McGraw Hill, 2011.
+48
+CS086251
+Database System Concepts	Abraham Silberschatz, Henry F. Korth, S. Sudharshan	Sixth Edition, Tata McGraw Hill, 2011.
+49
+CS086252
+Database System Concepts	Abraham Silberschatz, Henry F. Korth, S. Sudharshan	Sixth Edition, Tata McGraw Hill, 2011.
+50
+CS086253
+Fundamentals of Database Systems	RamezElmasri, Shamkant B. Navathe	Sixth Edition,Pearson Education, 2011.
+51
+CS086254
+Fundamentals of Database Systems	RamezElmasri, Shamkant B. Navathe	Sixth Edition,Pearson Education, 2011.
+52
+CS086255
+Fundamentals of Database Systems	RamezElmasri, Shamkant B. Navathe	Sixth Edition,Pearson Education, 2011.
+53
+CS086256
+Fundamentals of Computer Algorithms 	Ellis Horowitz, Sartaj Sahni and Sanguthevar Rajasekaran	University press, Second edition , 2011.
+54
+CS086257
+Fundamentals of Computer Algorithms 	Ellis Horowitz, Sartaj Sahni and Sanguthevar Rajasekaran	University press, Second edition , 2011.
+55
+CS086258
+Fundamentals of Computer Algorithms 	Ellis Horowitz, Sartaj Sahni and Sanguthevar Rajasekaran	University press, Second edition , 2011.
+56
+CS086259
+Operating Systems – Internals and Design Principles 	William Stallings	7th Edition, Prentice Hall, 2011
+57
+CS086260
+Operating Systems – Internals and Design Principles 	William Stallings	7th Edition, Prentice Hall, 2011
+58
+CS086261
+Operating Systems – Internals and Design Principles 	William Stallings	7th Edition, Prentice Hall, 2011
+59
+CS086262
+Computer Organization and Embedded Systems	Carl Hamacher, Zvonko Vranesic, Safwat Zaky and Naraig Manjikian,	Sixth Edition, Tata McGraw Hill, 2012
+60
+CS086263
+Computer Organization and Embedded Systems	Carl Hamacher, Zvonko Vranesic, Safwat Zaky and Naraig Manjikian,	Sixth Edition, Tata McGraw Hill, 2013
+61
+CS086264
+Computer Organization and Embedded Systems	Carl Hamacher, Zvonko Vranesic, Safwat Zaky and Naraig Manjikian,	Sixth Edition, Tata McGraw Hill, 2014
+62
+CS086265
+Communucation Engineering	Dr.J.S.Chitode	Technical Publications
+63
+CS086266
+Communucation Engineering	Dr.J.S.Chitode	Technical Publications
+64
+CS086267
+Communucation Engineering	Dr.J.S.Chitode	Technical Publications
+
+
+Department Library Books
+S.No
+Book No
+Book Name
+Author
+Publication
+1
+CS086077
+Theory of Computation R - 2013	Dr. M.P. Sivaram Kumar 	Sri KrihnaHitech Publishing Company Pvt Ltd
+2
+CS086078
+Computer Graphics 	Samit Bhattacharya	Oxford University Press
+3
+CS086079
+Data  Analytics Using R 	SeemaAcharya	MC Graw Hill Education
+4
+CS086080
+Problem Solving and Python Programming	E. Balagurusamy	MC Graw Hill Education
+5
+CS086081
+programming and Problem Solving with Python	Ashok NamdevKamthane, Amit Ashok Kamthane	MC Graw Hill Education
+6
+CS086082
+Computer Graphics R- 2013	Dr. K. Suganya Devi	Sri KrihnaHitech Publishing Company Pvt Ltd
+7
+CS086083
+Data Structures	A.A. Puntambekar	Technical Publications
+8
+CS086084
+Graph Theory and Applications	A. Meenakshi, Dr. A. Neel Armstrong	Sri KrihnaHitech Publishing Company Pvt Ltd
+9
+CS086085
+Resource Management Techniques	Dr. S. Vijayabalaji	Sri KrihnaHitech Publishing Company Pvt Ltd
+10
+CS086086
+Cyber Forensics 	V. Ramachandran	Sri KrihnaHitech Publishing Company Pvt Ltd
+11
+CS086087
+Cryptography and Network Security	Dr. P. Kannan S.I. Padma	Sri KrihnaHitech Publishing Company Pvt Ltd
+12
+CS086088
+Service oriented architecture R-2013	B. shanmugaSundari	Sri KrihnaHitech Publishing Company Pvt Ltd
+13
+CS086089
+AdhocSesor Networks 	T.V. Chitra E.P. Kannan V. Kasthuri	Sri KrihnaHitech Publishing Company Pvt Ltd
+14
+CS086090
+Grid and Cloud Computing - R 2013	Dr. R. Suganya T. Kujani	Sri KrihnaHitech Publishing Company Pvt Ltd
+15
+CS086091
+Problem Solving and Programming with Python	ReemaThareja	Oxford University Press
+16
+CS086092
+Problem Solving and Python Programming -with Free Suppliment	Dr. M.K. Sandhya , R. Viswanath	Dhanam Publications 
+17
+CS086093
+Free Suppliment  - Problem Solving and Python Programming 	R. Viswanath	Dhanam Publications 
+18
+CS086094
+Problem Solving and Python Programming -with Free Suppliment	Dr. M.K. Sandhya , R. Viswanath	Dhanam Publications 
+19
+CS086095
+Free Suppliment  - Problem Solving and Python Programming 	R. Viswanath	Dhanam Publications 
+20
+CS086096
+Problem Solving and Python Programming with CD	Dr, A. Kannan, Dr. L. Sai Ramesh	United Global Publishers Pvt Ltd 
+21
+CS086097
+Computer Fundamentals and C Programming 	Sumithabha Das	MC Graw Hill Education
+22
+CS086098
+Digital Principles and System Design	A.P. Godse Dr. D.A. Godse	Technical Publications
+23
+CS086099
+The Complete Reference Python	Martin  C Brown 	MC Graw Hill Education
+24
+CS086100
+Communication Engineering 	Dr. J.S. Chitode	Technical Publications
+25
+CS086101
+Computer Practices Laboratory - Python Programming	Dr. V. Ramesh Babu, M. Muni Rathnam	VRB Publishers Pvt Ltd
+26
+CS086102
+Computer Practices Laboratory - Python Programming	Dr. V. Ramesh Babu, M. Muni Rathnam	VRB Publishers Pvt Ltd
+27
+CS086103
+Problem Solving and Python Programming 	Dr. V. Ramesh Babu, M. Muni Rathnam	VRB Publishers Pvt Ltd
+28
+CS086104
+Problem Solving and Python Programming 	Dr. V. Ramesh Babu, M. Muni Rathnam	VRB Publishers Pvt Ltd
+29
+CS086105
+Problem Solving and Python Programming - Question Bank Part A & B	Mr. V. Bhaskar, Mr. P.Premkumar, Mrs. R.DelshiHowsalya Devi, Mr. J.Karthikeyan, Ms. M. Monica	 
+30
+CS086106
+Problem Solving and Python Programming - Question Bank Part A & B	Mr. V. Bhaskar, Mr. P.Premkumar, Mrs. R.DelshiHowsalya Devi, Mr. J.Karthikeyan, Ms. M. Monica	 
+31
+CS086107
+Problem Solving and Python Programming - Question Bank Part A & B	Mr. V. Bhaskar, Mr. P.Premkumar, Mrs. R.DelshiHowsalya Devi, Mr. J.Karthikeyan, Ms. M. Monica	 
+32
+CS086108
+Problem Solving and Python Programming - Question Bank Part A & B	Mr. V. Bhaskar, Mr. P.Premkumar, Mrs. R.DelshiHowsalya Devi, Mr. J.Karthikeyan, Ms. M. Monica	 
+33
+CS086109
+Cryptography and Network Security	Behrouz A. ForouzanDebdeepMukhopadhyay	MC Graw Hill Education
+34
+CS086110
+Problem Solving and Python Programming 	Dr. S. Sakthivel	Lovely offset printers pvt ltd
+35
+CS086111
+Software Engineering	Roger S Pressman	Indian Edition
+36
+CS086112
+Operating Systems  Principles Design and Applications	Brian L Stuart	Indian Edition
+37
+CS086113
+Operating Systems	I.A. Dhotre	Technical Publications
+38
+CS086114
+System Software	Leland L Beck	Pearson Education
+39
+CS086115
+Visual c++ Programming 	Yashavant P. Kanetkar	BPB Publications
+40
+CS086116
+Operating systems a concept based appraoch	D M Dhamdhere	Tata MC Graw Hill 
+41
+CS086117
+Total Quality Management 	L. SuganthiAnand A. Samuel	Prentice Hall of India Pvt Ltd
+42
+CS086118
+Problem Solving and Python Programming - Second Edition	S.A. Kulkarani	Yes Dee Publishing Pvt Ltd
+43
+CS086119
+Basics of Computer Science for Polytechnic colleges	R.K. Selva Kumar I.EdwinDayanand	N.V. Publications 
+44
+CS086120
+Computer Practice II 	V. Ramesh BabuM.MuniRathnam	VRB Publishers Pvt Ltd
+45
+CS086121
+Aspect Cookbook - Oriented Programming with JAVA	Russ Miles	Shroff Publishers & Distributors Pvt Ltd
+46
+CS086122
+Aspect inaction - Practical Aspect Oriented Programming 	RamnivasLaddad	Dreamtech press
+47
+CS086123
+KLNCE-Final Year Question Bank and Solved Anna Univeristy Question Papers	Anna University Regulations 2013 	 
+48
+CS086124
+Problem Solving and Python Programming 	Dr. V. Ramesh Babu, M. Muni Rathnam	VRB Publishers Pvt Ltd
+49
+CS086125
+Problem Solving and Python Programming Laboratory	Dr. V. Ramesh Babu, M. Muni Rathnam	VRB Publishers Pvt Ltd
+50
+CS086126
+Data Structures	Dr.S.Kavitha Dr. Bharathi Ashok	Sruthi Publishers
+51
+CS086127
+Fundamentals of data Structures in C	Dr. S.Kavitha Dr. Bharathi Ashok Dr. S.ThangaRamya	Magnus Publications
+52
+CS086128
+Object Oriented Programming 	V.R. Kavitha	Sruthi Publishers
+53
+CS086129
+Resource Management Techniques	Prof.V. Sundaresan Prof. K.S. GanapathySubramanian Prof. K. Ganesan	AR Publications
+54
+CS086130
+Graph Theory and Applications	S. Sathya M. Umamaheswari	ARS Publications
+55
+CS086131
+Cyber Forensics 	K. Aruna V. Padmavathi	ARS Publications
+56
+CS086132
+Digital Signal Processsing - Sixth Edition	P. Ramesh Babu	SCITECH Publications (India) Pvt Ltd
+57
+CS086133
+Programming in C - Second Edition	ReemaThareja	Oxford University Press
+58
+CS086134
+Workbook for python programming	Dr. J. Nirmala Devi	SCM publishers
+59
+CS086135
+Problem Solving and Python Programming	Dr. J. Nirmala Devi	SCM publishers
+60
+CS086136
+Problem Solving and Python Programming	Dr. B. Vanathi, C. Pabitha, K. Shanmugam	SCM publishers
+61
+CS086137
+Fundamentals of Data Structures in C	Dr. K. Brindha	Suchitra Publications
+62
+CS086138
+Problem Solving  & Python Programming	Dr. A. Vincent Antony Kumar, Dr. R. Pushpa Lakshmi, Dr. R. Sivakami, Dr. N. Pandeeswari	Charulatha Publications
+63
+CSD189
+Mobile Communications 	Jochen Schiller	Pearson
+64
+CSD190
+Analog and Digital  Communication	Dr. J.S. Chitode	Technical Publications
+65
+CSD191
+Operating Systems 	R. RuhinKouser	A.R. Publications 
+66
+CSD192
+Probability and Queing Theory 	N. Subramaniam	SCM publishers
+67
+CSD193
+Computer Graphics 	S. Sharanya	Lakshmi Publications
+68
+CSD194
+Theory of Computation	V. Nivedhitha	Charulatha Publications
+69
+CSD195
+Engineering Physics - II - Third Edition	P.K. Palanisamy	SCITECH Publications (India) Pvt Ltd
+70
+CSD196
+Engineering Mathematics - I 	G.Balaji	G.Balaji Publishers 
+71
+CSD197
+Anna  University Solved Question Papers - I Sem B.E. B.Tech - All Branches 	 	Sura Books (PVT) Ltd
+72
+CSD198
+Engineering Mathematics - I  - Anna University Q & A 	G. Balaji	G. Balaji Publishers
+73
+CSD199
+Environmental Science and Engineering	Unit - Wise Anna University Solved Q&A 	Sri Maruthi Publishers 
+74
+CSD200
+Design and Analysis of Algorithms 	S. Sharanya	Charulatha Publications
+75
+CSD201
+Artificial Intelligence 	Dr. B. Kalaavathi, P.KrishnaSankar, N.P. Shangaranarayanee	AR Publications
+76
+CSD202
+Computer Networks 	K.Muralibabu, L.Agilandeeswari	A.R.S. Publications 
+77
+CSD203
+Microprocessor and Microcontroller 	A.P. GodseDr.D.A. Godse	Technical Publications
+78
+CSD204
+Object Oriented Analysis and Design with Free Supplementary	B. Thenkalvi	Lakshmi Publications
+79
+CSD205
+Engineering Mathematics - II Anna University Q&A	G.Balaji	G.Balaji Publishers 
+80
+CSD206
+Engineering Mathematics - II 	G.Balaji	G.Balaji Publishers 
+81
+CSD207
+Software Engineering 	A.A. Puntambekar	Technical Publications
+82
+CSD208
+Engineering Physics - II -	G. Senthil Kumar 	VRB Publishers 
+83
+CSD209
+Discrete Mathematics 	G.Balaji	G.Balaji Publishers 
+84
+CSD210
+Discrete Mathematics -  Anna University Q & A 	Dr. G. Balaji	G.Balaji Publishers 
+85
+CSD211
+Discrete Mathematics -  Anna University Q & A 	Dr. G. Balaji	G.Balaji Publishers 
+86
+CSD212
+Discrete Mathematics-9th Edition	Dr. G. Balaji	G.Balaji Publishers 
+87
+CSD213
+Probability and Queing Theory  - Anna University Q & A 	N. Subramaniam	SCM publishers
+88
+CSD214
+Probability and Queing Theory  - Anna University Q & A 	Dr.G.Balaji	G.Balaji Publishers 
+89
+CSD215
+Environmental Science and Engineering	Dr. A. Kulandaisamy, M.Vigneswari, Dr. S. DaisylinAnbuSujitha	Sri Maruthi Publishers 
+90
+CSD216
+Probability and Queing Theory 	Dr.G.Balaji	G.Balaji Publishers 
+91
+CSD217
+Advanced Electronic Communications Systems - 6th Edition	Wayne Tomasi	PHI Learning Pvt Ltd
+92
+CSD218
+Fundamentals of Mobile Computing 	Prasanth Kumar Pattnaik, Rajib Mall	PHI Learning Pvt Ltd
+93
+CSD219
+Microprocessor and Microcontrollers 	M.Senthikkumar, M.Saravanan, S. Jeevananthan	Oxford Higher Education
+94
+CSD220
+Grid Computing 	Joshy Joseph Craig Fellenstein	Pearson Education
+95
+CSD221
+Artificial Intelligence 	Elaine Rich, Kevin Knight Shivashankar B Nair	MC Graw Hill Education
+96
+CSD222
+Control System Engineering 	A. NagoorKavi	BBA Publications 
+97
+CSD223
+Introduction to Automata Theory Languages, and computation - Third Edition	John E. Hopcroft, Rajeev Motwani, Jeffrey D. Ullman	Pearson
+98
+CSD224
+Digital Principles and System Design	P.Raja	SCITECH Publications (India) Pvt Ltd
+99
+CSD225
+Compiler Design	S. GodrefWinster S. Aruna Devi R. Sujatha	Enhanced Edition
+100
+CSD226
+Introduction to the Design and Analysis of Algorithms 	AnanyLevitin	Pearson
+101
+CSD227
+Distributed Systems - Fifth Edition	George Coulouris Jean Dollimore Tim Kindberg Gordon Blair	Pearson
+102
+CSD228
+Applying UML and Patterns - Intro to  OOAD and Interative Development 	Craig Larman	Pearson
+103
+CSD229
+Computer Graphics C Version	Donald D Hearn M. Pauline Baker 	Pearson
+104
+CS086139
+Anna University Question Papers Solved - Third Semester B.E. CSE 	 	Sruthi Publishers
+105
+CS086140
+Object Oriented Programming 	R. RuhinKouser	Suchitra Publications
+106
+CS086141
+Problem Solving and Python Programming 	Dr. M. Vimaladevi, B. Kiruba	Lakshmi Publications
+107
+CS086142
+Problem Solving and Python Programming 	Dr. J. Jayapriya	ARS Publications
+108
+CS086143
+Problem Solving and Python Programming 	Dr. J. Jayapriya	ARS Publications
+109	CS086144	Problem Solving and Python Programming 	Dr.S. Gunasundari Dr. S. Thanga Ramya Dr. M. Suchetha 	Magnus Publications
+110	CS086145	Data Structures 	K.Krishna Kumari, N. Rajganesh	ARS Publications
+111	CS086146	Fundamentals of Data Structures in C 	A. Nagarathinam	ARS Publications
+112	CS086147	Anna University Question Paper Solved - B.E. CSE - III Sem - All Sub	C.Rajesh, S. Kumaresan, Dr.S.Kavitha,V.R. Kavitha S.Janani and K. Tharaiselvi	Sruthi Publishers
+113	CS086148	Embedded Systems  - R 2013	Dr. S. Padma Priya 	Magnus Publications
+114	CS086149	Multi Core Arichitectures and Programming	Dr. R. Dhaya, Dr. R. Kanthavel	Magnus Publications
+115	CS086150	Software Project Management - R 2013	J. Sathya Priya	Magnus Publications
+116	CS086151	Programming in C - R 2017	Dr. S. Thanga Ramya Dr.S. Gunasundari	Sruthi Publishers
+117	CS086152	Data Ware Hosuing and Data Mining	V.R. Kavitha	Magnus Publications
+118	CS086153	Distributed Systems 	Dr. S. Padma Priya 	Magnus Publications
+119	CS086154	Principles of Compiler Design	Dr. Bharathi Ashok, D. Thenmozhi	Magnus Publications
+120	CS086155	Artificial Intelligence 	S. Kavitha V. Balasubramanian 	Magnus Publications
+121	CS086156	Total Quality Management R 2013	Dr. H. Ranganathan 	Sruthi Publishers
+122	CS086157	Mobile Computing	Dr. H. Ranganathan G. Malathi	Magnus Publications
+123	CS086158	Distributed Systems 	Dr/ P/ Meenakshidevi, M/Dhurgadevi	ARS Publications
+124	CS086159	Programming in C	S. Suganya V. Karthikeyan A. Vivekanandhan	AR Publications
+125	CS086160	Compiler Design	K.Krishna Kumari	ARS Publications
+126	CS086161	Human Computer Interaction	P. Krishna Sankar, N.P. Shangaranarayanee	AR Publications
+127	CS086162	Multi-Core Architectures and Programming 	P. Krishna Sankar, N.P. Shangaranarayanee	ARS Publications
+128	CS086163	Digital Signal Processing	B.S. Sathish Kumar, T. Karthikeyan	AR Publications
+129	CS086164	Mobile Computing	K. Muralibabu Dr.L. Agilandeeswari	Suchitra Publications
+130	CS086165	Mobile Computing 	H. Prabavathi	ARS Publications
+131	CS086166	Operating Systems 	Dr. N. Jayaprakash	Anuradha Publications 
+132	CS086167	Software Engineering 	V.R. Kavitha	Magnus Publications
+133	CS086168	Computer Architecture	Dr. N. Jayaprakash	Anuradha Publications 
+134	CS086169	Professional Ethics in Engineering	Dr. V. Jayakumar	Lakshmi Publications
+135	CS086170	Computer Architecture	Dr. M. Venkatesan Dr. P. Meenakshi Devi	AR Publications
+136	CS086171	Principles of Management 	Harold Koontz, Heinz Weihrich, A. Ramachandra Aryasri	Tata MC Graw Hill 
+137	CS086172	Big Data and Analytics 	Seema Acharya , Subhashini chellappan 	Wiley
+138	CS086173	Principles of Enterprise IT Architecture 	Sudeep Mallick, S.V. Subrahmanya and Manoj Subhadevan	Wiley
+139	CS086174	Cyber Forensics 	I.A. Dhotre	Technical Publications
+140	CS086175	Microprocessors and Microcontrollers 	N. Senthilkumar, M.Saravanan, S. Jeevananthan	Oxford University Press
+141	CS086176	Microprocessors and Microcontrollers 	N. Senthilkumar, M.Saravanan, S. Jeevananthan	Oxford University Press
+142	CS086177	Programming with JAVA 2	C.Xavier	SCITECH Publications (India) Pvt Ltd
+143	CS086178	Design and Analysis of Algorithms 	Mrs. Anuradha A. Puntambekar 	Technical Publications
+144	CS086179	Database Management Systems 	A.A. Puntambekar	Technical Publications
+145	CS086180	Operating Systems 	I.A. Dhotre	Technical Publications
+146	CS086181	Software Engineering	A.A. Puntambekar	Technical Publications
+147	CS086182	Design and Analysis of Algorithms 	Dr. K. Brindha	Suchitra Publications
+148	CS086183	Database Management Systems 	S.N. Sangeethaa C. Kotteeswari	Suchitra Publications
+149	CS086184	Software Engineering	R. Ruhin Kouser 	Suchitra Publications
+150	CS086185	Software Testing - Second Edition	Naresh Chauhan	Oxford Higher Education
+151	CS086197	Digital Circuits and Design	S. Salivahanan, S. Arivazhagan	Oxford Higher Education
+152	CS086198	JAVA - one step ahead	Anita Seth, B.L. Juneja	Oxford Higher Education
+153	CS086199	Theory of Computation	Vivek Kulkarni	Oxford Higher Education
+154	CS086200	Data Structures Using C  - Second Edtion	Reema Thareja	Oxford Higher Education
+155	CS086201	Data Communication and Networks	Bhushan Trivedi	Oxford Higher Education
+156	CS086202	Digital Electronics 	G.K. Kharate 	Oxford Higher Education
+157	CS086203	Microprocessors and Microcontrollers  - Second Edition	N.Senthil Kumar, M.Saravanan, S.Jeevananthan	Oxford Higher Education
+
+S.No
+Book No
+Book Title
+Author
+Publisher
+1
+CR6156
+51663
+Introduction to Information Retrivel	Christopher. D. Manning, Prabhakar Raghavan, Hinrich Schutze	Cambridge University Press
+2
+CR6157
+51664
+Introduction to Information Retrivel	Christopher. D. Manning, Prabhakar Raghavan, Hinrich Schutze	Cambridge University Press
+3
+CR6159
+51666
+Modern Information Retrivel	Ricardo Baeza Yates, Berthier Ribeiro Neto	Pearson
+4
+CR6160
+51667
+Modern Information Retrivel	Ricardo Baeza Yates, Berthier Ribeiro Neto	Pearson
+5
+CR6162
+51669
+Electronics and Telecommunication Engineering Volume I ESE 2018	 	Made Easy Publications
+6
+CR6164
+51671
+Electronics and Telecommunication Engineering Volume II ESE 2018	 	Made Easy Publications
+7
+CR6166
+51673
+Machine Learning	Tom M. Mitchell	McGrawHill Education (I) Pvt Ltd
+8
+CR6168
+51675
+GATE 2018 CS & IT	 	Made Easy Publications
+9
+CR6169
+51676
+GATE 2018 CS & IT	 	Made Easy Publications
+10
+CR6171
+51678
+Internet Programming	Mrs. Anuradha A. Puntambekar	Technical Publications
+11
+CR6173
+51680
+Practical Programming Second Edition(An Introduction to CS using Python3)	Paul Gries, Jennifer Campbell, Jason Montojo	Shroff Publishers & Distributors Pvt Ltd
+12
+CR6174
+51681
+Practical Programming Second Edition(An Introduction to CS using Python3)	Paul Gries, Jennifer Campbell, Jason Montojo	Shroff Publishers & Distributors Pvt Ltd
+13
+CR6177
+51684
+Think Python	Allen B Downey	Shroff Publishers & Distributors Pvt Ltd
+14
+CR6178
+51685
+Think Python	Allen B Downey	Shroff Publishers & Distributors Pvt Ltd
+14
+CR6199
+51773
+Anna University Solved Question Papers (B.E. CSE-V Semester) - All Subjects	Mr. C.Rajesh, Dr.S. Padmapriya, Mrs.Prittopaul, Dr. S. Kavitha, V.R.Kavitha	Sruthi Publishers
+15
+CR6199
+51773
+Anna University Solved Question Papers (B.E. CSE - V Semester) - All Subjects - Free Supplementary	Mr. P.Manoharan, Dr.S. Padmapriya, Mrs.Jayalakshmi, Dr.S.Kavitha, V.R. Kavitha	Sruthi Publishers
+16
+CR6199
+51773
+Anna University Solved Question Papers (B.E. CSE-V Semester) - All Subjects - Free Supplementary	Mr. C.Rajesh, Dr.S. Padmapriya, Mrs.Prittopaul, Dr. S. Kavitha, V.R.Kavitha	Sruthi Publishers
+17
+CR6200
+51774
+Anna University Solved Question Papers (B.E. CSE - V Semester) - All Subjects	Mr. C.Rajesh, Dr.S. Padmapriya, Mrs.Prittopaul, Dr. S. Kavitha, V.R.Kavitha	Sruthi Publishers
+18
+CR6200
+51774
+Anna University Solved Question Papers (B.E. CSE - V Semester) - All Subjects - Free Supplementary	Mr. P.Manoharan, Dr.S. Padmapriya, Mrs.Jayalakshmi, Dr.S.Kavitha, V.R. Kavitha	Sruthi Publishers
+19
+CR6200
+51774
+Anna University Solved Question Papers (B.E. CSE-V Semester) - All Subjects - Free Supplementary	Mr. C.Rajesh, Dr.S. Padmapriya, Mrs.Prittopaul, Dr. S. Kavitha, V.R.Kavitha	Sruthi Publishers
+20
+CR6201
+51792
+Statistics Using R	Sudha G Purohit Sharad D. Gore Shailaja R. Deshmukh	Narosa Publishing House
+21
+CR6202
+51793
+Basic Computation and Principle of Computer Programming	Suman Halder Surjakanta Sasmal	Narosa Publishing House
+22
+CR6203
+51794
+Understanding JAVA Virtual Machine	Sachin Seth	Narosa Publishing House
+23
+CR6204
+51795
+Distributed Systems Design Concepts	Sunil Kumar	Narosa Publishing House
+24
+CR6205
+51796
+Software Project Measurement Tools and Techniques	Monica Mehrotra Mukta Narang	Narosa Publishing House
+25
+CR6206
+51797
+Programming with JAVA 5e	E. Balagurusamy	McGrawHill Education (I) Pvt Ltd
+26
+CR6207
+51798
+Algorithms and Data Structures	Kurt Mehlhorn Peter Sanders	Springer International Edition
+27
+CR6208
+51799
+Programming in ANSI C 7th Edition	E. Balagurusamy	McGrawHill Education (I) Pvt Ltd
+28
+CR6209
+51800
+Programming in Scilab 4.1	Vinu V Das	New age International Publishers
+29
+CR6210
+51801
+Test Your C Skills	Yashvant P Kanetkar	BPB Publications
+30
+CR6211
+51859
+Operations Research 2nd Edition	R. Panneerselvam	PHI Learning Private Ltd
+31
+CR6212
+51860
+QUANTITATIVE APTITUDE For Competitive Examinations	Abhijit Guha	McGrawHill Education (I) Pvt Ltd
+32
+CR6213
+51861
+Advanced Algebra	Madhumangal Pal	PHI Learning Private Ltd
+33
+CR6214
+51862
+Graph Theory	G. Suresh Singh	PHI Learning Private Ltd
+34
+CR6215
+51863
+Introductory Methods of Numerical Analysis 5th Edition	S.S. Sastry	PHI Learning Private Ltd
+35
+CR6216
+51927
+Distributed Systems Concepts and Design  5th Edition	George Coulouris, Jean Dollimore, Tim Kindberg, Gordon Blair	Pearson
+36
+CR6217
+51928
+Computer Organization and Architecture 9th Edition	William Stallings	Pearson
+37
+CR6218
+51929
+Foundation of Software Testing 2E	Aditya P Mathur	Pearson
+38
+CR6219
+51930
+JAVA the complete reference 9th Edition	Herbert Schildt	McGrawHill Education (I) Pvt Ltd
+39
+CR6220
+51931
+Internetworking with TCP/IP, Principles, Protocols and Architecture 5th Edition	Douglas E. Comer	PHI Learning Private Ltd
+40
+CR6221
+51932
+Mindscapes (English for Technologies and Engineers)	Department of English, AU, Chennai	Orient BlackSwan
+41
+CR6222
+51933
+Operating System 3rd Edition	Harvey M. Deitel Paul J. Deitel David R. Choffnes	Pearson
+42
+CR6223
+51934
+SOFTWARE TESTING	Srinivasan Desikan & Gopalaswamy Ramesh	pearson
+43
+CR6224
+51935
+Modern Operating System 3e	Andrew S. Tanenbaum	PHI Learning Private Ltd
+44
+CR6225
+51936
+Computer Networks 5th Edition	Larry L. Peterson and Bruce S. Davie	Morgan Kaufmann
+45
+CR6226
+51937
+Essential Computer and IT Fundamentals for Engineering and Science Students	Dr. N.B. Venkateswarlu	S. Chand & Company Pvt Ltd
+46
+CR6227
+51938
+Introduction to Data Mining with Case Studies  3rd Edition	G.K. Gupta	PHI Learning Private Ltd
+47
+CR6228
+51939
+Know Your English	S Upendran	University Press
+48
+CR6229
+51940
+Word Power Made Easy	Norman Lewis	Penguin Books
+49
+CR6231
+51942
+GST An Analytical Approach	CA K. Ramakrishnan	dipti press
+50
+CR6232
+51943
+Fundamentals of Digital Image Processing	Anil K. Jain	PHI Learning Private Ltd
+51
+CR6233
+51944
+QUANTITATIVE APTITUDE For Competitive Examinations	Dinesh Khattar	Pearson
+52
+CR6234
+51945
+QUANTITATIVE APTITUDE For Competitive Examinations	Dinesh Khattar	Pearson
+53
+CR6236
+51947
+QUANTITATIVE APTITUDE	DR.R.S. AGARWAL	S CHAND AND COMPANY LTD
+54
+CR6237
+51948
+GATE & PGECET CSE & IT	Dasaradh Ramaiah K	PHI Learning Private Ltd
+55
+CR6238
+51949
+Compiler Design in C	Allen I. Holub	PHI Learning Private Ltd
+56
+CR6239
+51950
+Network Analysis with Applications 4th Edition	William D Stanley	Pearson
+57
+CR6240
+51951
+Parallel Computers Architeture and Programming	V. RajaRaman C. Siva Ram Murthy	PHI Learning Private Ltd
+58
+CR6241
+51952
+An Introduction to Digital Computer Design 5th Edition	V. Rajaraman T. Radhakrishnan	PHI Learning Private Ltd
+59
+CR6242
+51953
+Artifical Intelligence	R.B. Mishra	PHI Learning Private Ltd
+60
+CR6243
+51954
+A Modern Approach to Verbal & Non Verbal Reasoning	Dr. R.S. Agarwal	S. Chand & Company Pvt Ltd
+61
+CR6244
+51955
+Super Brain	 	Addone Publishing Groups
+62
+CR6245
+51956
+GATE 2018 ECE	TRISHA KNOWLEDGE SYSTEMS	PEARSON INDIA EDUCATION SERVICES PVT LTD
+63
+CR6246
+51957
+GATE 2018- CSE & IT	 	Pearson
+64
+CR6252
+52084
+An introduction to parallel programming	Peter S. Pacheco	Morgan Kaufmann Publishers
+65
+CR6253
+52085
+An introduction to parallel programming	Peter S. Pacheco	Morgan Kaufmann Publishers
+66
+CR6257
+52089
+Human - Computer Interaction ( Third Edition)	Alan Dix / Janet Finlay / Gregory D. Abowd / Russell Beale	Pearson Education Ltd
+67
+CR6258
+52090
+Human - Computer Interaction ( Third Edition)	Alan Dix / Janet Finlay / Gregory D. Abowd / Russell Beale	Pearson Education Ltd
+68
+CR6259
+52091
+Human - Computer Interaction ( Third Edition)	Alan Dix / Janet Finlay / Gregory D. Abowd / Russell Beale	Pearson Education Ltd
+69
+CR6262
+52094
+Multi-Core Programming	Shameem Akhter and Jason Roberts	BPB Publications
+70
+CR6263
+52095
+Multi-Core Programming	Shameem Akhter and Jason Roberts	BPB Publications
+71
+CR6264
+52096
+Multi-Core Programming	Shameem Akhter and Jason Roberts	BPB Publications
+72
+CR6267
+52099
+Modern Information Retrivel	Ricardo Baeza Yates, Berthier Ribeiro Neto	Pearson Education Ltd
+73
+CR6268
+52100
+Modern Information Retrivel	Ricardo Baeza Yates, Berthier Ribeiro Neto	Pearson Education Ltd
+74
+CR6269
+52101
+Modern Information Retrivel	Ricardo Baeza Yates, Berthier Ribeiro Neto	Pearson Education Ltd
+75
+CR6273
+52105
+Parallel Programming in C with MPI and OpenMP	Michael J Quinn	Indian Edition
+76
+CR6274
+52106
+Parallel Programming in C with MPI and OpenMP	Michael J Quinn	Indian Edition
+77
+CR6278
+52110
+Software Project Management - 5th Edition	Bob Hughes / Mike Cotterell / Rajib Mall	McGrawHill Education (I) Pvt Ltd
+78
+CR6279
+52111
+Software Project Management - 5th Edition	Bob Hughes / Mike Cotterell / Rajib Mall	McGrawHill Education (I) Pvt Ltd
+79
+CR6282
+52114
+Think Python - 2nd Edition	Allen B. Downey	Shroff Publishers & Distributors Pvt Ltd
+80
+CR6283
+52115
+Think Python - 2nd Edition	Allen B. Downey	Shroff Publishers & Distributors Pvt Ltd
+81
+CR6284
+52116
+Think Python - 2nd Edition	Allen B. Downey	Shroff Publishers & Distributors Pvt Ltd
+82
+CR6287
+52119
+Advanced Compiler Design and Implementation	Steven S. Muchnick	Morgan Kaufmann Publishers
+83
+CR6288
+52120
+Advanced Compiler Design and Implementation	Steven S. Muchnick	Morgan Kaufmann Publishers
+84
+CR6289
+52121
+Advanced Compiler Design and Implementation	Steven S. Muchnick	Morgan Kaufmann Publishers
+85
+CS086002
+Specimen Copy
+Principles of Operating Systems	Naresh Chauhan	Oxford University Press
+86
+CS086003
+Software Testing Second Edition	Naresh Chauhan	Oxford University Press
+87
+CS086004
+Artificial Intelligence and Intelligent Systems	N.P. Padhy	Oxford University Press
+88
+CS086005
+Data Communication and Networks	Bhushan Trivedi	Oxford University Press
+89
+CS086006
+Programming in C (R17 Syllabus)	Reema Thareja	Oxford University Press
+90
+CS086007
+Anna Un iversity Solved Question Paper (I Sem-B.E. /B.Tech )- Common to all branches	Mr.C.Rajesh,Dr.T.Senthilnathan,Mr.T.Nirubanbalu, Mr.R.Mudhukrishnan, Dr.S. Thangaramya, Dr.S. Gunasundari, Dr. M. Suchetha, R. Jayalakshmi	Sruthi Publishers
+91
+CS086008
+Mobile Computing Second Edition	Raj Kamal	Oxford University Press
+92
+CS086009
+Microprocessor and Microcontroller - Second Edition	N.Senthil Kumar, M.Saravanan, S.Jeevananthan	Oxford University Press
+93
+CS086010
+Design and Analysis of Algorithms	S. Sridhar	Oxford University Press
+94
+CS086011
+Digital Signal Processsing	Tarun Kumar Rawat	Oxford University Press
+95
+CS086012
+Digital Signal Processsing	L. Gopinath, S. Kanimozhi	Oxford University Press
+96
+CS086013
+Human Computer Interaction	Dr. V. Latha Jothi Sangeetha Guganathan	Suchitra Publications
+97
+CS086014
+Computer Networks	K. Muralibabu L. Agilandeeswari	Lakshmi Publications
+98
+CS086015
+Software Testing	R. Ruhin Kouser B. Gunasundari	Lakshmi Publications
+99
+CS086016
+Soft Computing	N. Anitha Devi	Suchitra Publications
+100
+CS086017
+Service oriented architecture	I.Sakthidevi Balakumar V. Balakumar	Suchitra Publications
+101
+CS086018
+Operating Systems	Dr. R.C. Suganthe, PCD. Kalaivaani, R. Manjuladevi	Charulatha Publications
+102
+CS086019
+Computer Networks	M. Bhanumathi	Charulatha Publications
+103
+CS086020
+Software Engineering	R. Shankar	Charulatha Publications
+104
+CS086021
+Operating Systems - Second Edition	Rohit Khurana	VIKAS Publishing House Pvt Ltd
+105
+CS086022
+Multicore Architectures & Programming	Dr. R. ManjulaDevi, M.Sangeetha, C. Sagana	Charulatha Publications
+106
+CS086023
+Human Computer Interaction	Dr. K. Somasundaram, M. Gomathy Nayagan, S. Leelavathy, R.Latha	Charulatha Publications
+107
+CS086024
+Artificial Intelligence	sudha sridhar	Charulatha Publications
+108
+CS086025
+Distributed Systems	S. Sharanya	Charulatha Publications
+109
+CS086026
+Software Testing	S. Umamaheswari, Dr. A. Bhuvaneswari	Charulatha Publications
+110
+CS086027
+Data warehousing and data mining	B.S. Charulatha Dr. S. Poonkuzhali	Charulatha Publications
+111
+CS086028
+Mobile Computing	Dr. R. ManjulaDevi, M.Sangeetha, C. Sagana	Charulatha Publications
+112
+CS086029
+Professional Ethics in Engineering	S. Chitra	Charulatha Publications
+113
+CS086030
+Design and Analysis of Algorithms	S. Sharanya	Charulatha Publications
+114
+CS086031
+Multicore Architectures & Programming	R. Ruhin Kouser	Suchitra Publications
+115
+CS086032
+Programming in C Second Edition	Amiya Kumar Rath Alok Kumar Jagadev Santhosh Kumar Swain	SCITECH Publications (India) Pvt Ltd
+116
+CS086033
+Design and Analysis of Algorithms	A.A. Puntambekar	Technical Publications
+117
+CS086034
+Mobile Computing	V. Jeyasri Arokiamary	Technical Publications
+118
+CS086035
+Software Project Management	Dr. B. Chandramouli	Charulatha Publications
+119
+CS086036
+Artifical Itelligence	Anamitra Deshmukh - Nimbalkar	Technical Publications
+120
+CS086037
+Operating Systems	I.A. Dhotre	Technical Publications
+121
+CS086038
+C# & .Net Programming	Anamitra Deshmukh - Nimbalkar	Technical Publications
+122
+CS086039
+Software Engineering	A.A. Puntambekar	Technical Publications
+123
+CS086040
+Digital Signal Processsing	Dr. J.S. Chitode	Technical Publications
+124
+CS086041
+Compiler Design	A.A. Puntambekar	Technical Publications
+125
+CS086042
+Programming in C	B.L. Juneja / Anita Seth	Cengage Learning
+126
+CS086043
+Programming in C	Dr.V. Ramesh Babu Prof. M. Muni Rathnam	VRB Publishers Pvt Ltd
+127
+CS086044
+Programming in C	Dr.V. Ramesh Babu Prof. M. Muni Rathnam	VRB Publishers Pvt Ltd
+
+TOTAL NO OF TITLES
+52
+TOTAL NO OF VOLUMES
+104
+                                                
+S.No.
+Book Title
+Author(s)
+Publisher
+Volumes
+
+1
+A Concise Introduction to Data Compression	David Salomon	
+Springer
+1
+2
+Ad Hoc Wireless Networks	C.Siva Ram Murthy, B.S.Manoj	
+Pearson
+1
+3
+Algorithm 	Sanjoy Dasgupta,christos papadimitriou,umesh vazirani	
+Tata McGraw
+Hill
+1
+4
+An Introduction to genetic algorithms	Melanie Mitchell	
+Prentice hall
+1
+5
+Applied Cryptography Protocals, Algorithms & Source code in C	Bruice Schneier	
+Wiley
+2
+6
+Cloud Application Architectures	George Reese	
+Shroff Publishers
+2
+7
+Cloud Computing	John W.Rittinghouse, James F.Ransome	
+CRC Press
+2
+8
+Cloud Computing 2nd Edition 	Dr.Kumar Saurabh	
+Wiley India 
+2
+9
+Cloud Computing -A Practical Approach 	Anthony T.Velte, Toby J.Velte, Robert Elsenpeter	
+Indian Edition 
+2
+10
+Cloud Security	Ronald L.Krutz & Russell Dean Vines	
+Wiley India 
+2
+11
+Communication networks fundamentals concepts & key architecture	Widjasa,Indra Garcia,Alberm lean	
+Mcgraw hill
+2
+12
+Component Software beyond
+object-oriented programming	Clemens Szyperlki, Dominik
+Grunty, Stephan Murer	
+Pearson
+3
+13
+Computational Intelligence	D Poole	 
+2
+14
+Computer and Communication Networks	Nader F.Mir	
+Pearson
+2
+15
+Computer Networking	James F.Kurose and Keith W.Ross	
+Pearson
+3
+16
+Computer Networks 5th Edition 	Larry L.Deterson and Bruce S.Davie	
+Elsevier
+3
+17
+Computer Security	Matt Bishop	
+Pearson Edn
+1
+18
+Computer Security	William Stallings , Lawrie
+Brown	
+pearson
+1
+19
+Crptography and Network Security	William Stallings	
+Pearson
+7
+20
+Cryptography & Networking Security	Atul Kahate	
+Tata Mcdraw
+Hill
+3
+21
+Data & Computer Communications	William stallings	
+Pearson Education
+4
+22
+Data Communications and Networking 4th Edition	Behrouz A Forouzan 	
+McGraw Hill
+3
+23
+Data Mining And Knowledge
+Discovery With Evolution
+Algorithms	Alex A. Preitas	
+Springer
+1
+24
+Distributed and Cloud Computing 	Kai Hwang, Geoffrey C.Fox. Jack J.Dongarra	
+Elsevier
+3
+25
+Distributed Computing	M.L.Liu	
+Pearson Edu
+1
+26
+Fundamentals of Database Systems 	Ramez Elmasri and Shamkant B.Navathe	
+Pearson
+6
+27
+Fundamentals of Digital image Processing	Anil K.Jain	
+Prentice hall
+1
+28
+Fundamentals of mobile and Pervasive Computing	Frank Adelstein, Sandeep
+K.S.Gupta, Golden G.Richard,
+Loren Schwiebert	
+TataMcGrawHill
+1
+29
+High performable TCP/IP networking concept,issues and solutions	Mahbub hassan,Raj jain	
+PHI
+1
+30
+High Performance communication networks	Jean Walrand, Pravin Varaiya	
+Elsevier
+1
+31
+High-speed networks and internets –performance and QoS	William Stallings	
+Pearson
+2
+32
+How to think about Algorithms	Jeff Edmonds	
+cambridge
+1
+33
+Information Security	Timothy P. Layton	
+Auerbach Pub
+1
+34
+Intelligent Data Mining	Daruan ,Guoquing,
+Chen,Etienne E.Kerre, Gerett
+Wets	
+Springer 
+1
+35
+Introduction to Algorithms	Thomas H.Cormen
+,Leiserson,Riverst	
+PHI publications
+1
+36
+Introduction to Computer Security	Matt Bishop	
+Pearson
+4
+37
+Introduction to Cryptography with Coding Theory	Wade Trappe Lawrence C.Washington	
+Pearson
+2
+38
+Introduction To Network Simulator	Jeerawat Issaiyakul Ekram Hossain	
+Springer 
+1
+39
+Mastering Cloud Computing	Rajkumar Buyya, Christian Vecchiola, S.Thamarai Selvi	
+McGraw Hill
+2
+40
+Modern Cryptography	Wenbo Mao	
+Pearson
+2
+41
+Network management principles & practice	Subramanian mani	
+Pearson education
+4
+42
+Principles of Information Security	E.Michael Whitman , Mattord	
+Cengage Learning
+2
+43
+Programming Language
+Pragmatics 3rd edition	Michael L.Scott	
+Elsevier
+3
+44
+Programming Languages	Terrence Marwin	 
+1
+45
+Programming languages 	Allen B.Tucker,Robert E.Noonan	
+Tata McGraw
+Hill
+1
+46
+Using UML Software
+Engineering with objects and components	Perdita Stevens	
+Pearson Edu
+1
+47
+Web Technologies	Jeffrey C.Jackson	
+Pearson
+3
+48
+Wireless Communication 	TL Singal	
+Tata McGraw
+Hill
+1
+49
+Wireless communication and networking	Vijay K Garg	
+Morgan Kaufmann
+3
+50
+Wireless Communication Systems	Aaodong Wang, H.Vincent	
+Pearson
+1
+51
+Wireless communications and networks 3G and beyond	ITI Saha misra	
+McGraw Hill
+1
+52
+Wireless Web Development with PHP and WAP	Ray Rischpater	 
+1
+
+
+Library Books [ Department - CSE ]
+
+1	2	3	4	5	6	7	8	9	10	...	>>
+Sl.no.	Accn. No.	Title Name	Edition	Author Name	Publisher Name	Status	Shelf
+4652	00028803	.NET AND XML	ED1STRP05	BORNSTEIN, NIEL M	O'REILLY (SPD)	Inside	-
+4654	00028805	.NET FRAMEWORK ESSENTIAL	ED3RDRP05	THAI, THUAN LAM,HOANGQ	O'REILLY (SPD)	Inside	CR/R1/D
+4655	00028806	.NET GOTCHAS 75 WAYS TO IMPROVE YOUR C # AND VB.NET PROGRAMMS	ED1ST2005	SUBRAMANIAM,VENKAT	O'REILLY (SPD)	Inside	G/RF/AL7B
+4653	00028804	.NET- A COMPLETE DEVELOPMENT CYCLE (WITH CD)	ED1STRP04	LENZ,GUNTHER MOELLER,THOMAS	PEARSON EDUCATION	Inside	CR/R1/B
+4098	00014850	0000 TO 8085 INTRODUCTION TO MICROPROCESSORS FOR ENGINEERS AND SCIENTISTS	ED1	GHOSH SRIDHAR	PRENTICE HALL OF INDIA P. LTD.	Inside	EX/R1/C
+6163	00049483	10 PRACTICE SETS COMPUTER SCIENCE & IT FOR GATE 2015	2015	DWIVEID RANSHU	ARIHANT	Outside	Outside
+2682	00009511	1000 AUTO CAD TIPS AND TRICKS	1	HEAD O GEORGE	GALGOTIA PUBLICATION PVT. LTD.	Outside	Outside
+1998	00007805	1001 WINDOWS 95 TIPS	1	PERRY,GREG	GALGOTIA PUBLICATION PVT. LTD.	Outside	Outside
+4108	00014860	101 ORACLE PROGRAMMING TUNING	ED1	KRISHNA VAIDYANATHA DESPANDE KOSTELAC	TATA MCGRAW HILL PUBLISHING COMPANY LIMITED	Inside	CR/R17/1
+500	00002007	111 CLIPPER FUNCTIONS	1	JOSE A RAMALHO	TATA MCGRAW HILL PUBLISHING COMPANY LIMITED	Inside	IT/R6/C
+5712	00039372	1PV6 NETWORK PROGRAMMING	1ST ED	ICHIROJUN HAGINOITOJUN	DIGITAL PRESS	Outside	Outside
+2364	00008460	3D GRAPHICS & ANIMATION		MARK GIAMBRANO	TECHMEDIA	Outside	Outside
+2349	00008436	3D STUDIO BEGINNERS	-	JIM LAMMERS & MICHAEL TODD PETERSEN	TECHMEDIA	Outside	Outside
+85	00000078	3D STUDIO MAX 3 FUNDAMENTALS	-	CHAKRABORTY S	TECHMEDIA	Inside	-
+4717	00029390	3DS MAN 7 BIBLE (WITHCD)	ED1STRP05	MURDOCK KELLY L	WILLEY DREAM TECH PUB.	Inside	IT/R9/D
+4718	00029391	3DS MAN 7 BIBLE (WITHCD)	ED1STRP05	MURDOCK KELLY L	WILLEY DREAM TECH PUB.	Inside	CR/R8/B
+4719	00029392	3DS MAN 7 BIBLE (WITHCD)	ED1STRP05	MURDOCK KELLY L	WILLEY DREAM TECH PUB.	Inside	IT/R9/D
+247	00000485	3DS MAX 6 ANIMATION (WITH CD)	...	FOX	TATA MCGRAW HILL PUBLISHING COMPANY LIMITED	Inside	..
+2708	00009571	5000 COMPUTER TERMS AND DEFINITIONS	1	P SINGH P VISHNU	TATA MCGRAW HILL PUBLISHING COMPANY LIMITED	Outside	Outside
+5676	00039336	555 PROGRAMS IN C++	1ST ED	AZAD AHAMAD.A.	PARVEEN PUBLICATION	Outside	Outside
+5677	00039337	555 PROGRAMS IN C++	1ST ED	AZAD AHAMAD.A.	PARVEEN PUBLICATION	Outside	Outside
+5678	00039338	60 TIPS ON OBJECT ORIENTED PROGRAMMING	1ST ED	GANESH.S.G.	TATA MCGRAW HILL PUBLISHING COMPANY LIMITED	Outside	Outside
+5416	00037455	A BEGINNOR-S GUIDE C# 3.0	1ST ED	SCHILDT HERBERT	TATA MCGRAW HILL PUBLISHING COMPANY LIMITED	Inside	CR/RF/13A
+1393	00006645	A COMPLETE GUIDE TO PCS	1	PROJECT 21	THE BUSINESS INDIA GROUP,	Outside	Outside
+3162	00010450	A COMPREHENSIVE GUIDE TO AI&EXPERTSYSTEM	1	DRANG E DINE	MCGRAW HILL	Outside	Outside
+1	2	3	4	5	6	7	8	9	10	...	>>
+
+
+
+
+

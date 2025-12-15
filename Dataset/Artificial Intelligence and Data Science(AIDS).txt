@@ -1,0 +1,603 @@
+B.TECH ARTIFICIAL INTELLIGENCE AND DATA SCIENCE
+
+B.Tech  in Artificial Intelligence & Data Science degree program has experienced an increasing demand in the Global market over the years. Artificial Intelligence & Data Science Students are transformed to industry ready professionals by building smart machines with cutting edge technologies.
+
+Artificial Intelligence and Data Sciences (AI & DS) is one of the popular courses among engineering aspirants mainly focuses on computation, analysis of algorithms, programming languages, program design, computer hardware, computer networks and problem solving skills. This program has roots in Computer Science engineering, Information Technology and Electronics and Communication engineering, mathematics, and linguistics.
+
+Artificial Intelligence and Data Sciences is inherently an interdisciplinary subject, it link to all the circuit engineering and Technology disciplines. This will help the students to understand how Artificial Intelligence and Data Sciences fits wide range of domains in the world.
+
+DURATION: 4 YEARS
+Important courses
+
+Artificial Intelligence
+Cloud Computing
+Big Data Analytics
+Augmented & Virtual Reality
+Machine Learning Techniques
+Deep Learning
+Robotic Process Automation
+Robotics
+Internet of Things
+Introduction to Data Science
+Data Visualization
+Natural Language Processing
+Geometric Modeling
+Programming for Problem Solving
+Python Programming
+Object Oriented Programming
+Web Technology
+Computer Communication Networks
+Cryptography and Network Security
+Data Structures and Algorithms
+Database Management Systems
+Distributed Computing
+
+This program prepares thestudents for career as
+Business Analyst
+Data Analyst
+Intelligence Analyst
+Data Manager
+Information Security Analyst
+Risk Analyst
+Software Developers
+Hardware Engineers
+System Design Engineer
+System Analyst and Architect
+Networking Engineers and Administrators
+Database Administrator
+web developer
+Project Team Associate and Leaders etc
+Infrastructure
+
+Artificial Intelligence and Data Science is being the most sought-after skill in the industry, KLNCE is partnering with many industries and universities in India and abroad (USA, China, Israel, Singapore and Australia). The Department has excellent infrastructure in terms of laboratories, classrooms and seminar hall etc. The department laboratories are interconnected through a well-designed seamless network with Internet facility with the speed of 224 Mbps to facilitate the student’s access to web and online resources. This helps the students to meet their demands of the regular curriculum and latest technology needs. Highly qualified and Industry certified dedicated team of well-qualified faculty members. The department constantly strives to improve its academic and industry Standards. Our students involve in developing the solutions for real time industrial problems and participate in national and international level competitions and brought many laurels.
+
+
+
+VISION
+To become a Centre of Excellence in producing competent and futuristic professionals in Artificial Intelligence and Data Science through quality Education and Research to the Society and Industry.
+MISSION
+To produce Intellectual, Innovative and Ethical Professionals by Imparting technical and industry oriented skills in Artificial Intelligence and allied areas to pursue their career in Industry and Research.
+
+PROGRAM EDUCATIONAL OBJECTIVES (PEOs)
+PEO 1	To excel in professional career and pursue higher education in the field of artificial intelligence and data science.
+PEO 2	To apply their knowledge and skills to develop innovative solutions for real world problem through lifelong learning.
+PEO 3   	To excel as socially committed engineers or entrepreneurs with good communication and team work skills with high regard to ethical and moral values.
+
+PROGRAM SPECIFIC OUTCOMES (PSOs)
+PSO 1	Ability to apply major key algorithms, techniques and theoretical findings in the filed of Artificial Intelligence, Machine Learning and Deep Learning.
+PSO 2	Ability to incorporate data science theories and methodologies into new research in data management, data visualization and statistical analysis of data.
+
+PROGRAM OUTCOMES (POs)
+
+PO1: Engineering knowledge: Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialization to the solution of complex engineering problems.
+
+PO2: Problem analysis: Identify, formulate, research literature, and analyze complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.
+
+PO3: Design/development of solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for the public health and safety, and the cultural, societal, and environmental considerations.
+
+PO4: Conduct investigations of complex problems: Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.
+
+PO5: Modern tool usage: Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modeling to complex engineering activities with an understanding of the limitations.
+
+PO6: The engineer and society: Apply reasoning informed by the contextual knowledge to assess societal, health, safety, legal and cultural issues and the consequent responsibilities relevant to the professional engineering practice.
+
+PO7: Environment and sustainability: Understand the impact of the professional engineering solutions in societal and environmental contexts, and demonstrate the knowledge of, and need for sustainable development.
+
+PO8: Ethics: Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice.
+
+PO9: Individual and team work: Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings.
+
+PO10: Communication: Communicate effectively on complex engineering activities with the engineering community and with society at large, such as, being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions.
+
+PO11: Project management and finance: Demonstrate knowledge and understanding of the engineering and management principles and apply these to one’s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments.
+
+PO12: Life-long learning: Recognize the need for, and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change.
+
+
+Events Attended by Faculty
+ACADEMIC YEAR
+NUMBER OF SEMINARS
+NUMBER OF FDPs
+NUMBER OF WORKSHOPS
+NUMBER OF GUEST LECTURES DELIVERD
+NPTEL CERTIFICATE COURSE
+OTHER ONLINE CERTIFICATE COURSE
+TOTAL
+2022-2023
+2
+6
+1
+4
+13
+2023-2024
+2
+9
+2
+1
+5
+3
+22
+
+Academic Year 2023 - 2024    [Hide Details]	Hide Details
+
+FACULTY DEVELOPENT PROGRAM ATTENDED BY FACULTY
+Academic Year 2023-2024
+S.No
+Name of the Faculty
+Date
+Topic
+Institute Name
+Sponsored by (AICTE/ AU/ IEEE/ IEI/ ISTE etc.
+Participant/ Resource Person
+1
+Dr. S. Balamurugan, AP(SG)/AI&DS	24.06.2024 to 28.06.2024	Power Quality and Energy Audit for Sustainable Development on Energy and Economic Growth	K.L.N. COLLEGE OF ENGINEERING	FDP	Participant
+2
+N.MuthamilSelvi, AP/AI&DS	24-07-2023 to 26-07-2023.	Recent Trends and Research Methodologies in Information Technology	ADITHYA INSTITUTE OF TECHNOLOGY	FDP	Participant
+28.08.2023 to 01.09.2023	Ethical Hacking Tools and Techniques	Kamaraj College of Engineering and Technology	FDP	Participant
+3
+V.Abinaya,AP/ AI&DS	28.08.2023 to 01.09.2023	Ethical Hacking Tools and Techniques	Kamaraj College of Engineering and Technology	FDP	Participant
+4
+S.Sathish Kumar, AP/AI&DS	24-07-2023 to 26-07-2023.	Recent Trends and Research Methodologies in Information Technology	ADITHYA INSTITUTE OF TECHNOLOGY	FDP	Participant
+20.11.2024  to 27.11.2024	Exploring Technological Advancements: A Voyage into Emerging Horizons	Sri S.Ramasamy Naidu Memorial College	Under DBT Star College Scheme	Participant
+01.12.2023  to 02.12.2023	Applications of Generative AI	HCL Technologies Limited, Madurai	NM-TNcpl	Participant
+5
+B.AnandaSabariRajan, AP/AI&DS	29-01-24 to 02-02-24	Software Testing	KLN college of Engineering	NaanMudhalvan Program	Participant
+6
+B.AnandaSabariRajan, AP/AI&DS	12.02.2024 to 16.04.2024	Python Programming with DJANGO Framework for Building web Application	CMR Engineering College	FDP	Participant
+
+WORKSHOPS AND SEMINARS ATTENDED BY FACULTY
+Academic Year 2023-2024
+S.No.
+Name of the Faculty
+Title of the event, workshops. Seminars
+Date
+Sponsored by (AICTE/ AU/ IEEE/ IEI/ ISTE etc.
+Venue/ place
+Participant/ Resource Person
+1
+S.Meenakshi,AP/AI&DS	Innovation and Intellectual Property Rights (IPR) Awareness Program/s	01.07.2023 to 05.08.2023	CSIR	SRM	Participant
+2
+S.Sathish Kumar, AP/AI&DS	Innovation and Intellectual Property Rights (IPR) Awareness Program/s	01.07.2023 to 05.08.2023	CSIR	SRM	Participant
+3
+S.Meenakshi,AP/AI&DS	AR, VR & MR	22.03.2024	MSME-TECHNOLOGY DEVELOPMENT CENTRE (PPDC)	Madurai	Participant
+Usage of Artificial Intelligence in Business	09.05.2024	Sourashtra Chamber of Commerce Members	Sourashtra Chamber of Commerce	Resource Person
+4
+B.AnandaSabariRajan, AP/AI&DS	AR, VR & MR	22.03.2024	MSME-TECHNOLOGY DEVELOPMENT CENTRE (PPDC)	Madurai	Participant
+
+INDUSTRIAL TRAINING ATTENDED BY FACULTY
+Academic Year 2023-2024
+S.No.
+Name of the Faculty
+Title
+Date
+Sponsored by
+Venue/ place
+1.
+Mr.S.Sathish Kumar, AP/AI&DS	Microsoft Power BI Data Analyst Associate	18.10.2023 to 22.10.2023	ICT Academy	Velammal College of Engineering and Technology
+Cybersecurity Fundamentals	02.02.2024	IBM	Online
+Microsoft copilot	3.04.2024	Skill Nation	Online
+
+Academic Year 2022 - 2023    [Hide Details]	Hide Details
+
+FACULTY DEVELOPENT PROGRAM ATTENDED BY FACULTY
+Academic Year 2022-2023
+S.No
+Name of the Faculty
+Date
+Topic
+Institute Name
+Sponsored by (AICTE/ AU/ IEEE/ IEI/ ISTE etc.
+Participant/ Resource Person
+1
+N.Muthamil Selvi, AP/AI&DS	27-06-2022 to
+2-07-2022
+(6days)	Recent Advancements and Applications of Data Science	Paavai Engineering College(online)	Institution of Engineers	Participant
+25-07-2022 to  29-07-2022 (5days)	Deep Learning Tools and its Applications	Sai Ram Engineering College(online)	ISTE	Participant
+22-08-2022 to  27-08-2022 (6days)	Amazon Web Services	Kuppam Engineering College(online)	AICTE	Participant
+15-05-2022 to  19-05-2022 (5days)	Education 5.0	Dr.M.G.R Educational and Research Institute	Academic Staff College	Participant
+2
+V.Abinaya, AP/AI&DS	02.01.2023  to 06-01-2023  (5 Days)	Recent Advancement in Artificial Intelligene & IOT	Kongunadu College of Engineering and Technology	ISTE	Participant
+19.06. 2023  to 23.06. 2023 (5 Days)	Faculty Development Program on Data Analyst	Collaboration with ExcelR	APSSDC	Participant
+
+WORKSHOPS. SEMINARS AND OTHER PROGRAMS ATTENDED BY FACULTY
+Academic Year 2022-2023
+S.No
+Name of the Faculty
+Date
+Topic
+Institute Name
+Sponsored by (AICTE/ AU/ IEEE/ IEI/ ISTE etc.
+Participant/ Resource Person
+1
+N.Muthamil Selvi, AP/AI&DS	05-08-2022, 06-08-2022 (2days)	Information Security:Analytics Tools, Use Cases and Demo	Vellore Institute of Technology (online)	School of Electronics EngineeringSENSE	Participant
+26-10-2022 (1 day)	Big Data Analytics Faculty Training Program	online	Veranda & edureka	Participant
+2
+V.Abinaya, AP/AI&DS	24-09-2022     (1Day)	Outcome based NBA Accreditatation	K.L.N College of Engineering	 	Participant
+
+
+Staff Publication
+ACADEMIC
+YEAR
+INTERNATIONAL
+JOURNAL
+NATIONAL
+JOURNAL
+INTERNATIONAL
+CONFERENCE
+NATIONAL
+CONFERENCE
+TOTAL
+2022-2023
+4
+-
+-
+-
+4
+2023-2024
+1
+-
+9
+-
+10
+
+National/International Journal - Academic Year(2023-2024)   [Hide Details]	Hide Details
+
+List of Publications of International/National Journal by Faculty
+Academic Year 2023-2024
+S.No
+Name of the Faculty
+National / International
+Title of Journal (Include the DOI,Publisher)
+SJR
+SNIP
+IPP
+H Index
+(2014)
+Month & Year of Publication
+1
+Ms.N.Muthamil Selvi, AP/AI&DS	
+International
+Title:
+“Genetic algorithm for feature selection in mammograms for breast masses classification”
+Author: Ms.N.muthamilSelvi
+Journal: COMPUTER METHODS IN BIOMECHANICS AND BIOMEDICAL ENGINEERING: IMAGING & VISUALIZATION	
+VOL. 11, NO. 7, 2757–2768
+19 Oct 2023.
+
+National/International Journal - Academic Year(2022-2023)   [Hide Details]	Hide Details
+
+List of Publications of International/National Journal by Faculty
+Academic Year 2022-2023
+S.No
+Name of the Faculty
+National / International
+Title of Journal (Include the DOI,Publisher)
+SJR
+SNIP
+IPP
+H Index
+(2014)
+Month & Year of Publication
+1
+Dr. S. Balamurugan	
+International
+Title:
+“Study of different control strategies applied to a second order nonlinear tank process”
+Author:  Dr. S. Balamurugan
+Journal: 4th  International Conference on Communication, Computing and Electronics Systems, Sep 2022 published in Lecture Notes in Electrical Engineering	
+ISSN 1876-1119
+2022
+2
+Dr. S. Balamurugan	
+International
+Title:
+“Experimental validation of direct synthesis based PI/PID controller applied to First and Second order variable area tank process”
+Author:  Dr. S. Balamurugan
+Journal: 2nd annual International Conference on Emerging Electronics and Automation	
+2022
+3
+V.Abinaya	
+International
+Title:
+“Efficient Classification of Satellite Image with Hybrid Approach Using CNN-CA”
+Author:  V.Abinaya
+Journal: International Journal of Computers Communications & Control (IJCCC)	
+ISSN 1841 - 9844
+2022
+4
+V.Abinaya	
+International
+Title:
+“Parking Space Detection Using Enhanced Image Processing by Machine Learning”
+Author: V.Abinaya, P.Karthikeyan, S.Poonkuntran
+Journal: Neuro Quantology	
+eISSN 1303 - 5150
+2022
+
+
+
+Journal Publications   [Hide Details]	Hide Details
+
+Journal Publications
+Suresh Raja, S, Mohan, V & Vijayalakshmi S, ‘Multidimensional Frequent Pattern Mining using Association rule based Constraints’ in the Springer’s (Springer Publications,UK) Proceedings of the International Conference on Distributed Computing and Internet Technology @ Kalinga Institute of Industrial Technology, Bhubaneswar, Orissa from 21st to 24th December 2005.
+
+Suresh Raja, S &Mathirajan, D 2012, ‘Partial encryption of image for protected transmission using block based transformation procedure of multimedia message’, Managerial Herald, ISSN: 978-93-80686-13-4, pp. 77-84.
+
+Suresh Raja, S& Mohan, V 2014, ‘A review on different image encryption technique for secure image transmission’, Australian Journal of Applied Sciences, vol. 8, no. 18, ISSN: 1991-8178, pp. 528-525, Annexure – II.
+
+Suresh Raja, S, Mohan, V &Vijayalakshmi, S 2015, ‘A image encryption approach using block based transformation and random phase encoding’, International Journal of Applied Engineering Research, ISSN: 0973-4562, vol.10, no. 6, pp. 13775-13788, Annexure – II.
+
+Suresh Raja, S, Mohan, V &Vijayalakshmi, S 2015, ‘Optical image encryption based on chunk transformation and a well-known ciphering’, International Journal of Applied Engineering Research, ISSN: 0973- 4562, vol. 10, no. 49, Annexure – II.
+
+Suresh Raja, S, Mohan, V &Vijayalakshmi, S 2015, ‘A image encryption algorithm based on chaotic AES algorithm related with arithmetic encoding’, International Journal of New Technologies in Science and Engineering, vol. 2, no. 1, ISSN: 2349-0780.
+
+Suresh Raja, S, Mohan, V &Vijayalakshmi, S 2015, ‘Cross vector AES (CV-AES) algorithm with DWT and RLE for image encryption and compression’, International Journal of Advancements in Computing Technology, ISSN: 2005-8039, vol. 7, No. 6, pp. 45 – 57, Annexure – II.
+
+Suresh Raja, S, Mohan, V &Vijayalakshmi, S, ‘An efficient and strong image encryption and compression using CS-AES with DWT and an enhanced known ciphering’, submitted to European Journal of Information Systems, ISSN:0960-085X, EISSN: 1476-9344, Paper ID: EJIS-ER150214, Under Review, Annexure – I.
+
+V.Mohan, S.Vijayalakshmi, S.Suresh Raja ,Journal Mining of Users Access Behaviour for Frequent Sequential Pattern From Web Logs,International Journal of Database Management Systems (IJDMS),SSN:0975-5705 (Online); 0975-5985(Print) DOI : 10.5121/ ijdms. 2010. 2304, Vol. 2, No. 3, pp. 31-45, 2010”
+
+V.Mohan, S.Vijayalakshmi, S. Suresh Raja ,Mining of Users Access Behaviour for Frequent Sequential Pattern From Web Logs, International Journal of Database Management Systems (IJDMS),ISSN:0975-5705 (Online); 0975-5985(Print) DOI : 10.5121/ ijdms. 2010. 2304, Vol. 2, No. 3, pp. 31-45, 2010.
+
+V.Mohan, S.Vijayalakshmi, S. Suresh Raja ,Constraint-Based Multidimensional Frequent Sequential Pattern in Web Usage Mining”, International Journal of Data Mining and Knowledge Engineering, Print: ISSN 0974-9683 and Online: ISSN 0974-9578, DOI: DMKE072009004 (IF 0.621)
+
+V.Mohan, S.Vijayalakshmi, S. Suresh Raja ,Mining Constraint-based Multidimensional Frequent Sequential Pattern in Web Logs, European Journal of Scientific Research, ,ISSN 1450-216X, Vol. 36, No. 3, pp. 480-490, 2009. Annexure - II
+
+S.Suresh Raja ,S.VijayalakshmiPartial Encryption of Image for Protected Transmission using Block Based Transformation procedure of Multimedia Message., Managerial Herald Bi-Annual Journal of Thoughts, ISBN : 978-93-80686-13-4,P.no 77-79,2012
+
+Dr.S. Balamurugan V. Aravind Rajan (2019) Dc Servo Motor Position Control for Sliding Mode Control Approach, Journal of Applied Science and Computations , Vol 4, Issue 3, 9 ISSN NO: 1076-5131 Page No:694 – 703
+
+S. Balamurugan, P. Venkatesh and M. Varatharajan (2017) Fuzzy Sliding mode control with Low Pass Filter to reduce Chattering effect : An Experimental validation on Quanser SRIP , Sadhana (Indian Academy of Sciences - Springer) Vol. 42, No. 10, October 2017, pp. 1693–1703.
+
+R.Ramesh, S.Balamurugan, P.Venkatesh (2013) Real Time Servo Motor Control of Single Rotary Inverted Pendulum Using Dspace , International Journal of Soft Computing and Engineering (IJSCE), ISSN: 2231-2307, Volume-3, Issue-2, pp.169-173.
+
+P. Sivachandran*, P. Venkatesh and S. Balamurugan (2011) A new real time approach using dSPACE R&D Controller Board for reactive power control by SVC in autonomous wind-diesel hybrid power systems, International Journal of Engineering, Science and Technology, Vol. 3, No. 5, 2011, pp. 30-45.
+
+Conference Publications   [Hide Details]	Hide Details
+
+Conference Publications
+Suresh Raja, S &Hema, R 2013, ‘Partial image encryption using different techniques’, National Conference on Imminent Trends in Advanced Computing and Technology–ITIACT’13, ISBN:978-81- 924922-3-0, pp. 191-197.
+
+Suresh Raja S, Praveen, B &AnahaS “Cloud Computing and its Services” National Conference on Imminent Trends in Advanced Computing and Technology–ITIACT’13, ISBN:978-81- 924922-3-0, pp. 198- 205.
+
+Suresh Raja, S, Mohan, V &Vijayalakshmi, S, ‘A image encryption method using customized AES algorithm with discrete wavelet transformation’, Proceedings in International Conference on ICCI’15 by Sethu Institute of Technology.
+
+Suresh Raja, S, Lakshmi Narasimman, N &Vijayalakshmi, S 2016, ‘DSIVPE: Diagonal Shifting with Intensity Variant Partial Image Encryption System’, Proceedings in International Conference on Innovations in Engineering and Technology ICIET’16 by K.L.N.College of Engineering.
+
+Suresh Raja, S, Mohan, V &Vijayalakshmi, S, ‘A image encryption method using customized AES algorithm with discrete wavelet transformation’, Proceedings in International Conference on ICCI’15 by Sethu Institute of Technology.
+
+S.Vijayalakshmi, V.Mohan, S. Suresh Raja ,Efficient Method for Extract Sequential Access Pattern from Large Pre Processed Web Logs, Proceeding in International Conference ICETMCA2010, Organized by MepcoSchelnk Engineering College, Sivakasi, pp. 453-458, 2010.
+
+Suresh Raja S,S.Vijayalakshmi, V.Mohan,,Efficient Method for Extract Sequential Access Pattern from Large Pre Processed Web Logs, Proceeding in International Conference ICETMCA2010, Organized by MepcoSchelnk Engineering College, Sivakasi, pp. 453-458, 2010.
+
+Suresh Raja S,V.Mohan, S.Vijayalakshmi,Mining Efficiently User Access Behaviour for frequent Sequential Pattern Mining, Proceeding in International Conference on ICDM-2010, Organized by IMT, Ghaziabad,pp. 197-208,2010
+
+V.Mohan, S.Vijayalakshmi, S.Suresh Raja ,Constraint-Based Multidimensional Frequent Sequential Pattern in Web Usage Mining, ISSN 0974-9683 and Online: ISSN 0974-9578,ISSN 0974-9683 and Online: ISSN 0974-9578
+
+Suresh Raja, S, Mohan, V &Vijayalakshmi, S ‘Optimization of Constraint Based Frequent Sequential Pattern in Web Usage Mining using Association Rule Mining’ Techniques in International Conference of ICDM 2008 held at Institute of Management Technology (IMT),Ghaziabad, India.
+
+S.Vijayalakshmi, V.Mohan, S. Suresh Raja ,Optimization of Constraint-Based Frequent Sequential Pattern In Web Usage Mining Using Association Rule Mining Techniques, Proceeding in International Conference on ICDM-2008, Organized by IMT, Ghaziabad,pp. 471-479, 2008.
+
+V.Mohan, S.Vijayalakshmi, S.Suresh Raja ,Multidimensional Frequent Pattern Mining Using Association Rule Based Constraints, International conference on ICDCIT05, Bhubaneswar, India,LNCS 3816 Springer, pp. 585-591, 2005.
+
+S. Nagammai, S. Latha, D.Pradeepkannan, A. Umarani, S. Balamurugan “Performance assessment of T-S Fuzzy gain scheduled PI control algorithm for an interacting Conical tank process” “Advances in Intelligent Systems and Computing” Springer book Series(accepted).
+
+S. Nagammai, S. Latha, D.Pradeepkannan, A. Umarani, S. Balamurugan, Design Of Fuzzy Sliding Mode Controller For An Interacting Conical Tank System, International Virtual Conference On Artificial Intelligence, 5G Communications and Network Technologies (ICA5NT 2022) held on 28 & 29 April 2022
+
+S. Balamurugan A. Umarani (2020) Study of Discrete PID Controller for DC Motor Speed Control Using MATLAB, 2020 International Conference on Computing and Information Technology, University of Tabuk, Kingdom of Saudi Arabia, Volume: 01, Issue: ICCIT- 1441, Page No.: 358 – 363, 9th & 10th Sep. 2020.
+
+Dr.S. Balamurugan, Dr. P. Venkatesh and M. Varatharajan (2017) GA based Fuzzy Sliding Mode Controller with Filter for Reducing Chattering Effect of Control Input Voltage in Nonlinear System, International Conference on Advanced Scientific Innovation in Science, Engineering and Technology (ICASISET -2019), Bharth University, 19th to 23rd April 2019
+
+Dr.S. Balamurugan V. Aravind Rajan (2019) “DC Servo Motor Position Control for Sliding Mode Control Approach”, ICRTSET’19, C.K. College of Engineering, 9 March 2019
+
+S. Balamurugan and Dr.P. Venkatesh, "Development of Inelligent control using dSPACE for standalone hybrid power generation system", (Poster Presentation) National Conference on Energy Conclave 2010 ( Smart Energy Delivery), IITK, Kanpur. ( Won third Prize)
+
+Dr.P.Venkatesh, S.Balamurugan (2014) Real Time Control of Magnetic-BallSuspension System Using dSPACE DS1104 , dSPACE User Conference 2014, Sept 12th’ 2014, India.
+
+J. Priya, S. Balamurugan and Dr.P. Venkatesh (2012) Real Time Control Of Quanser Module Using dSPACE Ds1104, International Conference on Computing and Control Engineering (ICCCE 2012), 12 & 13 April, 2012.
+
+A.Brindha, S. Balamurugan and Dr.P. Venkatesh (2011) Real Time Experiment to Determine Transfer Function of Quanser Servo Plant, 2011 International Conference on Recent Advancements in Electrical, Electronics and Control Engineering.
+
+S. Nagammai, D. Pradeep Kannan and S. Balamurugan (2010) MRAC Based PI Controller for a Coupled Conical Tank Process , First International Conference on Modeling, Control, Automation and Communication ( ICMCAC 2010), Organized by Department of Electronics and Instrumentation Engineering , Velammal Engineering College, Chennai
+
+
+ORGANIZED EVENTS
+
+CONSOLIDATED ORGANIZED EVENTS
+Event
+2022-2023
+2023-2024
+Expert Talk(CBS)/Guest Lecture	
+3
+1
+Seminar	
+2
+Workshop	
+1
+FDP	
+Value Added Course	
+1
+Total	
+3
+5
+
+Organized Events 2023-2024   [Show Details...]	Show Details...
+Organized Events 2022-2023   [Show Details...]	Show Details...
+
+
+PATENT
+
+Academic Year 2023-2024
+S.NO
+Faculty Name
+Title of Invention
+Date of Filing
+1
+Dr. S. Balamurugan, AP(SG)/AI&DS	Multi-Layered Cybersecurity Framework Using Machine Learning Algorithms	
+01.04.2024
+ARTIFICIAL INTELLIGENCE BASED NERVE ACTIVATION DEVICE FOR PARALYSIS TREATMENT	
+19.04.2024
+AGRO AI-SPRAY: AUTONOMOUS PEST MANAGEMENT SYSTEM INTEGRATING IOT AND MACHINE LEARNING	
+01.04.2024
+
+	Name	Designation	Qualification	Date of Joining	Exp. (Y.M)	
+1	DR. P.R.VIJAYALAKSHMI
+[10810001]
+	Professor	B.E.,(CSE) M.E., (CSE)., PH.D.	22-09-1999	31.1	
+2	MEENAKSHI S
+[10835002]
+	Assistant Professor 2	B.E. (CSE), M.E. (CSE)	17-04-2023	21.0	
+3	SATHISH KUMAR S
+[10835003]
+	Assistant Professor 2	B.TECH. (IT), M.E. (COMPUTER & COMMUNICATION)	01-07-2023	8.5	
+4	ANANDA SABARI RAJAN B
+[10835004]
+	Assistant Professor 2	B.E.(CSE), M.E. (DIG.COMMN.& NETWORKING), (PH.D.)	03-01-2024	10.0	
+5	MUTHAMIL SELVI N
+[10835005]
+	Assistant Professor 2	B.E.(CSE), M.E.(CSE)	09-04-2021	4.6	
+6	OHMPRIYA S J
+[10835006]
+	Assistant Professor 2	B.E.(CSE), M.E.(CSE)	22-08-2024	5.5	
+7	CHITRA DEVI M
+[10835007]
+	Assistant Professor 2	B.E. (CSE), M.TECH (I.T.), (PH.D)	06-06-2025	5.10	
+8	ILAMATHI S
+[10835008]
+	Assistant Professor 2	B.E.(ECE), M.E. (COMMN.SYSTEM)	09-07-2025	3.7	
+Supporting Faculty
+Sl.No.	Name	Designation	Qualification	Date of Joining	Exp. (Years)	
+1	SHARMILA K K
+[20826001]
+	Lab Instructor	D.E.C.E.	30-06-2011	27.11	
+2	SWAMYNATHAN R
+[20826003]
+	Lab Instructor	D.E.C.E., B.E.(CSE)	01-03-2025	9.7	
+3	NAGAJOTHI T J
+[20845001]
+	Lab Assistant	B.A. ENGLISH	22-03-2021	4.7	
+
+
+
+Reg.No.	Name	Quota	Sex	Community	Cut of Mark	State	Parent Yearly Income
+217944	SENTHIL PANDIAN G S	GOVT SEAT CATEGORY - I	M	BC	180.50	TAMILNADU	96000.00
+2212183377	SHALINI S	GOVT SEAT CATEGORY - I	F	SC	178.00	TAMIL NADU	192000.00
+356836	CORBAN ABRAHAM A	GOVT SEAT CATEGORY - I	M	BC	178.00	TAMILNADU, INDIA	300000.00
+206918	ZAYED AFEEF A	GOVT SEAT CATEGORY - I	M	BCM	177.50	TAMILNADU	72000.00
+259558	NEHASRI M S	GOVT SEAT CATEGORY - I	F	BC	177.50	TAMILNADU	72000.00
+250637	SIVARAMAKRISHNAN T S	GOVT SEAT CATEGORY - I	M	BC	177.50	TAMILNADU	72000.00
+325635	HARI HARAN A	GOVT SEAT CATEGORY - I	M	BC	175.50	TAMILNADU	72000.00
+247512	ANNAPOORANI J	GOVT SEAT CATEGORY - I	F	BC	170.50	TAMILNADU	120000.00
+315492	JITHESH T B	GOVT SEAT CATEGORY - I	M	BC	167.00	TAMILNADU	72000.00
+377956	NANDHA KUMAR R L	GOVT SEAT CATEGORY - I	M	BC	165.50	TAMILNADU	96000.00
+223440	SANTHOSH KUMAR S	GOVT SEAT CATEGORY - I	M	BC	165.50	TAMILNADU	108000.00
+275289	GNANESWARAN B S	GOVT SEAT CATEGORY - I	M	BC	164.50	TAMILNADU	96000.00
+212019	YASHICA M	GOVT SEAT CATEGORY - I	F	BC	163.50	TAMILNADU	120000.00
+330180	OM KUMAR T P	GOVT SEAT CATEGORY - I	M	BC	162.00	TAMILNADU	360000.00
+340285	ARSATH AHAMED H	GOVT SEAT CATEGORY - I	M	BCM	161.50	TAMILNADU	72000.00
+348672	SHRAYA A	GOVT SEAT CATEGORY - I	F	BC	161.00	TAMILNADU	108000.00
+402457	SURENDRAN K	GOVT SEAT CATEGORY - I	M	MBC	157.00	TAMILNADU/INDIA	500000.00
+536853	AMIRTHAVARSHINI K R	MINORITY SEAT - CATEGORY II	F	BC	149.50	TAMILNADU,	240000.00
+536753	DHARSHINI M	MANAGEMENT SEAT - CATEGORY II	F	BC	149.50	TAMILNADU	75000.00
+536718	JEYAMANALAN VISHAL S	MANAGEMENT SEAT - CATEGORY II	M	BC	147.00	TAMILNADU	250000.00
+536685	GURUPRIYA S	MANAGEMENT SEAT - CATEGORY II	F	DNC	147.00	TAMILNADU	415000.00
+253652	SUBIKSON V	GOVT SEAT CATEGORY - I	M	MBC	147.00	TAMILNADU	72000.00
+241230	DHARSHINI M	GOVT SCHOOL STUDENTS	F	BC	145.50	TAMILNADU	72000.00
+536801	HARISH P	MANAGEMENT SEAT - CATEGORY II	M	BC	144.50	TAMILNADU	500000.00
+425020	DATCHANA MOORTHI B	GOVT SCHOOL STUDENTS	M	BC	144.50	TAMILNADU	84000.00
+536668	MUTHUMARIAMMU M	MANAGEMENT SEAT - CATEGORY II	F	BC	144.50	TAMILNADU	90000.00
+536892	MOHAMED AFROOK R	MANAGEMENT SEAT - CATEGORY II	M	BCM	142.50	TAMILNADU	200000.00
+59666	SRIVATHSAN G M S	MINORITY SEAT - CATEGORY II	M	BC	142.00	TAMILNADU,INDIA	350000.00
+282320	VEERA HARSHITHA S	GOVT SEAT CATEGORY - I	F	MBC	141.50	TAMILNADU,	84000.00
+236649	SACHIN J	MANAGEMENT SEAT - CATEGORY II	M	BC	140.50	TAMILNADU	120000.00
+536663	SURYA PRAKASH P	MANAGEMENT SEAT - CATEGORY II	M	BC	140.00	TAMILNADU,INDIA	80000.00
+536856	VINOTH KUMAR A B	MINORITY SEAT - CATEGORY II	M	BC	140.00	TAMILNADU,INDIA	108000.00
+536673	JEGAN R K	MANAGEMENT SEAT - CATEGORY II	M	BC	139.00	TAMILNADU	150000.00
+536681	RATHISH T S	MINORITY SEAT - CATEGORY II	M	BC	138.50	TMAILNADU	350000.00
+273554	DIVYA SRI M	GOVT SEAT CATEGORY - I	F	DNC	138.50	TAMILNADU	1000000.00
+536698	AAKASHA ROOPAN P P	MINORITY SEAT - CATEGORY II	M	BC	136.00	TAMILNADU,INDIA	130000.00
+536701	KRISHNA K K	MINORITY SEAT - CATEGORY II	M	BC	136.00	TAMILNADU	100000.00
+536655	SANJAY S	MANAGEMENT SEAT - CATEGORY II	M	BC	135.50	TAMILNADU	108000.00
+536838	ANITHA I	MANAGEMENT SEAT - CATEGORY II	F	BC	135.50	TAMILNADU	100000.00
+536715	KIRUBA SANKAR C T	MINORITY SEAT - CATEGORY II	M	BC	135.50	TAMILNADU	98000.00
+236023	BHUVANA R	GOVT SEAT CATEGORY - I	F	DNC	135.00	TAMILNADU	200000.00
+536842	PRASATH M R G	MINORITY SEAT - CATEGORY II	M	BC	134.50	TAMILNADU	900000.00
+536716	GOWIND B M	MINORITY SEAT - CATEGORY II	M	BC	134.00	TAMILNADU	100000.00
+536669	AKSHAYA KUMAR R S	MINORITY SEAT - CATEGORY II	M	BC	132.50	TAMILNADU	180000.00
+536658	MOHANA HARI S	MANAGEMENT SEAT - CATEGORY II	M	BC	131.50	TAMILNADU	200000.00
+312453	DIVYADHARSHINI R	GOVT SEAT CATEGORY - I	F	SC	131.00	TAMILNADU	70000.00
+536656	RANJITHKUMAR K B	MINORITY SEAT - CATEGORY II	M	BC	130.00	TAMILNADU	96000.00
+536854	VISWATH B B	MINORITY SEAT - CATEGORY II	M	BC	129.50	TAMILNADU, INDIA	360000.00
+345982	MADHUMITHA M	GOVT SEAT CATEGORY - I	F	DNC	128.00	TAMILNADU	72000.00
+536742	BHARATH AMIRTHAVARSHA V R	MINORITY SEAT - CATEGORY II	F	BC	126.50	TAMILNADU	198000.00
+536678	ISVARYA G R S	MINORITY SEAT - CATEGORY II	F	BC	125.00	TAMILNADU,INDIA	480000.00
+536689	JAYASHIVESH R S	MANAGEMENT SEAT - CATEGORY II	M	BC	122.50	TAMILNADU,INDIA	500000.00
+536703	SHREESHA S R	MINORITY SEAT - CATEGORY II	F	BC	122.00	TAMILNADU	500000.00
+536831	DHANUSHKUMAR J	MANAGEMENT SEAT - CATEGORY II	M	BC	119.50	TAMILNADU	120000.00
+536710	YOKESH C	MANAGEMENT SEAT - CATEGORY II	M	DNC	118.50	TAMILNADU	200000.00
+536699	ROOPAN T S	MINORITY SEAT - CATEGORY II	M	BC	117.00	TAMILNADU INDIA	99000.00
+536729	SRIRAM R S	MANAGEMENT SEAT - CATEGORY II	M	BC	114.50	TAMILNADU	470000.00
+536684	AMRUTHA VARSHINI B	MANAGEMENT SEAT - CATEGORY II	F	BC	106.00	TAMILNADU	1000000.00
+603880	SWATHIKA S	GOVT SEAT CATEGORY - I	F	SC	105.50	TAMILNADU	175200.00
+536860	HARIHARAN S	MANAGEMENT SEAT - CATEGORY II	M	OC	97.00	TAMILNADU	250000.00
+
+
+
+Library Books [ Department - AIDS ]
+
+1	2	3	4	5
+Sl.no.	Accn. No.	Title Name	Edition	Author Name	Publisher Name	Status	Shelf
+68	00053532	A FIRST COURSE IN ARTIFICIAL INTELLIGENCE	12TH EDN 2023	DEEPAK KHEMANI	MCGRAW HILL	Inside	ADS
+69	00053533	A FIRST COURSE IN ARTIFICIAL INTELLIGENCE	12TH EDN 2023	DEEPAK KHEMANI	MCGRAW HILL	Inside	ADS
+70	00053534	A FIRST COURSE IN ARTIFICIAL INTELLIGENCE	12TH EDN 2023	DEEPAK KHEMANI	MCGRAW HILL	Inside	ADS
+86	00053755	A FOUNDATION COURSE IN HUNMAN VALUES AND PROFESSIONAL ETHICS	2ND EDN 2019	R R GAUR R ASTHANA G P BAGARIA	EXCEL BOOKS	Outside	Outside
+87	00053756	A FOUNDATION COURSE IN HUNMAN VALUES AND PROFESSIONAL ETHICS	2ND EDN 2019	R R GAUR R ASTHANA G P BAGARIA	EXCEL BOOKS	Outside	Outside
+1	00053256	COMPUTER ORGANIZATION AND EMBEDDED SYSTEM	6TH EDT	CARL HAMACHER V AND OTHERS	MCGRAW HILL	Inside	ADS/R1/1
+2	00053257	COMPUTER ORGANIZATION AND EMBEDDED SYSTEM	6TH EDT	CARL HAMACHER V AND OTHERS	MCGRAW HILL	Inside	ADS/R1/A
+3	00053258	COMPUTER ORGANIZATION AND EMBEDDED SYSTEM	6TH EDT	CARL HAMACHER V AND OTHERS	MCGRAW HILL	Inside	ADS/R1/1
+4	00053259	COMPUTER ORGANIZATION AND EMBEDDED SYSTEM	6TH EDT	CARL HAMACHER V AND OTHERS	MCGRAW HILL	Outside	Outside
+5	00053260	COMPUTER ORGANIZATION AND EMBEDDED SYSTEM	6TH EDT	CARL HAMACHER V AND OTHERS	MCGRAW HILL	Outside	Outside
+104	00053816	COMPUTER VISION USING DEEP LEARNING (NEURAL NETWORK ARCHITECTURES WITH PYTHON AND KERAS)	REPRINT YEAR 2024	VAIBHAV VERDHAN	APRESS	Outside	Outside
+105	00053817	COMPUTER VISION USING DEEP LEARNING (NEURAL NETWORK ARCHITECTURES WITH PYTHON AND KERAS)	REPRINT YEAR 2024	VAIBHAV VERDHAN	APRESS	Inside	ADS/R1/3
+106	00053818	COMPUTER VISION USING DEEP LEARNING (NEURAL NETWORK ARCHITECTURES WITH PYTHON AND KERAS)	REPRINT YEAR 2024	VAIBHAV VERDHAN	APRESS	Inside	ADS/R1/3
+6	00053261	CORE JAVA FUNDAMENTALS VOLUME-I (REVISED AND UPDATED FOR JAVA SE6)	11TH EDT2022	CAY. S HORSTMANN	PEARSON	Inside	ADS/R1/1
+7	00053262	CORE JAVA FUNDAMENTALS VOLUME-I (REVISED AND UPDATED FOR JAVA SE6)	11TH EDT2022	CAY. S HORSTMANN	PEARSON	Outside	Outside
+8	00053263	CORE JAVA FUNDAMENTALS VOLUME-I (REVISED AND UPDATED FOR JAVA SE6)	11TH EDT2022	CAY. S HORSTMANN	PEARSON	Inside	ADS/R1/1
+9	00053264	CORE JAVA VOL 1 FUNDAMENTALS	11TH EDT	CAY. S HORSTMANN	PEARSON	Outside	Outside
+10	00053265	CORE JAVA VOL 1 FUNDAMENTALS	11TH EDT	CAY. S HORSTMANN	PEARSON	Outside	Outside
+99	00053805	DATA EXPLORATION AND VISUALIZATION	FIRST EDITION NOV 2022	J.A.JEVIN, B.SUNDARESAN	LAXMI PUBLICATION	Inside	ADS / R1 / 4
+100	00053806	DATA EXPLORATION AND VISUALIZATION	FIRST EDITION NOV 2022	J.A.JEVIN, B.SUNDARESAN	LAXMI PUBLICATION	Inside	ADS / R1 / 4
+101	00053807	DATA EXPLORATION AND VISUALIZATION	FIRST EDITION NOV 2022	J.A.JEVIN, B.SUNDARESAN	LAXMI PUBLICATION	Inside	ADS / R1 / 4
+102	00053808	DATA EXPLORATION AND VISUALIZATION	FIRST EDITION NOV 2022	J.A.JEVIN, B.SUNDARESAN	LAXMI PUBLICATION	Inside	ADS / R1 / 4
+103	00053809	DATA EXPLORATION AND VISUALIZATION	FIRST EDITION NOV 2022	J.A.JEVIN, B.SUNDARESAN	LAXMI PUBLICATION	Outside	Outside
+88	00053757	DATA STRUCTURES USING C	3RD EDN 2023	REEMA THAREJA	OXFORD UNIVERSITY PRESS	Outside	Outside
+89	00053758	DATA STRUCTURES USING C	3RD EDN 2023	REEMA THAREJA	OXFORD UNIVERSITY PRESS	Outside	Outside
+1	2	3	4	5
+
+
+Books Available in Department Library
+(Transfer books from Library)
+
+1	2	3
+Sl.no.	AccessionNoOld	ItemCodeOld	TitleName	Edition	AuthorName	PublisherName
+1	00015919	IT1215	DATABASE SYSTEM CONCEPTS	ED 4TH	SILBERSCHATZ ABRAHAM KORTH HENRY F SUDARSHAN S	MCGRAW HILL
+2	00036359	IT3073	SOFTWARE ENGINEERING	8TH ED	SOMMERVILLE LAN	PEARSON EDUCATION
+3	00040509	IT3360	COMPUTER NETWORKS	4TH ED	TANENBAUM ANDRA.S.	PRENTICE HALL OF INDIA P. LTD.
+4	00042397	IT3664	SOFTWARE ENGINEERING A PRACTIONERS APPROACH	6THED	PRESSMAN ROGER.S.	TATA MCGRAW HILL PUBLISHING COMPANY LIMITED
+5	00044261	IT3899	DATA WAREHOUSING DATA MINING & OLAP	23RD RP2011	BERSON ALEX SMITH STEPHEN.J.	TMH
+6	00045666	ME/NE0173	OPERATING SYSTEM CONCEPTS	8TH ED2012	SILBERSCHATZ, ABRAHAM,ETC	WILEY
+7	00049170	EX7101	DATA COMMUNICATIONS AND NETWORKING	5TH ED	FOROUZAN	TMH
+8	00050439	IT4473	DATA MINING CONCEPTS & TECHNIQUES	3RD EDITION	HAN JIAWEI AND KAMBER MICHELINE	ELSEVIER PUBLICATION
+9	00052309	CR6307	PROGRAMMING IN ANSI C	7TH ED 2017	BALAGURUSAMY E	MCGRAW HILL
+10	00053152	EX7573	BASIC ELECTRICAL AND ELECTRONICS ENGINEERING	2ND EDT	D P KOTHARI I J NAGARATH	MCGRAW HILL
+11	00053259	ADS0004	COMPUTER ORGANIZATION AND EMBEDDED SYSTEM	6TH EDT	CARL HAMACHER V AND OTHERS	MCGRAW HILL
+12	00053260	ADS0005	COMPUTER ORGANIZATION AND EMBEDDED SYSTEM	6TH EDT	CARL HAMACHER V AND OTHERS	MCGRAW HILL
+13	00053264	ADS0009	CORE JAVA VOL 1 FUNDAMENTALS	11TH EDT	CAY. S HORSTMANN	PEARSON
+14	00053265	ADS0010	CORE JAVA VOL 1 FUNDAMENTALS	11TH EDT	CAY. S HORSTMANN	PEARSON
+15	00053269	ADS0014	DIGITAL DESIGN	6TH EDT	MORRISMANO M	PEARSON
+16	00053270	ADS0015	DIGITAL DESIGN	6TH EDT	MORRISMANO M	PEARSON
+17	00053275	ADS0020	DIGITAL DESIGN (PRINCIPLES AND PRACTICEES)	4TH EDT 2018	WAKERLY JOHN F	PEARSON
+18	00053280	ADS0025	FUNDAMENTALS OF LOGIC DESIGN	7TH EDT	ROTH, KINNEY	CENGAGE LEARNING
+19	00053285	ADS0030	INTERNET OF THINGS A HANDS -ON APPROACH	1ST EDT 2014	ARSHDEEP BAHGA VIJAY MADISETTI	UNIVERSITIES PRESS
+20	00053290	ADS0035	IOT FUNDAMENTALS NETWORKING TECHNOLOGIES, PROTOCOLS, AND USE CASES FOR THE INTERNET OF THINGS	10TH I IMPRESSION 2022	DAVID HANES	PEARSON
+1	2	3

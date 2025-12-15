@@ -1,0 +1,3908 @@
+
+VISION
+To create innovative pedagogy with the source of knowledge in the successive development of Computer Technology in current trends.
+MISSION
+To produce technically skillful, competent, employable, software professionals and researchers with social responsibilities and ethical values.
+
+
+About the Department
+MCA department was started in the year 1998 with an intake of 30 students. Intake has been increased to 60 in the year 2001.
+
+History of the department
+PROGRAM OF STUDY
+DESCRIPTION
+MCA
+Master of Computer Applications
+(Permanently Affiliated to Anna University)	Started with 30 seats in 1997  F.No.TN-50/MCP-CS/97  dt:23/12/1997 (AICTE Approved)
+Intake increased to 60 in 1999 F.No.TN-50/MCP-CS/97  dt:5/8/1999  (AICTE Approved)
+
+Accreditation Status
+Accredited by NBA-AICTE in May 2007    for 3 Years
+F.No: NBA/ACCR-242/2003 dt:22/5/2007
+Re-Accreditation Details
+Accredited by NBA-AICTE in August 2013 for 3 Years
+F.No:33-01/2010-NBA dt:14/08/2013
+Salient Features of the Department
+PROGRAM
+DESCRIPTION
+MCA
+MASTER OF COMPUTER APPLICATIONS
+(3 Years Full Time Programme)
+The Department is located in a separate double storeyed PG block of 2,520 square metre on the South Western side of the administrative Block.
+Department has 6 Class Rooms
+Department has Computer Lab with 60 systems, Computer Centre with 60 Systems, and Research Lab with 15 systems.
+Separate Library facility made available to students with 9298 books with 10 National Journals and e-journals like J-Gate and facilities such as Delnet (Exclusively for MCA).
+
+Faculty Strength
+Faculty strength is 7. At present, 3 staff members have completed their Doctorate degrees. At present 2 staff members have completed their 20 years service and 5 staff members have completed their 10 years service in the department.
+
+Funds Received from AICTE
+We have received a fund of Rs.3,21,000 for conducting Short Term Training Program in 3 Series.
+
+STTP Details
+1.
+MCA
+AICTE Sponsored STTP titled “Effective Teaching Methodologies through Optimistic Modern Teaching Aids”	Series I: 08.03.2021 to 13.03.2021	Dr. K. Mohan, Associate professor, School of Computer Science and Engineering, Vellore Institute of Technology, Vellore	5	 	44
+Series II: 19.04.2021 to 24.04.2021	Dr.K.Ramkumar, Professor
+Department of Electronics and Instrumentation Engineering
+School of EEE
+SASTRA, Deemed University, Thanjavur	4	36
+Series III: 17.05.2021 to 22.05.2021	Dr.T.SenthilKumarB.E,M,Tech,Ph.D
+Associate Professor,
+Computer Science and Engineering Department
+Amrita School of Engineering
+Amrita VishwaVidyapeetham
+Ettimadai P.O
+Coimbatore-641112,TamilNadu	2	32
+
+Graduation Results:
+MCA department has produced 100% graduation results 4 times in the years 2000, 2008, 2009 and 2011. Graduation result is more than 90% and above for all other batches except 2018.
+
+National / International Conferences
+MCA department has organized an International Conference ICIET’16 in association with Computer Science Engineering, Automobile and Electronics and Instrumentation Engineering departments. More than 100 research scholars have presented their research papers.
+MCA department has also organized three national conferences WINGS’06 (Wireless Information and Networking in Global Systems), WINGS’09 and WINGS’11 for the benefit of research community.
+
+Organized Events
+Every year, MCA department has organized numerous workshops, short term courses, and expert talks for the benefit of MCA students. We have conducted Faculty Development Programmes for the benefit of other college students
+
+Rank Holders:
+MCA department has produced 40 Anna University Rank Holders till today. Anna University is declaring 50 rank holders every year which includes rank holders from all engineering colleges. Our department has produced one or two rank holders every year. MCA department has produced a maximum of 11 rank holders in the year 2011.
+
+Consultancy:
+MCA department has implemented a consultancy project for Madurai District Tiny and Small Scale Industries Association (MADITSSIA) in the year 2003.
+
+Year
+Name of the Faculty.
+Name of the Consultancy Work
+Consultancy Amount in Rs.
+2003
+Dr M R Ilango	Membership Directory for Madurai District Tiny and Small Scale Industries Association	
+Rs.5,000
+2016- 2017
+Dr M R Ilango and           
+Dr S Naganandhini Sujatha	Automation of Ayurvedic Clinic	
+20,000
+
+Research Proposal:
+MCA department has sent many research proposal to DST, AICTE, ICMR. We have received a fund of Rs.3,21,000 to organize a STTP in 3 series in 2021.
+
+Best Practices in the Department
+S. No.
+Name of the Event
+Duration
+1.
+NPTEL Certification for Staff and Students	8 weeks – 12 weeks
+2
+Specific Campus interview oriented placement training program for students	Before On campus interviews
+3.
+Specialized training for students Training Software Development Forum (SDF)	60 hours
+4.
+Short Term /  Value Added Courses	1 month / 1 week
+5.
+Technical Symposium (VYUHAM) – Almost Every year for UG Arts college final year students	1 day
+6.
+Ideal Training Programs for UG Students	2 days in March or April month of every year
+
+Technical Symposium VYUHAM’16 organized by MCA Department
+Medals to Academic toppers sponsored by MCA staff members
+
+
+
+Program Specific Objectives
+
+PSO 1: Enables a student to implement a high performing system by selecting appropriate data model, Architecture and Platform.
+
+PSO 2: Enable the students to design and develop application software for real time systems by integrating various system based components
+
+Program Educational Objectives
+
+PEO 1: To prepare the students for the future challenges in the field of computer applications by providing strong technical foundations
+
+PEO 2: To provide students various computing skills like analysis, design, coding for the development of innovative software products to excel in their profession.
+
+PEO 3: To motivate the students to exhibit continuous improvement in their professional career through lifelong learning with societal ethics
+
+PEO 4: To motivate the students to function effectively in multi disciplinary teams, in various domains for the benefit of society
+
+Program Outcomes (Pos)
+PO1: Computational Knowledge: Apply knowledge of computing fundamentals, computing specialisation, mathematics, and domain knowledge appropriate for the computing specialisation to the abstraction and conceptualisation of computing models from defined problems and requirements.
+
+PO2: Problem Analysis: Identify, formulate, research literature, and solve complex computing problems reaching substantiated conclusions using fundamental principles of mathematics, computing sciences, and relevant domain disciplines.
+
+PO3: Design /Development of Solutions: Design and evaluate solutions for complex computing problems, and design and evaluate systems, components, or processes that meet specified needs with appropriate consideration for public health and safety, cultural, societal, and environmental considerations.
+
+PO4: Conduct investigations of complex Computing problems: Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of t h e information to provide valid conclusions.
+
+PO5: Modern Tool Usage: Create, select, adapt and apply appropriate techniques, resources, and modern computing tools to complex computing activities, with an understanding of the limitations.
+
+PO6: Professional Ethics: Understand and commit to professional ethics and cyber regulations, responsibilities, and norms of professional computing practices.
+
+PO7: Life-long Learning: Recognise the need, and have the ability, to engage in independent learning for continual development as a computing professional.
+
+PO8: Project management and finance: Demonstrate knowledge and understanding of the computing and management principles and apply these to one’s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments.
+
+PO9: Communication Efficacy: Communicate effectively with the computing community, and with society at large, about complex computing activities by being able to comprehend and write effective reports, design documentation, make effective presentations, and give and understand clear instructions.
+
+PO10: Societal and Environmental Concern: Understand and assess societal, environmental, health, safety, legal, and cultural issues within local and global contexts, and the consequential responsibilities relevant to professional computing practices.
+
+PO11: Individual and Team Work: Function effectively as an individual and as a member or leader in diverse teams and in multidisciplinary environments.
+
+PO12: Innovation and Entrepreneurship: Identify a timely opportunity and using innovation to pursue that opportunity to create value and wealth for the betterment of the individual and society at large.
+
+
+ASSOCIATION
+The MCA Department started its association in the year 2002 in the association name 'EITA'- Emerging Information Technology & Association.
+
+MCA img1
+
+This association was started with a vision of motivating students in par with current trends of the IT industry. The association activities are as follows.
+Guest Lectures are arranged regularly to students.
+Group Discussions
+Mock Interview
+Mini Projects are guided by the staff members.
+Technical Symposiums.
+Technical Seminars.
+Sports and Athletics activities in Zone and state levels.
+Industrial Visits.
+Cultural Activities conducted by other colleges.
+MCA img2
+
+Every year we organize National Level Technical Symposium for the students to enhance the multi skills of student communit
+
+
+
+Graduation results since 1997
+S.No.
+Batch
+No of students Admitted
+Number of Students Graduated
+% of Graduation
+1
+1997-2000
+21
+21
+100
+2
+1998-2001
+34
+31
+91.17
+3
+1999-2002
+59
+56
+94.91
+4
+2000-2003
+57
+51
+89
+5
+2001-2004
+60
+55
+91.67
+6
+2002-2005
+38
+36
+94.7
+7
+2003-2006
+23
+23
+100
+8
+2004-2007
+60
+60
+100
+9
+2005-2008
+58
+58
+100
+10
+2006-2009
+60
+58
+96.6
+11
+2007-2010
+120
+118
+98.3
+12
+2008-2011
+118
+111
+94.07
+13
+2009-2012
+89
+88
+98.87
+14
+2010-2013
+96
+90
+93.75
+15
+2011-2014
+102
+98
+96.07
+16
+2012-2015
+92
+88
+95.65
+17
+2013-2016
+108
+106
+98.15
+18
+2014-2017
+52
+51
+98.07
+19
+2015-2018
+58
+55
+94.82
+20
+2016-2019
+48
+34
+70.83
+21
+2017-2020
+57
+56
+98.24
+22
+2018-2021
+56
+56
+100
+23
+2019-2022
+8
+8
+100
+24
+2020-2022
+45
+45
+100
+25
+2021-2023
+60
+55
+91.67%
+26
+2022-2024
+60
+60
+100
+
+
+
+CLASS TOPPERS
+Batch 2023 – 2025
+S. No.
+Register Number
+Name of the Student
+Rank
+CGPA
+1
+910623301055
+THANUSHA B N	
+I
+9.75
+2
+910623301030
+LAKSHMI R	
+II
+9.29
+3
+910623301019
+HARINI S	
+III
+9.20
+
+Batch 2022 – 2024
+S.No
+Register Number
+Name of the student
+Rank
+CGPA
+1
+910622301041
+SAHANA SHREE K G
+I
+9.708
+2
+910622301039
+ROSHINI K P
+II
+9.607
+3
+910622301052
+THEJASVANI R
+III
+9.36
+
+Batch 2021 -2023
+S.No
+Register Number
+Name of the student
+Rank
+CGPA
+1
+910621301032
+R.Priyadharshini
+I
+9.49
+2
+910621301054
+S.Vikas
+II
+9.34
+3
+910621301003
+G.R.Anitha
+III
+9.31
+
+Batch 2020-2022
+S.No
+Register Number
+Name of the student
+Rank
+CGPA
+1
+910620301031
+RENGA RAJESWARI J
+I
+9.584
+2
+910620301032
+SARANYA M
+II
+9.393
+3
+910620301016
+KATHIJA FATHIMA J
+III
+9.348
+
+Batch 2019 – 2022
+S.No
+Register Number
+Name of the student
+Rank
+CGPA
+1
+910619621004
+SHANMUGA SELVI S
+I
+9.361
+2
+910619621001
+JOSEPH CAMILLUS A
+II
+9.05
+3
+910619621008
+VIGNESHWARAN C
+III
+8.975
+
+Batch 2018 – 2021
+S.No
+Register Number
+Name of the student
+Rank
+CGPA
+1
+910618621322
+P.S. Pavithra
+I
+9.45
+2
+910618621337
+T.K. Swetha Sri
+II
+9.42
+3
+910618621332
+V.Shamini
+III
+9.26
+
+Class Toppers 2015 -2018
+S.NO
+Roll No
+Name
+Percentage
+1.
+168921
+R.Uma Devi	
+8.56
+2.
+168949
+S.Preethi Kamatchi	
+8.44
+3.
+168913
+S.Abhishek	
+8.36
+4.
+168930
+M.Ranjitha	
+8.36
+5.
+168948
+T.S.HariVignesh	
+8.24
+6.
+168904
+B.Renuka Devi	
+8.12
+
+Class Toppers 2014-2017
+S.No
+Rollno
+Reg No
+Name
+CGPA
+1
+158926
+910614621338
+SOWMYA S	
+8.44
+2
+148303
+910614621008
+SOWMIYA V	
+8.429
+3
+158901
+910614621330
+SARATHKUMAR K	
+8.24
+4
+158927
+910614621321
+NITHYA R	
+8.2
+5
+158920
+910614621303
+AGITHA SHARON R	
+8.173
+
+Anna University Exam - Class Toppers
+2012-2015 Batch
+SI.No
+Roll No
+Reg.No
+Name of the student
+GPA Scored
+1
+128101
+910612621009
+M.DIVYABHARATHI
+8.83
+2
+128025
+910612621043
+O.PONPANDIAMMAL
+8.63
+3
+138901
+910612621310
+S.MAHESWARI
+8.64
+4
+128019
+910612621063
+G.UMAMAHESWARI
+8.60
+5
+128008
+910612621001
+S.AARTHY
+8.56
+
+2011-2014 Batch
+SI.No
+Roll No
+Reg.No
+Name of the student
+GPA scored
+1
+118023
+910611621018
+S.BHUVANESWARI
+8.71
+2
+118010
+910611621038
+V.KATHIRAVAN
+8.62
+3
+118011
+910611621105
+T.VINISH MARY
+8.61
+4
+118101
+910611621094
+M.SRIDEVI
+8.57
+5
+118045
+910611621057
+K.MOHANASINDHU
+8.53
+
+2010-2013 Batch
+SI.No
+Roll No
+Reg.No
+Name of the student
+GPA Scored
+1
+108016
+105904536073
+L.E.RASIKA
+9.0
+2
+108105
+105904536009
+T.M.ARUNA
+8.90
+3
+108120
+105904536087
+L.C.SUDHAN
+8.84
+4
+108005
+105904536076
+P.REVATHY
+8.70
+5
+108303
+105904536055
+J.PANDI PRIYA
+8.63
+
+2009-2012 Batch
+SI.No
+Roll No
+Reg.No
+Name of the student
+GPA Scored
+1
+098015
+90409535084
+R.VIDHYA
+9.06
+2
+098104
+90409535078
+S.S.SUBHA
+8.83
+3
+098027
+90409535006
+M.AROCIKYA MERCY
+8.81
+4
+098008
+90409535031
+S.JETA PRIYA
+8.75
+5
+098019
+90409535067
+K.RAMYA
+8.73
+
+
+Rank holders of University Examinations
+
+Batch Year	Branch	No. of Rank Holders
+2015 - 2018	M.C.A	1
+2013 - 2016	M.C.A	2
+2012 - 2015	M.C.A	4
+2011 - 2014	M.C.A	1
+2010 - 2013	M.C.A	5
+2009 - 2012	M.C.A	11
+2008 - 2011	M.C.A	7
+2007 - 2010	M.C.A	4
+2005 - 2008	M.C.A	1
+2004 - 2007	M.C.A	1
+2001 - 2004	M.C.A	1
+2000 - 2003	M.C.A	1
+1999 - 2002	M.C.A	1
+Total - 40
+
+
+Batch Year
+
+2015 - 2018
+UNIVERSITY RANK HOLDERS
+
+ANNA UNIVERSITY RANK HOLDER 2012 – 2015 BATCH
+
+Sl.No.
+University Reg. No.
+Name of the Student
+Branch
+CGPA
+Rank
+1
+910612621009
+DIVYABHARATHI M	
+M.C.A.
+(04)
+8.84
+26
+2
+910612621310
+MAHESWARI S	
+8.65
+45
+3
+910612621043
+PON PANDIAMMAL O	
+8.65
+45
+4
+910612621063
+UMA MAHESWARI G	
+8.60
+50
+2010-2013 Batch Rank Holders
+S.No.
+University Reg. No.
+Name of the student
+CGPA
+Rank
+1.
+105904536073
+Rasika L E	
+9.04
+3
+2.
+105904536009
+Aruna T M	
+8.89
+9
+3.
+105904536087
+Sudhan L C	
+8.81
+10
+4.
+105904536076
+Revathy P	
+8.64
+17
+5.
+105904536055
+Pandi Priya J	
+8.64
+17
+ 2009-2012 Batch Rank Holders
+S.No.
+University Reg. No.
+Name of the student
+CGPA
+Rank
+1.
+90409535084
+Vidhya R	
+9.07
+05
+2.
+90409535078
+Subha S S	
+8.83
+20
+3.
+90409535006
+Arockia Mercy M	
+8.77
+26
+4.
+90409535031
+Jeya Priya S	
+8.76
+27
+5.
+90409535067
+Ramya K	
+8.73
+29
+6.
+90409535087
+Vijayalakshmi V	
+8.69
+31
+7.
+90409535068
+Rasidhabegam M	
+8.67
+33
+8.
+90409535075
+Shanthi K	
+8.62
+38
+9.
+90409535021
+Divya R	
+8.59
+41
+10.
+90409535014
+Bowsiabanu S	
+8.58
+42
+11.
+90409535013
+Benilda Rani A	
+8.57
+43
+ 2008-2011 Batch Rank Holders 
+S.No
+University Reg. No.
+Name of the student
+CGPA
+Rank
+1.
+90408535070
+Roobini S R	
+8.818
+8
+2.
+90408535108
+Venkatalakshmi G	
+8.612
+26
+3.
+90408535100
+Thangameenakshi R	
+8.529
+36
+4.
+90408535017
+Divyarani S S	
+8.521
+37
+5.
+90408535105
+Vaishnavi T S	
+8.504
+39
+6.
+90408535006
+Arunlal T K	
+8.488
+41
+7.
+90408535118
+Vinothini P B	
+8.438
+47
+ 2007-2010 Batch Rank Holders
+S.No
+Name of the student	
+Rank
+1.
+Vaishnavi P R	
+31
+2.
+Preethimai A D	
+37
+3.
+Archana  Mai M S M	
+46
+4.
+Radha M	
+48
+2005-2008 Batch Rank Holders
+S.No
+Name of the student
+Rank
+1.
+Shalini A L
+47
+ 2004-2007 Batch Rank Holders
+S.No
+Name of the student
+Rank
+1.
+Nithya R
+39
+
+
+
+ Placement details
+
+Batch: 2024 – 2026
+List of Placed Students through Online and Offline interviews
+                  
+As on 09.08.2025   
+S.NO
+ROLL NUMBER
+STUDENT NAME
+COMPANY NAME
+1
+248109
+N J Sowmiya	Solverminds
+
+Batch: 2023 – 2025
+List of Placed Students through Online and Offline interviews  
+S.NO
+ROLL NUMBER
+STUDENT NAME
+COMPANY NAME
+1
+238109
+K.K.Lakshmi Priya	Solverminds
+2
+238124
+K.J.Abishek	Solverminds
+3
+238115
+M J Akash	KPMG, Bangalore
+4
+238120
+H.Avinesh	Dot Com Infoway
+
+2022-2024 BATCH
+                                                                                                  
+Sl.No. 
+Roll No.
+Student Name
+Company
+1
+228319
+NAGARJUN  N S	Relevantz
+2
+228102
+SAHANA SHREE  K  G	Educational Initiatives Private Limited (EI)
+3
+228109
+VENKATESH  K J	Aptean
+4
+228104
+ARJUNAN S	Sketch Brahma Technologies
+5
+228003
+HAFIL  M	HCL
+6
+228120
+JEYARAM  P G	Nextwebby
+7
+228006
+PALANIAPPAN  K	Nextwebby
+8
+228008
+KALIMUTHU  B	Nextwebby
+9
+228107
+HARSHINI  R V	Accenture
+
+2021-2023 BATCH
+S.NO
+ROLL NUMBER
+STUDENT NAME
+COMPANY NAME
+1
+218321
+VIKAS  S	Zoho
+2
+218343
+SHAKILA YOGAVATHI  I	Aspire Systems
+3
+218329
+NIKHIL  S  R	Netlink Digital Solutions
+4
+218104
+VISHNU PRIYA  R V	Jayashree Spun Bond
+5
+218314
+RISHI PRIYA  V	Bass Enterprises Data Solutions
+
+PLACEMENT YEAR 2019-2022
+S.NO
+ROLL NUMBER
+STUDENT NAME
+COMPANY NAME
+1
+208003
+M Preity Lekha	TCS and IBM
+2
+208306
+G.Tamilrasi	TCS and Centizen
+3
+208006
+SHAMELI V	Aspire System
+4
+208105
+VENKATES M.S
+5
+198001
+RAJA R
+6
+208326
+MANJAMALAI M	BUDDI_AI 
+7
+208101
+K N Nagaraj	Solverminds
+
+PLACEMENT YEAR - 2018-2021
+S.NO
+ROLL NUMBER
+STUDENT NAME
+COMPANY NAME
+1
+188303
+Atchayah	Tata Consultancy Services (TCS)
+2
+198939
+J Barveen
+3
+198922
+S Arjun
+4
+198926
+TB Raahul Prasad
+5
+198932
+M.V.Saswath
+6
+198938
+V.Shamini
+7
+198915
+T K Swetha Shri
+8
+198921
+K Thirumurugan	INFOSYS
+9
+198901
+P.S.Pavithra	ASPIRE SYSTEM
+10
+188004
+P.S.Ganesh	SYNTEL
+11
+198905
+K Nagalakshmi	PROSPEROUS INFOTECH
+12
+188001
+K Muthu Elango	DILIGENT SQUAD
+13
+188101
+A.T.Akash	ON MOBILE GLOBAL
+14
+198933
+K.Maideen Basha	CLOUDX
+15
+198919
+T.L.RamPrasath	IMPIGER
+
+PLACEMENT DETAILS-YEAR 2017-2020
+S.NO	ROLL NUMBER	STUDENT NAME	COMPANY NAME
+1
+188931
+T.B.Krishna Kumar	DOTCOM INFOWAY
+2
+188921
+S.Suresh Rajan
+3
+188911
+K.A.Balaji	I-EXCEED Technology
+4
+188947
+P.Pratheep
+5
+178105
+J.G.Ananthan	TCS
+6
+188914
+N.C.Sivaranjani
+7
+188925
+S.Yoga Lakshmi
+8
+188941
+A.Siva Priya
+9
+188937
+R.H.Amrish Kumar	JUNAI HUB
+10
+188944
+R.Vinoth kumar
+11
+188910
+K.S.Prasanna Kumar-	Yethi Consultancy
+12
+188907
+V.Yuvaraj
+13
+178301
+S.Vihal Chellam	Vyukshathriya Technologies
+14
+178305
+S.Sushma
+15
+188943
+A.Lakshmi Narayanan	SMI
+16
+188939
+O.Nivethitha
+17
+188917
+M.Subash	Tech Mahindra
+18
+188902
+V.Suresh Kumar
+
+PLACED STUDENT DETAILS (2016-2019)
+S.No
+Roll No
+Placed Students Name
+Employer Name
+Place
+1.
+178907
+T.D.Monisha	Aricent	
+Chennai
+2.
+178914
+R.Richard	CHAINSYS	
+Chennai
+3.
+168001
+Yogesh  P	Zencode	
+Chennai/Bangalore
+4.
+168302
+Karthika  P	Zencode	
+Chennai/Bangalore
+5.
+178923
+R.Shanmugam	Zencode	
+Chennai/Bangalore
+6.
+178914
+R.Richard	Solverminds	
+Chennai
+7.
+178925
+L.Santhosh Kanna	Silicon Software	
+Madurai
+8.
+178912
+S.Pradeep	Silicon Software	
+Madurai
+9.
+178940
+N.Sirajudeen	Silicon Software	
+Madurai
+
+PLACED STUDENT DETAILS (2015-2018)
+S.No
+Roll No
+Placed Students Name
+Employer Name
+Place
+1.
+168908
+A.K. VINOTHKUMAR	Surya Informatics Pvt., Ltd.	
+Chennai
+2.
+168949
+S.PREETHIKAMATCHI 	Surya Informatics Pvt., Ltd.	
+Chennai
+3.
+168930
+M.RANJITHA 	Surya Informatics Pvt., Ltd.	
+Chennai
+4.
+168914
+PRADEEPSHANKAR  N	Paramount Textiles Pvt., Ltd	
+Madurai
+5.
+168904
+RENUKA DEVI  B	Paramount Textiles Pvt., Ltd	
+Madurai
+6.
+168949
+S.PREETHIKAMATCHI 	Paramount Textiles Pvt., Ltd	
+Madurai
+7.
+168930
+M.RANJITHA 	Paramount Textiles Pvt., Ltd	
+Madurai
+8.
+168950
+B.MEENA 	Paramount Textiles Pvt., Ltd	
+Madurai
+9.
+168952
+S. APARNA	Paramount Textiles Pvt., Ltd	
+Madurai
+10.
+158101
+GOWTHAM RAJ  M G	Sree Mookamigai Infotech	
+Madurai
+
+Placed Students Details (2013-2016 batch) as on April 2016
+S.NO
+ROLL NO
+PLACED STUDENTS NAME
+EMPLOYER NAME
+PLACE
+1
+148953
+N.J. Naga Nandhini
+TCS
+Chennai
+2
+148912
+C.Divya
+TCS
+Chennai
+3
+138103
+T.B.Vasudevan
+Wipro
+Chennai
+4
+138016
+K.Eswara Subramanian
+Wipro
+Chennai
+5
+148922
+J.Mohammed Abdul Kadhir
+Wipro
+Chennai
+6
+148926
+G.J.Roobini
+Wipro
+Chennai
+7
+138001
+V.Pavithra
+Wipro
+Chennai
+8
+138105
+A.B.Anandhi
+Wipro
+Chennai
+9
+138006
+K.Karthick
+Wipro
+Chennai
+10
+148901
+A.Thivyaprabha
+Wipro
+Chennai
+11
+138013
+V.Jeyashree
+Wipro
+Chennai
+12
+138014
+V.Amaliya Jessi
+Wipro
+Chennai
+13
+138028
+T.Rajkumar
+Fleet Studio
+Chennai
+14
+138021
+S.Prakash
+Fleet Studio
+Chennai
+15
+138018
+K.Yogeswaran
+10Decoders
+Chennai
+16
+138015
+S.Murugan
+10Decoders
+Chennai
+17
+138102
+N.B.Kumaran
+10Decoders
+Chennai
+18
+138026
+B.G.Pradeep Babu
+10Decoders
+Chennai
+19
+138029
+K.Ramakrishnan
+10Decoders
+Chennai
+20
+138025
+S.Kameswaran
+10Decoders
+Chennai
+21
+138102 *
+N.B.Kumaran
+Corent Technology
+Chennai
+22
+138026 *
+B.G.Pradeep Babu
+Corent Technology
+Chennai
+23
+138027
+S.Mohammed Yousuff
+ARK Infotech
+Madurai
+24
+138309
+S.Pandiyarajan
+Nissan Motor Corporation
+Chennai
+*Dual Placement
+
+Placed Students Details (2012-2015 batch)
+S.NO
+ROLL NO
+PLACED STUDENTS NAME
+EMPLOYER NAME
+PLACE
+1
+128101
+Divya Bharathi
+TCS
+Chennai
+2
+128032
+Monicca Sundaramoorthy S
+VERNALIS
+Chennai
+3
+128047
+Lupna Parveen
+VERNALIS
+Chennai
+4
+128009
+Nirmalraj
+VERNALIS
+Chennai
+5
+128008
+Aarthy.S
+Eysium Technology
+Madurai
+6
+128047
+Lupna Parveen
+Eysium Technology
+Madurai
+7
+128101
+Divya Bharathi
+Eysium Technology
+Madurai
+8
+128031
+Shobana
+Eysium Technology
+Madurai
+9
+128002
+Ramya.M
+Eysium Technology
+Madurai
+10
+128011
+Niranjana
+Eysium Technology
+Madurai
+11
+128035
+Agalya
+Eysium Technology
+Madurai
+12
+138912
+Senthil Kumar
+Eysium Technology
+Madurai
+13
+128311
+Karthick.M
+Eysium Technology
+Madurai
+14
+128021
+Manimaran
+Eysium Technology
+Madurai
+15
+138918
+Satheesh Kumar.C.B
+ENVI Technology
+Chennai
+16
+138904
+Kalirajan.A
+ENVI Technology
+Chennai
+17
+138914
+Sudharsan.T
+ENVI Technology
+Chennai
+18
+138920
+Kaviyarasan
+ENVI Technology
+Chennai
+19
+138926
+Veernan
+ENVI Technology
+Chennai
+20
+128032
+Monicca Sundaramoorthy S
+Aricent
+Chennai
+21
+128035
+Agalya
+WIPRO
+Cochin
+22
+138906
+Akilesh Kumar
+SRM Info Tech
+Chennai
+23
+128014
+Venkatesh .G
+Chainsys
+Chennai
+24
+128032
+Monicca Sundaramoorthy S
+WIPRO
+Chennai
+25
+128002
+Ramya.M
+WIPRO
+Chennai
+26
+128008
+Aarthy.S
+WIPRO
+Chennai
+27
+128016
+Venothini
+WIPRO
+Chennai
+28
+128034
+Manjula.P
+WIPRO
+Chennai
+29
+128030
+Monika.P
+WIPRO
+Chennai
+30
+128311
+M.Karthik
+TVS Infotech
+Chennai
+31
+138914
+Sudharsan.T
+Ethnus Training Divison
+Bangalore
+32
+128043
+VIGNESH  S
+Infofaces
+Chennai
+33
+128106
+KARTHICK  N  G
+Infofaces
+Chennai
+34
+128052
+SUNDAR K
+Infofaces
+Chennai
+35
+128104
+JEYA G P
+Fleet Studio
+Chennai
+36
+128043
+VIGNESH  S
+Star Technologies
+Madurai
+37
+128106
+KARTHICK  N  G
+Star Technologies
+Madurai
+38
+138925
+SUDHERSUN C B
+Star Technologies
+Madurai
+39
+128305
+Guruprasath
+National Informatic Centre
+Delhi
+
+Placed Students Details [2011 - 2014 batch]
+S.No
+Roll No
+Name of the Student
+Company
+1
+118022
+ANAGHA.S
+TCS
+2
+118016
+VIJAYAKUMAR N
+Solvering Minds Solutions & Technologies
+3
+118122
+DEEPIKA RANI S D*
+CSS Corp Pvt
+4
+118005
+NAGESWARI  R
+Crystal Technologies
+5
+118119
+KRISHNA KUMAR A G
+Apptivo Software Pvt Ltd
+6
+118323
+VIGNESHVAR A
+Icast system private Ltd.,
+7
+118122
+DEEPIKA RANI S D*
+HCL technologies
+8
+118102
+SARAVANAPANDITH  K G
+ICICI BANK
+
+LIST OF STUDENTS PLACED
+2010 - 2013 batch
+
+S.No
+Roll No
+Name of the students
+Company Name
+1
+108016	Rasika.L.E*	
+TCS
+2
+108105	Aruna T.M*
+3
+108120	Sudhan.L.C*
+4
+108005	Revathy.P
+5
+108303	Pandi priya.J
+6
+108020	Ashokchakravarthi .N*
+7
+108321	Vinolaraj	
+ABT Industries
+8
+108104	K.Janakiraman	
+AAS Technologies Pvt. Ltd.
+9
+108315	K.Dhivya
+10
+108032	V.Vairaganesh*	
+Elysium Technologies
+11
+108012	M.C.Jerald*
+12
+108020	Ashokchakravarthi .N
+13
+108023	M.Raja Rajeshwari
+14
+108120	Sudhan.L.C
+15
+108018	R.Aartheeswari*
+16
+108016	Rasika.L.E
+17
+108105	T.M. Aruna	
+Hakuna Matatta
+18
+108017	G.Alagu Jeyaraj
+19
+108002	M.Karthikeyan
+20
+108305	S.Karthika
+21
+108007	K.M.Krishnakumar*	
+Beeflex
+22
+108032	V.Vairaganesh	
+Aspin
+23
+108130	V.J.Karthikeyan	
+ICICI Bank
+24
+108116	N.K.Rajakrishna	
+Sun Visions Softwares
+25
+108022	M.Hemalatha
+26
+108018	R.Aartheeswari	
+HCL BServ
+27
+108012	M.C.Jerald
+28
+108031	R.Anandkumar	
+SUMTWO
+29
+108113	A.G.Vaishnavi
+30
+108026	R.Karthik Murugan	
+EXL infotel
+31
+108007	K.M.Krishnakumar	
+Orionis Tech
+32
+108018	R.Aartheeswari	
+Acliv Tech
+33
+108131	J.P.Manikandan
+34
+108128	C.S.Karthikeyan	
+Optisol solutions
+35
+108309	S.K.Sivaraj
+36
+108030	R.Anandkumar*
+37
+108133	T.H.Senthil Kumar	
+MIMSYS
+* - Dual Placement
+
+LIST OF STUDENTS PLACED
+(2009 – 2012)
+Sl.No
+Name of the Student
+Name of the Company
+1
+V Vijayalakshmi	
+TCS
+2
+D.Ganesh Kumar	
+TCS
+3
+K.Ramya	
+TCS
+4
+J.V.Kumaresh Babu	
+TCS
+5
+R.Vidhya	
+TCS
+6
+T.Padmanabhan	
+TCS
+
+LIST OF STUDENTS PLACED (ON CAMPUS)
+(2008 – 2011)
+Sl.No
+ROLL NO
+PLACED STUDENT'S NAME
+EMPLOYER NAME
+1
+088008
+KARTHICK DINESH M K 	
+Abiba
+2
+088020
+ATHILAKSHMI S	
+Aricent
+3
+088125
+BALAJI B L	
+Aricent
+4
+088102
+JEGATHEESWARAN B S	
+Aricent
+5
+088016
+JEYA MURUGAN B	
+Aricent
+6
+088122
+KISHORE BABU A V	
+Aricent
+7
+088002
+KRISHNAPRIYA C R	
+Aricent
+8
+088006
+SATHISH KUMAR S	
+Aricent
+9
+088137
+SURESH BABU M P	
+Aricent
+10
+088026
+THAVAMANI M	
+Aricent
+11
+088116
+MEENA KUMARI R S **	
+Aricent
+12
+088001
+YADEESH KUMAR K M **	
+Aricent
+13
+088302
+NIVETHA V **	
+Emphasis
+14
+088005
+DHIVYA V	
+Hexaware
+15
+088152
+ARUNLAL T K	
+HP
+16
+088107
+MURALI N C	
+HP
+17
+088304
+POORNISHA G	
+HP
+18
+088028
+SATHYAVATHI K	
+HP
+19
+088009
+SHARAFATH NISHA K	
+HP
+20
+088138
+KANAGESWARI M S	
+HP 
+21
+088116
+MEENA KUMARI R S **	
+HP 
+22
+088001
+YADEESH KUMAR K M **	
+HP 
+23
+088302
+NIVETHA V **	
+Sutherland
+24
+088119
+OMPRAKASH A K	
+Syntel
+25
+088105
+KARTHIK B R 	
+Syntel
+26
+088101
+ASHAMAI C	
+Syntel
+27
+088318
+RAMARAJ P	
+Syntel
+28
+088333
+BALAKUMAR R	
+Syntel
+29
+088127
+ROOBINI S R **	
+Syntel
+30
+088128
+DEEPIKA S	
+Syntel
+31
+088331
+SHENOZDHEEN S 	
+Syntel
+32
+088301
+SIVA GANESAN R 	
+Syntel
+33
+088132
+KRISHNAKUMAR T S 	
+Syntel
+34
+088005
+DHIVYA V 	
+Syntel
+35
+088104
+VENGATESH TR	
+Vanenburg
+36
+088127
+ROOBINI S R **	
+Verizon
+37
+088126
+VENKATESH KUMARAN A J	
+Virtusa
+
+** - Dual Placement
+
+LIST OF STUDENTS PLACED (ON CAMPUS)
+(2007-2010)
+Serial No
+Name Of The Student
+Name Of the Company
+1
+M.Radha	ARICENT
+2
+T.Sandhiya	SLASH SUPPORT
+3
+S.Vidhya	SLASH SUPPORT
+4
+S.Meena	SLASH SUPPORT
+5
+K.R.Poornima Devi	SLASH SUPPORT
+6
+S.Vigneswaran	ROLAN Tech
+7
+B.A.Venkatesh	ROLAN Tech
+8
+M.S.K. Saravana Kumar	ROLAN Tech
+9
+T.K. Senthil Kumar	ROLAN Tech
+10
+K.Palani Vel	ROLAN Tech
+11
+K.S. Omnath	ROLAN Tech
+12
+A.D.PreethiMai	ROLAN Tech
+13
+J.G. Ramesh Babu	ROLAN Tech
+14
+N. R. Balaji	TCS
+15
+M.K. Deepak Kumar	TCS
+16
+T. M. Saravanan	TCS
+17
+P R.Vaishnavi	TCS
+18
+N.K.Haribabu	Virtusa
+19
+G.J. Hemalatha	Virtusa
+20
+S.Vigneshwaran	Virtusa
+
+LIST OF STUDENTS PLACED (ON CAMPUS)
+(2006-2009)
+Serial No
+Name Of The Student
+Name Of The Company
+1
+Lakshmi Kanthan	TESCO
+2
+G.R.Parvathy	CITY GROUP
+3
+G.Barath	SPECTRUM
+4
+A.M.Hemalatha	SPECTRUM
+5
+I.Janani	SPECTRUM
+6
+R.V.Prem Nisha	SPECTRUM
+7
+J.Karthick Babu	SPECTRUM
+8
+N.R.Anusha	SPECTRUM
+9
+E.S.Chandravathi	ARICENT
+10
+B.D.Senthil Kumar	ARICENT
+11
+K.Subhasini	ARICENT
+12
+J.Shalini	ARICENT
+13
+K.Bala Kumar	ARICENT
+14
+R.Sudha Priya Dharshini	ARICENT
+15
+G..J. Sumathi	ARICENT
+16
+K.R. ShakilaMai	ARICENT
+17
+B.V.Lakshmi Kanthan	ARICENT
+18
+M.S.Sabarish	ARICENT
+19
+J.M. Ravi Chandran	ARICENT
+20
+B.K.Sindhashini	ARICENT
+
+LIST OF STUDENTS PLACED  (ON CAMPUS)
+(2005-2008)
+Serial No
+Name Of the Student
+Name Of the Company
+1
+A.L.Shalini	WIPRO
+2
+T.H.Krishna Kumar	WIPRO
+3
+G.Clara Aarthy	WIPRO
+4
+K.J.Yogesh	WIPRO
+5
+A.R.Thulasi Durga	WIPRO
+6
+P.Nithya	CARITOR INDIA
+7
+A.A.Achudhan	CARITOR INDIA
+8
+K.Vijaya Lakshmi	CARITOR INDIA
+9
+T.C. Bhuvaneswari	CARITOR INDIA
+10
+J.Nancy	CARITOR INDIA
+11
+B.Kalai Selvi	CARITOR INDIA
+12
+S.K.Ashok Kumar	CARITOR INDIA
+13
+R.Shalini	CARITOR INDIA
+14
+G.Krishnan	CARITOR INDIA
+15
+S.Parvathy	INFOSYS
+16
+Suri Anandu Rama Krishnan	HEXA WARE Tech
+17
+P.Gomathi	HEXAWARE Tech
+18
+S.Vijayalaksnmi	HEXAWARE Tech
+19
+K.Jeyanthi	CITY GROUP
+20
+R.Varun Kumar	ARICENT
+21
+A.L.Shalini	ARICENT
+22
+R.Karthick	ARICENT
+23
+A.R.Thulasi Durga	ARICENT
+24
+G.Krishnan	ARICENT
+25
+A.L.Arun	ARICENT
+26
+Pradeep Sampaul	ASPIRE Sys
+27
+N.R.S.Balaji	PRODEX
+28
+Suri Anandhu Rama Krishnan	IBM
+29
+C.Kamala Ganesh	VIRTUSA
+
+
+
+
+Staff Achievements – Academic Year – 2024-2025 As on 02.04.2025
+S.No.
+Name of the Staff
+Award / Achievement / Recognition
+Month’Year
+1
+Dr MR Ilango	NPTEL Certification – Obtained Silver in Data Mining	
+Mar’25
+2
+Dr C Ashok Baburaj	NPTEL Certification – Obtained Certification in “Data Mining”	
+Mar’25
+3
+Mr. R Somaskandan	NPTEL Certification – Obtained Elite in “Data Mining”	
+Mar’25
+4
+Mr. P. Ganesh Babu	Acted as Subject Expert for the Board of Studies Meeting in Information Technology Department of Yadava College	
+28.03.2025
+4
+Mr. K.Tamilselvam	NPTEL Certification – Obtained Elite in Data Mining	
+Mar’25
+5
+Mrs. S Deepika	NPTEL Certification -
+Obtained ELITE in
+CLOUD COMPUTING	
+Nov’2024
+6
+Mrs. K Soundarya	NPTEL Certification
+Obtained Elite in “Data Structures using JAVA”	
+Nov’2024
+
+Staff Achievements – Academic Year – July 2023- June 2024
+S.No.
+Name of the Staff
+Award / Achievement / Recognition
+Month’Year
+1
+Dr M R Ilango	Obtained ELITE NPTEL Certification -  Toppers 2% in
+DBMS	
+Apr’2024
+2
+Mr R Somaskandan	Obtained ELITE NPTEL Certification
+In DBMS	
+Apr’2024
+3
+Dr C Ashok Baburaj	Obtained NPTEL Certification in DBMS	
+Apr’24
+4
+Mrs. S.Deepika	NPTEL Certification
+Obtained ELITE in
+JAVA	
+Apr’2024
+5
+Mr. K. Tamilselvam	Presented a paper in an International Conference organized by KLNCE	
+Apr’2024
+
+Staff Achievements – Academic Year – 2022-2023
+S.No.
+Name of the Staff
+Award / Achievement / Recognition
+Month’Year
+1
+Dr M R Ilango	External Academic Audit @ PSNA College of Engineering	
+09.03.2023
+2
+Dr. C. Ashok Baburaj	BOS Meeting @ Sourashtra College	
+04.02.2023
+3
+Dr.C.Ashok Baburaj	Doctorial Committee Meeting	
+17.03.2023
+4
+Mr. R.Somaskandan	Obtained 78379th Rank in World Scientist and University Rankings	
+26.05.2023
+5
+Mr. P. Ganesh Babu	BOS Meeting @ M.K.University	
+18.03.2023
+6
+Mrs M S C Sujitha,
+Mr.P.Ganesh Babu	Acted as Staff Mentor for our MCA Students (2021-2023 Batch) who got selected as finalist with Team Name “Techno Sharks” who were presented their Project Titled “GET SET GLOW” in Smart India Hackathon-SIH 2022 at IIT KANPUR	
+25.08.2022 and 26.08.2022
+
+Staff Achievements – Academic Year – 2021-2022
+S.No.
+Name of the Staff
+Award / Achievement / Recognition
+Month’Year
+1
+Dr.MR.
+Ilango	DAC Online Meeting @ Mohammed Sathak Engineering College	
+16.02.2022
+2
+Mr.P.Ganesh Babu	Subject Expert for the Board of Studies in Information Technology Department, Yadava College on 01.04.2022.	
+01.04.2022
+
+Academic Year – 2020 - 2021
+Grants Received from Funding Agencies
+Dr.MR.Ilango – Coordinator
+Mrs.M.S.C.Sujitha – Co-Coordinator
+Mrs.R.Kiruthika – Co-Coordinator
+Staff Name
+Name of the Title
+Agency
+Date of Sanction
+Grant Received
+Amount in Rs.
+Dr MR. Ilango
+Mrs. M.S.C.Sujitha
+Mrs. R.Kiruthika	Online-STTP -“Effective Teaching Methodologies through Optimistic Modern Teaching Aids”	
+AICTE
+10.08.2020
+Rs.3,21,667
+
+MCA Staff Achievements 2018 - 2019
+Name of full time teachers receiving awards from State level, National level, International level
+Designation
+Name of the Award, fellowship, received from Government or recognized bodies
+Dr. A. KANNAN	
+Professor
+Acted as Resource Person in Parvathy's Arts College, Dindigul. Hands-on Training on Python Programming.Totally 220 participants from various colleges(including 48 Faculty Members) on 15-02-2018
+Dr. A. KANNAN	
+Professor
+Judge for "VeettukkuOruVinzhani" organized by Puthiyathalaimurai TV on 03-08-2018.
+
+MCA Staff Achievements 2017 - 2018
+Name of full time teachers receiving awards from State level, National level, International level
+Designation
+Name of the Award, fellowship, received from Government or recognized bodies
+Dr. A. KANNAN	
+Professor
+NPTEL Certification on "Programming, Data Structures and Algorithms using Python".
+Mr.R.SOMAS KANDAN	
+Associate Professor
+Completed the course "Database Management System" with Elite through NPTEL
+Mrs.R.UMA MAHESWARI	
+Assistant Professor(Sr.Gr.)
+Completed the Course “Programming, Data Structures and Algorithms using C” with Elite and Course Topper (top 2%) through NPTEL
+Dr.N.RAVIA SHABNAM PARVEEN	
+Assistant Professor (SG)
+NPTEL Certification on Problem Solving though Programming in C with Elite
+Mr.P.GANESH BABU	
+Assistant Professor 1
+NPTEL Certification on Database Management System
+Mrs.KIRUTHIKA  R	
+Assistant Professor 2
+Appreciation Award on Organizer for spoken tutorials
+Mrs.KIRUTHIKA  R	
+Assistant Professor 2
+Award for Outstanding contribution and commitment toward the development of college promotional video.
+Ms.GUNASEELI .N	
+Associate Professor 1
+Received the ' Woman of Excellence ' award from lions club on women's day. It is organized by KLNCE. This award is given to the contribution of society on 08-03-2018
+
+MCA Staff Achievement 2016 - 2017
+Name of Full time Teachers receiving awards from State level,National Level, International Level
+Designation
+Name of the Award, Fellowship received from Government or Recognised bodies
+Dr.A.Kannan	
+Professor / MCA
+International Journal of Computer Science & Information Technology (IJCSIT) ISSN: 0975-3826(online); 0975-4660 (Print).
+Advanced Computing: An International Journal (ACIJ) ISSN:2229-6727 [Online]; 2229 - 726X [Print]
+International Journal of Information Technology Convergence and Services (IJITCS) ISSN: 2231 - 153X (Online) ; 2231 - 1939 (Print)
+International Journal of Multimedia & its Applications (IJMA), ISSN:0975-5578(online);, 0975-5934(Print).
+International Journal of Advanced Research in Management, Engineering and Technology(IJARMET), ISSN:July 2016
+Chief Guest & Resource Person for XGen Association, Post Graduate and Research
+Mr.R.Somaskandan	
+Associate Professor 1./MCA
+Velammal College of Engineering,AUR
+Raja College of Engineering,AUR
+Dr.N.RaviaShabnamParveen	
+Assistant Professor 2/MCA
+Velammal College of Engineering and Technology,AUR
+Mrs.R.BabyMunirathinam	
+Assistant Professor 2/MCA
+PTR College of Engineering,AUR
+Mr.S.R.Raja	
+Associate Professor 1/MCA
+Chief AUR
+B.Vijayalakshmi	
+Assistant Professor (Sr. Gr.)
+Nominated as Subject Expert
+From 4.10.2013 to 03.10.2015
+      
+MCA Staff Achievement 2015 - 2016
+Name of Full time Teachers receiving awards from State level,National Level, International Level
+Designation
+Name of the Award, Fellowship received from Government or Recognised bodies
+Dr.A.Kannan	
+Professor / MCA
+Program Committee Member(PCM)in Fifth International Conference on Embedded Systems and Applications (EMCA-2016), Dubai, UAE to be held on 22.01.2016 & 23.01.2016
+International Journal of Computer Science, Engineering and Information Technology (IJCSEIT), ISSN: 2231-3117(Online); 2231-3605(Print).August 2014
+International Journal on Applications of Graph Theory in Wireless Ad hoc Networks and Sensor Networks ((Graph-HOC), ISSN: 0975-7031(Online), 0975-7260(Print). August 2014
+International Journal of Control Theory and Control Modeling (IJCTCM), ISSN : 2249-1155(Online), ISSN : 2319-4138(Print). August 2014
+Journal of Network and Information Security-i-Scholar, Publishing India Group, Online ISSN: 2321-6859, September 2014
+Mrs.R.BabyMunirathinam	
+Assistant Professor 2/MCA
+Raja College of Engineering,AUR
+Mr.S.R.Raja	
+Associate Professor 1/MCA
+Velammal College of Engineering and Technology,Chief AUR
+Dr.N.RaviaShabnamParveen	
+Assistant Professor 2/MCA
+Reviewer of The Second International Conference on Data Mining, Internet Computing, and Big Data (BigData2015)" at University of Mauritius, Reduit, Mauritius.
+Chief Guest for State Level Technical Symposium at SadakathullahAppa College, Tirunelveli
+Resource person for National Conference on Innovative Technology and Advanced Computing at Fatima College, Madurai.
+
+MCA Staff Achievement 2014 - 2015
+Name of Full time Teachers receiving awards from State level,National Level, International Level
+Designation
+Name of the Award, Fellowship received from Government or Recognised bodies
+Dr.A.Kannan	
+Professor / MCA
+Technical Program Committee Member in the International Conference on Smart Electronics Communication (SEC2014) held in Dalian, China from 18.08.2014 to 20.08.2014.
+Reviewer for the paper titled “Multimedia Through Internet Audio-Video Categories Enhancing University Students’ Learning Performance” in the International Journal of Multimedia Technology (IJMT), American V-King Scientific Publishing, LTD, 244 5th Avenue, Suite 2317, New York, N.Y. 10001, ISSN: 2225-1456 (Print), ISSN: 2226-7875 (Online) during July 2014.
+Reviewer for the paper titled "How brand loyalty is affected by online brand community?" in the International Conference on Smart Electronics and Communication (SEC 2014), to be held on Dec. 19th-21st, 2014 in Sanya, China.
+Program Committee Member in the Sixth International Conference on Wireless & Mobile Networks (WiMoNe - 2014) to be held December 27 ~ 28 - 2014, Sydney, Australia.
+Program Committee Member in the in International Conference on Signal, Image Processing and Multimedia(SPM-2014) held on 27-12-2014 & 28-12-2014 at Hotel Novotel Central, Sydney, Australia.
+Program Committee Member(PCM) in Fourth International Conference on Parallel, Distributed Computing Technologies and Applications(PDCTA-2015), held on 21-02-2015 & 22-02-2015 at Pullman Sydney Hyde Park, Sydney, Australia.
+Program Committee Member(PCM) in International Conference on Managing Values and Supply Chains(MaVaS-2015), held on 25-04-2015 & 26-04-2015, in Bangalore, India.
+Program Committee Member(PCM) in International Conference on Computer Science, Information Technology and Applications(CSITA-2015), held on 28-03-2015 & 29-03-2015 at Royal Orchid Central, Bangalore, India.
+Program Committee Member(PCM) in Fourth International Conference on Information Theory(IT-2015), held on 23-05-2015 & 24-05-2015, in Kremslehner Hotels, Vienna, Australia.
+Program Committee Member(PCM) in Second International Conference on Artificial Intelligence and Applications(AIAP-2015), held on 23-05-2015 & 24-05-2015 in Kremslehner Hotels, Vienna, Australia.
+Program Committee Member(PCM) in International Conference on Advanced Computing(ADCOM 2015), held on 27-06-2015 & 28-06-2015 in Bangalore, India.
+International Journal of Multimedia Technology (IJMT), American V-King Scientific Publishing, LTD, 244 5th Avenue, Suite 2317, New York, N.Y. 10001, ISSN: 2225-1456 (Print), ISSN: 2226-7875 (Online). Jan 2014
+
+MCA Staff Achievement 2013 - 2014
+Name of Full time Teachers receiving awards from State level,National Level, International Level
+Designation
+Name of the Award, Fellowship received from Government or Recognised bodies
+Dr.MR.Ilango	
+Director, MCA
+Doctorial Committee member for a research scholar in Gandhigram University
+Acted as Chief Guest for a technical symposium organized by Sourashtra College
+Dr.A.Kannan	
+Professor/MCA
+Program Committee Member in the Sixth International Conference on Network Security & Applications (CNSA-2013), held at Chennai, India
+Program Committee Member in the International Conference on Advances in Computer Science and Information Technology (ICACSIT 2013), held at Cochin, India and which was organized by Association of Electrical and Electronics Engineers (AEEE)
+Program Committee Member in the International Conference on Advances in Computer Science and Information Technology (ICACSIT 2013), held at Cochin, India and which was organized by Association of Electrical and Electronics Engineers (AEEE)
+Reviewer for the Paper titled “Features Classification Based on Redundancy Segmentation in Observing Minute Details Group”, in the International Journal Physical Sciences Research International (PSRI), UK, Oct’13.
+Reviewer for the paper titled “Text Based Approach for Indexing and Retrieval of Image and Video: A Review” in the International Journal of Multimedia Technology (IJMT), American V-King Scientific Publishing, LTD, 244 5th Avenue, Suite 2317, New York, N.Y. 10001, ISSN: 2225-1456 (Print), ISSN: 2226-7875 (Online) during March 2014.
+Reviewer for the paper titled “A Study on Use of Multimedia to Improve the Academic Performance of Pre-School Students” in the International Journal of Multimedia Technology (IJMT), American V-King Scientific Publishing, LTD, 244 5th Avenue, Suite 2317, New York, N.Y. 10001, ISSN: 2225-1456 (Print), ISSN: 2226-7875 (Online) during June 2014.
+Mrs. B.Geetha	
+Assistant Professor 2 / MCA
+Best Paper award in International Conference ICRTCSE at APOLLO Engineering college,Chennai
+
+MCA Staff Achievement 2012 - 2013
+Name of Full time Teachers receiving awards from State level,National Level, International Level
+Designation
+Name of the Award, Fellowship received from Government or Recognised bodies
+Dr.A.Kannan
+Professor/MCA
+Program Committee Member in the Third International Conference on Computational Science, Engineering and Information Technology (CCSEIT-2013), held at KTO Karatay University, Konya,Turkey
+
+
+Workshop / Seminar / FDP attended by MCA staff
+Academic Year – July 2025 – June 2026 as on 09.08.2025
+S.No.
+Name of the Staff
+Event Attended
+Dates
+Sponsored by
+1
+Mr.P.Ganesh Babu	Five Days FDP on “Code to Careers” (Online)	
+28.07.2025 to 01.08.2025
+Department of CSE, Kamaraj College of Engineering and Technology
+2
+Mrs.K.Soundarya	Five Days FDP on “Code to Careers” (Online)	
+28.07.2025 to 01.08.2025
+Department of CSE, Kamaraj College of Engineering and Technology
+
+Workshop / Seminar / FDP attended by MCA staff
+Academic Year – July 2024 – June 2025 as on 02.04.2025
+S.No.
+Name of the Staff
+Event Attended
+Dates
+Sponsored by
+1
+Dr MR Ilango	Online FDP attended for the NPTEL Course “Data Mining”	Jan’25 to Mar’25	NPTEL SWAYAM
+2
+Dr C Ashok Baburaj	Online FDP attended for the NPTEL Course “Data Mining”	Jan’25 to Mar’25	NPTEL SWAYAM
+3
+Mr.R Somaskandan	Online FDP attended for the NPTEL Course “Data Mining”	Jan’25 to Mar’25	NPTEL SWAYAM
+4
+Mr. K Tamilselvam	Online FDP attended for the NPTEL Course “Data Mining”	Jan’25 to Mar’25	NPTEL SWAYAM
+5
+Mr. K. Tamilselvam	Online Webinar on “IEEE Xplore”	22.02.2025	EBSCO Information Services India Pvt. Ltd
+6
+Mrs. K. Soundarya	Online Webinar on “IEEE Xplore”	22.02.2025	EBSCO Information Services India Pvt. Ltd
+7
+Mr.P.Ganesh Babu	Five Days FDP on “Exploring Computational Intelligence (Online)	16.07.2024 to 20.07.2024	VIT – AP University, Amaravati
+8
+Mrs. S. Deepika	Online FDP on “Cloud Computing”	Jul’24 to Oct’2024	NPTEL AICTE
+9
+Mrs.K.Soundarya	Online FDP on “Data Structure and Algorithms using JAVA”	Jul’24 to Oct’ 2024	NPTEL AICTE
+10
+Mrs. K.Soundarya	FDP on “Stress Management”	24.07.2024 to 26.07.2024	ICT Academy
+11
+Mr.P.Ganesh Babu	6 Days- Online FDP on “AI’s Impact on transforming Software, Robotics, Electrical, Electronics and Mechanical fields”	05.08.2024 to 10.08.2024	DHAANISH AHMED College of Engieering, Tambaram, Chennai
+12
+Mrs. K. K.Soundarya	6 Days- Online FDP on “AI’s Impact on transforming Software, Robotics, Electrical, Electronics and Mechanical fields”	05.08.2024 to 10.08.2024	DHAANISH AHMED College of Engieering, Tambaram, Chennai
+13
+Mr. P. Ganesh Babu	FDP on “Exploring Machine Learning Cyber Security: Tools and Techniques”	05.08.2024 to 09.08.2024	Dept. of CSE, Sri Venkateswara College of Engineering, Chennai
+14
+Mrs. K. K.Soundarya	FDP on “Exploring Machine Learning Cyber Security: Tools and Techniques”	05.08.2024 to 09.08.2024	Dept. of CSE, Sri Venkateswara College of Engineering Chennai
+15
+Mr P Ganesh Babu	FDP on “Deep Learning and IOT Technologies in Precision Healthcare”	16.08.2024 to 17.08.2024	Department of Computer Applications, Kongu Engineering College, Erode
+16
+Mrs. K. Soundarya	FDP on “Deep Learning and IOT Technologies in Precision Healthcare”	16.08.2024 to 17.08.2024	Department of Computer Applications, Kongu Engineering College, Erode
+
+Academic Year – July 2023 – June 2024
+S.No.
+Name of the Staff
+Event Attended
+Dates
+Sponsored by
+1
+Mrs.M.S.C.Sujitha	Five Days FDP on “Full Stach Development”	
+11.07.2023 to 15.07.2023
+Kamaraj College of Engineering and Technology
+2
+Mr.P.Ganesh Babu	Five Days FDP on “Full Stach Development”	
+11.07.2023 to 15.07.2023
+Kamaraj College of Engineering and Technology
+3
+Mrs M S C Sujitha	Two days Online FDP on “ChatGPT & AI Tools to save 2 hours work daily”	
+27.07.2023 to 28.07.2023
+Department of Artificial Intelligence, Mannar Thirumalai Naicker College, Madurai
+4
+Mr. P. Ganesh Babu	Two days Online FDP on “ChatGPT & AI Tools to save 2 hours work daily”	
+27.07.2023 to 28.07.2023
+Department of Artificial Intelligence, Mannar Thirumalai Naicker College, Madurai
+5
+Mrs M S C Sujitha	One week FDP on “Cloud Infrastructure (AWS)	
+21.08.2023 to 25.08.2023
+M.O.P.Vaishnav College for WOMEN
+6
+Mr.P.Ganesh Babu	One week FDP on “Cloud Infrastructure (AWS)	
+21.08.2023 to 25.08.2023
+M.O.P.Vaishnav College for WOMEN
+7
+Mr K.Tamilselvam	FDP on “Teaching Learning Process”	
+07.10.2023
+NPR College, Natham
+8
+Mrs.S.Deepika	FDP on “Teaching Learning Process”	
+07.10.2023
+NPR College, Natham
+9
+Dr.MR.Ilango	Online FDP on “DBMS”	
+Jan’ 2024 to Mar’2024
+NPTEL AICTE
+10
+Dr. C. Ashok Baburaj	Online FDP on “DBMS”	
+Jan’ 2024 to Mar’2024
+NPTEL AICTE
+11
+Mr.R.Somaskandan	Online FDP on “DBMS”	
+Jan’ 2024 to Mar’2024
+NPTEL AICTE
+12
+Mr.K.Tamil Selvam	Online FDP on “DBMS”	
+Jan’ 2024 to Mar’2024
+NPTEL AICTE
+13
+Mrs. S.Deepika	Online FDP on “JAVA”	
+Jan’2024 to Mar’2024
+NPTEL AICTE
+14
+Mr.K.Tamil Selvam	Six Days Faculty Empowerment programme on “Neural Networks and Deep Learning”	
+24.06.2024 to 29.06.2024
+Anna University Regional Campus, Madurai
+
+Academic Year – July 2022 – June 2023
+S.No.
+Name of the Staff
+Event Attended
+Date
+Sponsored by
+1
+Mrs.M.S.C.Sujitha	Six Days Online FDTP on "IT8501 Web Technology"	
+11.07.2022 to 16.07.2022
+IT Department, KLNCE
+2
+Mr.P.Ganesh Babu	Six Days Online FDTP on "IT8501 Web Technology"	
+11.07.2022 to 16.07.2022
+IT Department, KLNCE
+3
+Mr.PL.Subramanian	Six Days Online FDTP on "IT8501 Web Technology"	
+11.07.2022 to 16.07.2022
+IT Department, KLNCE
+4
+Mrs.M.S.C.Sujitha	Online Workshop – “Machine Learning for Data Science using Python”	
+16.07.2022 to 30.07.2022
+NIT Warangal
+5
+Mr.P.Ganesh Babu	Online Workshop – “Machine Learning for Data Science using Python”	
+16.07.2022 to 30.07.2022
+NIT Warangal
+6
+Mr.PL.Subramanian	Online Workshop – “Machine Learning for Data Science using Python”	
+16.07.2022 to 30.07.2022
+NIT Warangal
+7
+Mr.PL.Subramanian	Online FDP "Inormation Security:Analytics Tools,Use Case and Demo" Conducted by School of Electronics Engineering.	
+05.08.2022 to 06.08.2022
+Vellore Institute of Technology, Chennai
+8
+Mr.PL.Subramanian	Writing and Publishing for Journals of Repute	
+17.12.2022
+A2Z EduLearningHub LLP,India.
+9
+Mr.PL.Subramanian	Application of deep learning techniques in image retrieval	
+11.01.2023 to 12.01.2023
+ISTE Tamilnadu,Organized By Mangayarkarasi College Of Engineering
+10
+Mr.PL.Subramanian	Emotional Intelligence	
+28.01.2023
+Organized by -QC-QEC-K.L.N. College of Engineering.
+
+Academic Year – July 2021 – June 2022
+S.No.
+Name of the Staff
+Event Attended
+Date
+Sponsored by
+1
+Dr C Ashok Baburaj	Two Days workshop on “IPR Awareness & Patent Registration”	02.12.2021 to 03.12.2021	QC-IR, KLNCE
+2 
+Mr.PL.Subramanian	EBSCO Information Services Online Training /webinar "IEEE Xplore" Organized by K.L.N. College of Engineering.	09.03.2022	KLNCE
+3
+Mr.PL Subramanian., AP/MCA.,	Online FDP "Recent Trends On Healthcare Applications using Machine Learning"	13.06.2022 to 18.06.2022	KINGS Engineering College,Sriperumbudur.
+
+Academic Year – July 2020 – June 2021
+S.No.
+Name of the Staff
+Event Attended
+Date
+Sponsored by
+1
+Mrs.M.S.C.Sujitha	International FDP on DATA SCIENCE Pre-Requisites	
+15.07.2020 TO
+18.07.2020
+4 DAYS)
+Rajarathinam  College for Women, Sivakasi
+2
+Mrs.M.S.C.Sujitha	Two Days FDP on Cyber Security Using Machine Learning	
+03.12.2020 to 04.12.2020
+Solaimalai College of Engineering, Madurai
+3
+Mrs.M.S.C.Sujitha	Online FDP on PYTHON For Scientific Computing	
+07.06.2021 to 11.06.2021
+NIT Warangal
+
+Academic Year – July 2019 – June 2020
+S.No.
+Name of the Staff
+Event Attended
+Dates
+Sponsored by
+1
+Dr S.R. Raja and Dr B Subhashini	Five Days short term course on “Machine Learning for Computer Vision Applications”	
+09.12.2019 to 13.12.20219
+Mepco Schlenk Engineering College, Sivakasi
+2
+Dr B Subhashini	Webinar on “Emerging Technologies”	
+20.04.2020 to 22.04.2020
+VIT University
+3
+Mr. R. Somaskandan	Webinar on “Web Development and APP development using Angular JS”	
+25.04.2020
+Karpaga Vinayaga College of Engineering and Technology
+4
+Dr B Subhashini	Webinar on “Developing thinking abilities for Engineering Education”	
+28.04.2020
+Face Prep Help
+5
+Dr S.R.Raja	Webinar on “Introduction to Cloud Computing”	
+30.04.2020
+Global Mentor Corporation, USA
+6
+Mr. R. Somaskandan	Webinar on “Use of Elsevier tools in Research Workflow”	
+05.05.2020
+Elsevier
+7
+Mr. R. Somaskandan	Webinar on “IPR in India”	
+11.05.2020 to 13.05.2020
+P.S.N.A College of Engineering
+8
+Mr. R. Somaskandan	Webinar on “The Future of Skills Education, Employment and Entrepreneurship ”	
+12.05.2020
+ICT Academy
+9
+Dr B Subhashini	Webinar on SPM using AI 	
+14.05.2020 and 16.05.2020
+The American College, Madurai
+10
+Dr B Subhashini	Webinar on ML and Data Pro6 Processing	
+16.05.2020
+P.S.N.A College of Engineering
+11
+Dr S.R.Raja	Online FDP webinar on “Moodle – Learning Management System”	
+19.05.2020 to 23.05.2020
+Dept. of CA, ME College of Marampally
+12
+Dr B Subhashini	Webinar on “How to prepare a good research grant proposal”	
+20.05.2020
+P.S.N.A College of Engineering
+13
+Mr. R. Somaskandan	Webinar on “Future of AI”	
+20.05.2020
+IETE Mumbai
+14
+Dr C Ashok Baburaj	Webinar on “Internet of Things”	
+23.05.2020
+Shriram Engineering College
+15
+Dr C Ashok Baburaj	Webinar on “Social Intelligence in Class Rooms”	
+22.05.2020
+Sri Meenaskshi College, Madurai
+16
+Dr S R Raja	Webinar FDP on “AI”	
+22.05.2020 to 26.05.2020
+PVKK Institute of Technology
+17
+Dr B Subhashini	Webinar on “A Kickstart to AWS Cloud”	
+24.05.2020
+P.S.N.A College of Engineering
+18
+Dr B Subhashini	Webinar on “FOG Computing”	
+24.05.2020
+P.K.N. Arts and Science
+Dr B Subhashini	Webinar on “Should my career be in Service / Product Industries”	
+01.06.2020
+St. Michael College of Engineering, Madurai
+19
+Dr B Subhashini and M.S.C.Sujitha	Webinar on “Lockchain Network in IOT Applications”	
+04.06.2020
+Ayya Nadar Janaki Ammal College, Sivakasi
+20
+Mrs.M.S.Sujitha	Webinar on “PYTHON Professional”	
+09.06.2020
+Meenakshi College for Women, Madurai
+21
+Mrs.M.S.Sujitha	Webinar on “Understanding Machine Learning”	
+09.06.2020
+Govt. Arts College for women, Nilakottai
+22
+Mrs M S C Sujitha and Dr.B.Subhashini	Webinar on AI:MLops Technology	
+13.06.2020
+St.Michael College of Engineering and Technology                  
+23
+Dr.S.R.Raja	FDP webinar on “Ai and DS”	
+14.06.2020
+Dept. of IT, Oriental Institute of Science and Technology, Bhopal
+24
+Dr. S.R.Raja	Webinar on “PHP and MYSQL”	
+17.06.2020 to 21.06.2020
+Dept. of CS, B.M.S. College for Women
+25
+Dr S.R.Raja	Webinar on “Programming in R”	
+23.06.2020 to 29.06.2020
+Dept. Of CS, M.V.Muthiah, Government Arts College, Dindigul
+26
+Mrs. M.S.C. Sujitha	Webinar on “Machine Learning”	
+29.06.2020 to 30.06.2020
+Angappa College of Arts and Science
+27
+Dr.S.R.Raja	Webinar on “Automation in Industrial Revolution”	
+29.06.2020 to 01.07.2020
+Kalasalingam Institute of Technology
+28
+Dr B Subhashini	Webinar on “Cloud Computing”	
+29.06.2020 to 03.07.2020
+Jeyaraj Annapackiam CSI College of Engineering
+
+Academic year: 2017-18
+Year
+Number of teachers who attended	Title of the professional development program ( workshop/seminar/short term course)	
+Date and Duration (from – to)
+2017-18
+B.Geetha	Attended One Day Workshop on “Deep Learning” organized by Mepco Schnlenk Engineering College	
+29-Jul-17
+2017-18
+R.Kiruthika	Attended One Day Workshop on “Deep Learning” organized by Mepco Schnlenk Engineering College	
+29-Jul-17
+2017-18
+R.Uma Maheswari	Attended SDP on “Python Programming” ,KLNCE	
+2/8/17 & 3/8/17
+2017-18
+S.R.RAJA	Attended SDP on “Python Programming” ,KLNCE	
+2/8/17 & 3/8/17
+2017-18
+B.Geetha	Attended SDP on “Python Programming” ,KLNCE	
+2/8/17 & 3/8/17
+2017-18
+B.Subashini	Attended Five days National level Workshop on "Advanced Research Techniques for Satellite Image Analysis using Image Processing"	
+11 to 15 September 2017
+2017-18
+P.Ganesh Babu	Attended International Conference titled “Achieving secure anti-collusion for sharing of data between dynamic groups in the cloud”	
+13-Sep-17
+2017-18
+R.Uma Maheswari	Attended FDP on “Research Problem Identification and technical paper writing”	
+22 & 23 September 2017
+2017-18
+B.Subashini	Attended  4 days FDP on Software Testing using automated testing tools	
+27 to 30 November 2017
+2017-18
+P.Shyamala	Attended  4 days FDP on Software Testing using automated testing tools	
+27 to 30 November 2017
+2017-18
+R.Uma Maheswari	Attended Anna university approved FDTP “IT Essentials”	
+6 to 12 December 2017
+2017-18
+R.Uma Maheswari	Course Topper(top 2%) in NPTEL Certification Course on "Programming ,Data Structures and Algorithms using C"	
+Apr-18
+2017-18
+R.Uma Maheswari	Attended Cyber Crimes and Security Issues in Digital World DST	
+26-Feb-18
+2017-18
+Dr.A.Kannan	Attended AICTE – ISTE Sponsored Six Days Programme on “A Hands on Training Programme  on Device and Tools of Internet of Things and its Real-time Applications”	
+25 to 30 June 2018
+2017-18
+R.Somas Kandan	Attended AICTE – ISTE Sponsored Six Days Programme on “A Hands on Training Programme  on Device and Tools of Internet of Things and its Real-time Applications”	
+25 to 30 June 2018
+2017-18
+B.Subashini	Attended AICTE – ISTE Sponsored Six Days Programme on “A Hands on Training Programme  on Device and Tools of Internet of Things and its Real-time Applications”	
+25 to 30 June 2018
+2017-18
+M.S.C.Sujitha	Attended 5 days National level Workshop On  Computer vision and Digital image processing for dental application	
+11 to 15 September 2017
+2017-18
+P.Shyamala	Attended 5 days National level Workshop On  Computer vision and Digital image processing for dental application	
+11 to 15 September 2017
+2017-18
+P.Shyamala	Attended 2 days FDP  organized by Department of CSE	
+29 & 30 August
+2017-18
+N.Gunaseeli	Attended Cyber Crimes and Security Issues in Digital World DST	
+26-Feb-18
+
+Academic year: 2015-16
+Year
+Number of teachers who attended
+Title of the professional development program ( workshop/seminar/short term course)
+Date and Duration (from – to)
+2015-16
+S.R.Raja	Attended a workshop on “Network
+Simulation using NS3	
+7 and 8th august 2015
+2015-16
+S.R.Raja	Attended a workshop on “Effective teaching”	
+March 14   2016.
+
+Academic year: 2014-15
+Year
+Number of teachers who attended
+Title of the professional development program ( workshop/seminar/short term course)
+Date and Duration (from – to)
+2014-15
+R.Somas Kandan	Presented a paper titled “an  Improved contrast enhancement  Approach for panoramic dental  x-ray images” organized by  karpagam college of engineering 	
+9 ,10 Ja 2015
+2014-15
+S.R.Raja	Attended a workshop on “strategic planning on institutional development “ 28th  February 2015. Organized by  IIPC,klnce	
+28 Febrary 2015
+2014-15
+S.R.Raja	Presented  a workshop on
+“Routing protocols in MANET qos
+survey	
+May 5,2015
+
+Academic year: 2013-14
+Year
+Number of teachers who attended
+Title of the professional development program ( workshop/seminar/short term course)
+Date and Duration (from – to)
+2013-14
+R.Somas Kandan	workshop titled “Recent trends and research challenges in business  analytics and  optimization”  organized by Thiagarajar college of engineering	
+13-Aug-13
+2013-14
+R.Kiruthika	Presented a paper titled “Steganography for hiding two different kinds of text Message in an Image  ”  Athi parasakthi Engineering college	
+Sep-13
+2013-14
+S.R.Raja	Attended a conference on “Analysis qos parameter for MANRT routing protocols using AODD and DSR	
+21,22 March 2014
+
+Academic year: 2012-13
+Year
+Number of teachers who attended
+Title of the professional development program ( workshop/seminar/short term course)
+Date and Duration (from – to)
+2012-13
+S.R.Raja	Attended a workshop on “network simulator " Vellamal College of Engineering and Technology, Madurai.	
+Jan 19,2012
+2012-13
+R.Somas Kandan	Presented a Paper in the International Conference "Magnetic Resonance (MR) brain Image segmentation using modifiedFCM and classification using Support vector machine"
+Coimbatore Institute of Technology	
+11 to 13 july 2012
+2012-13
+R.Somas Kandan	Attended Workshop on “ Recent trends and Research challenges in business Challenges”,organized by  Department of Computer  Applications, Thiagarajar College of Engineering,	
+29-Nov-12
+2012-13
+S.R.Raja	Attended a workshop on “Challenges and oPportunites in 4G WIRELESS systems”” organized by KLNIT	
+5,6 February 2013
+2012-2013
+R.Somas Kandan	Workshop on “Advancements in brain image analysis towards research” ,organized by P.S.R.Rengasamy college of engineering for women,sivakasi.	
+1,2 March 2013
+
+
+NPTEL Certifications / Prizes won by MCA students
+Academic Year – July’2025 – June’2026 (As on 23.09.2025)
+S.No.
+Roll Number
+Name of the Student
+NPTEL / Prizes
+Date / Duration
+Organized / Sponsored by
+1
+258119
+Harish T G	II Prize in CODEXCAPE	
+22.09.2025
+Sizzlers 2k25, Technical Symposium organized by Fathima College
+2
+258312
+Sakthivel M	II Prize in CODEXCAPE	
+22.09.2025
+Sizzlers 2k25, Technical Symposium organized by Fathima College
+3
+258113
+Nanda Kumar K A	III Prize	
+22.09.2025
+Sizzlers 2k25, Technical Symposium organized by Fathima College
+4
+258325
+Amrudh Kannan L	Participation	
+22.09.2025
+Sizzlers 2k25, Technical Symposium organized by Fathima College
+5
+258307
+S Priyanka	Participation	
+22.09.2025
+Sizzlers 2k25, Technical Symposium organized by Fathima College
+6
+258305
+Vijaya Manikandan D	Participation	
+22.09.2025
+Sizzlers 2k25, Technical Symposium organized by Fathima College
+7
+258324
+Viveka Sri Lakshmi K	Participation	
+22.09.2025
+Sizzlers 2k25, Technical Symposium organized by Fathima College
+8
+248005
+Ayyanar Ajay	Participation	
+22.09.2025
+Sizzlers 2k25, Technical Symposium organized by Fathima College
+9
+248007
+Sri Ram Kumar C	Participation	
+22.09.2025
+Sizzlers 2k25, Technical Symposium organized by Fathima College
+10
+248009
+Joshwa N	participation	
+22.09.2025
+Sizzlers 2k25, Technical Symposium organized by Fathima College
+
+NPTEL Certifications / Prizes won by MCA students
+Academic Year – July’2023 – June’2024
+S.No.
+Roll Number
+Name of the Student
+NPTEL / Prizes
+Date / Duration
+Sponsored by
+1
+228009
+K.P.Roshini	Obtained ELITE in online NPTEL Certification, Topper 5% in the course “Introduction to Internet of Things”	
+Jul’2023 to Oct’2023
+NPTEL AICTE
+2
+228107
+Harshini R.V.	Obtained ELITE in online NPTEL Certification in the course “Introduction to Internet of Things”	
+Jul’2023 to Oct’2023
+NPTEL AICTE
+3
+228102
+K G Sahana Shree	Obtained ELITE in online NPTEL Certification in the course “Introduction to Internet of Things”	
+Jul’2023 to Oct’2023
+NPTEL AICTE
+4
+228112
+R.V.Harshini	Obtained  ELITE in NPTEL Online certification in the course “DBMS”	
+Jan’2024 to Mar’2024
+NPTEL AICTE
+5
+ 
+228009
+K.P.Roshini	Obtained  NPTEL Online certification in the course “DBMS”	
+Jan’2024 to Mar’2024
+NPTEL AICTE
+6
+228102 228009
+228107
+K.G.Sahana Shree
+K.P.Roshini
+R.V.Harshini	Received a seed amount of Rs.2,500/- from IIC – Project title is “Food Monitoring System”	
+Jul’2023 to Dec’2023
+KLNCE
+7
+228103 228004
+228124
+Prasanna Kumar K S
+Prasath S
+Sudharsan T S	Received a seed amount of Rs.5,000/- from IIC – Project title
+is “Alcohol Detection using SMART Helmet System”	
+Jul’2023 to Dec’2023
+KLNCE
+8
+238007
+K.S.Sudharsan	Obtained ELITE in NPTEL Online certification in the course “Programming in JAVA”	
+Jan’24 to Apr’24
+AICTE NPTEL
+9
+238009
+A.Sureshkumar	Obtained ELITE in NPTEL Online certification in the course “Programming in JAVA”	
+Jan’24 to Apr’24
+AICTE NPTEL
+10
+238324
+R.Gayathri	Obtained  NPTEL Online certification in the course “Problem solving through programming in C”	
+Jan’24 to Apr’24
+AICTE NPTEL
+11
+238124
+K.J.Abishek 	Obtained  NPTEL Online certification in the course “Problem solving through programming in C”	
+Jan’24 to Apr’24
+AICTE NPTEL
+12
+238113
+K R Nagaraj	Obtained  NPTEL Online certification in the course “Programming in JAVA”	
+Jan’24 to Apr’24
+AICTE NPTEL
+13
+238305   238113
+D.Ajay Albert won I Prize in Web-designing
+K.R.Nagaraj won II Prize in Quiz
+G.Sathiyanayaki won III prize in Paper Presentation	Received Overall Runners Award in DCSA Interface’24 symposium organized by MCA department of Gandhigram Rural Institute	
+28.03.2024
+Gandhigram  Rural Institute
+
+NPTEL Certifications / Prizes won by MCA students
+Academic Year – July’2022 –June’2023
+
+
+Smart India Hackthon Competition – 24.08.2022 to 26.08.2022
+
+S.No.
+Roll Number
+Name of the Student
+NPTEL / Prizes
+Date / Duration
+Sponsored by
+1
+218306
+V.Arutselvi	Obtained ELITE in online NPTEL Certification in the course “Programming in JAVA”	
+Jul’22 to Dec’22
+NPTEL AICTE
+2
+218321
+218329
+218326
+218107
+218343 218008
+1.S.VIKAS
+2.S.R.NIKHIL
+3.M.RAJASURIYA
+4.KK.SRINIVASAN
+5.I.SHAKILA YOGAVATHI
+6.G.SUDHARATHINAM	Won Second prize in Smart India HAckthon @ IIT, Kanpur	
+24.08.2022 to
+26.08.2022
+IIT Kanpur
+3
+228121
+B.K Karthika	Obtained NPTEL online Certification in the course “Data Analytics with PYTHON”	
+Jan’2023 to Apr’2023
+NPTEL AICTE
+4
+228002
+S.Kavidhaarani	Obtained NPTEL online Certification in the course “Data Analytics with PYTHON”	
+Jan’2023 to Apr’2023
+NPTEL AICTE
+5
+228011
+S.Kiruthigasri	Obtained NPTEL online Certification in the course “Data Analytics with PYTHON”	
+Jan’2023 to Apr’2023
+NPTEL AICTE
+6
+228322
+V.Nandhini	Obtained Elite in NPTEL Online certification in the course  “Data Analytics with PYTHON”	
+Jan’2023 to Apr’2023
+NPTEL AICTE
+7
+228122
+S.S.Veeraragavan	Obtained Elite in NPTEL Online certification in the course “Programming in JAVA”	
+Jan’2023 to Apr’2023
+NPTEL AICTE
+8
+228006
+K.Palaniappan	Obtained Elite in NPTEL Online certification in the course “Programming in JAVA”	
+Jan’2023 to Apr’2023
+NPTEL AICTE
+9
+228009
+K P Roshini	Obtained Elite in NPTEL Online certification in the course “Programming in JAVA”	
+Jan’2023 to Apr’2023
+NPTEL AICTE
+10
+228008
+B.Kalimuthu	Obtained Elite in NPTEL Online certification in the course “Programming in JAVA”	
+Jan’2023 to Apr’2023
+NPTEL AICTE
+11
+228001
+R.Thejasvani	NPTEL Certification in the course “Programming in JAVA”	
+Jan’2023 to Apr’2023
+NPTEL AICTE
+12
+228104
+S.Arjunan	Obtained Elite in NPTEL Online certification in the course “Programming in JAVA”	
+Jan’2023 to Apr’2023
+NPTEL AICTE
+13
+228116
+G.Umashankari	Obtained NPTEL online Certification in the course “Programming in JAVA”	
+Jan’2023 to Apr’2023
+NPTEL AICTE
+14
+228123
+J.S.Vivek	Obtained ELITE in NPTEL online Certification in the course “Introduction to Internet of Things”	
+Jan’2023 to Apr’2023
+NPTEL AICTE
+15
+228108
+B.K.Sethu	Obtained NPTEL online Certification in the course “Programming in JAVA”	
+Jan’2023 to Apr’2023
+NPTEL AICTE
+
+
+
+STUDENTS PARTICIPATION IN NATIONAL CONFERENCES / TECHNICAL SYMPOSIUMS AND OTHER EVENTS 2011.
+
+S.No
+Name
+Year
+Name Of The Event
+Venue
+Date
+Awards
+1.
+R.G.Premkumar	
+I
+Fluffy Adz.
+St.Xavier’s  College , Tirunelveli.
+11-02-2011
+3rd place
+Web Weaver.
+participated
+Swerve ur Nerve.
+participated
+2.
+V.Vairaganesh	
+I
+Fluffy Adz.
+St.Xavier’s College,Tirunelveli.
+11-02-2011
+3rd place
+Web Weaver.
+participated
+3.
+T.D. Praveen Kumar 	
+l
+Fluffy Adz.
+St.Xavier’s  College , Tirunelveli.
+11-02-2011
+3rd place
+4.
+M.Raja Guru	
+I
+Fluffy Adz,.
+St.Xavier’s  College , Tirunelveli.
+11-02-2011
+3rd place
+Software Debugging
+participated
+5.
+R.Kali Raj                	
+I
+Fluffy Adz.
+St.Xavier’s  College , Tirunelveli.
+11-02-2011
+3rd place
+6.
+J.David Jeyaprakash	
+I
+Flip Flop.
+St.Xavier’s  College , Tirunelveli.
+11-02-2011
+1st place
+Swerve ur Nerve.
+2nd  place
+Fluffy Adz.
+3rd place
+7.
+A.Dhinaharan	  
+II
+AS U LIKE IT
+The Gandhigram
+Rural Institute, Dindigul
+10-03-2011
+&
+11-03-2011
+1st place
+8.
+V.V.Balaji	  
+II
+AS U LIKE IT
+The Gandhigram
+Rural Institute, Dindigul
+10-03-2011
+&
+11-03-2011
+1st place
+9.
+K.S.Krishnan	  
+II
+AS U LIKE IT
+The Gandhigram
+Rural Institute, Dindigul
+10-03-2011
+&
+11-03-2011
+1st place
+10.
+S.S.Vinoth	  
+II
+AS U LIKE IT
+The Gandhigram
+Rural Institute, Dindigul
+10-03-2011
+&
+11-03-2011
+1st place
+11.
+T.Padmanaban	  
+II
+AS U LIKE IT
+The Gandhigram
+Rural Institute, Dindigul
+10-03-2011
+&
+11-03-2011
+1st place
+12.
+N.K.Ganeshan	  
+II
+AS U LIKE IT
+The Gandhigram
+Rural Institute, Dindigul
+10-03-2011
+&
+11-03-2011
+1st place
+13.
+T.L.Rajesh Kumar	
+I
+Fuza Event
+Kalasalingam University
+16-03-2011
+I Price
+14.
+N.Ashok Chakaravarth	
+I
+Fuza Event
+Kalasalingam University
+16-03-2011
+I Price
+15.
+M.A.Karthick	  
+II
+Technical Quiz
+Kodaikanal Institute of Technology
+17-03-2011
+1st place
+16.
+J. David Jeyaprakash	
+II
+Ad zap
+Sethu Institute of Technology
+08-09-11
+& 09-09-11
+Second
+17.
+R. Kaliraj	
+II
+Ad zap
+Sethu Institute of Technology
+08-09-11
+& 09-09-11
+Second
+18.
+M. Rajaguru	
+II
+Ad zap
+Sethu Institute of Technology
+08-09-11
+& 09-09-11
+Second
+19.
+R. Anand Kumar	
+II
+Ad zap
+Sethu Institute of Technology
+08-09-11
+& 09-09-11
+Second
+20.
+L.C. Sudhan	
+II
+Paper Presentation
+Sri Shakthi Institute of Engineering and  Technology, Coimbatore
+16-09-11
+& 17-09-11
+First
+21.
+J. David Jeyaprakash	
+II
+Paper Presentation
+Sri Shakthi Institute of Engineering and  Technology, Coimbatore
+16-09-11
+& 17-09-11
+First
+22.
+G.Alagu Jeyaraj	
+II
+TREASURE HUNT
+S.Vellaichamy Nadar College, Madurai
+30-09-2011
+Second
+23.
+J.V.Kumaresh Babu	
+III
+SOFTWARE PRESENTATION
+S.Vellaichamy Nadar College, Madurai
+30-09-2011
+Second
+24.
+O.M.Karthick Babu	
+II
+FACIAL PAINTING
+S.Vellaichamy Nadar College, Madurai
+30-09-2011
+Second
+
+
+STUDENTS PARTICIPATION IN NATIONAL CONFERENCES / TECHNICAL SYMPOSIUMS AND OTHER EVENTS 2010.
+
+S.NO
+NAME
+YEAR
+EVENT
+VENUE
+DATE
+AWARDS
+1
+A.J.Venkatesh Kumaran	
+III
+FROZEN TROJUN
+National Institute of Technology
+28 & 29 – 08 - 2010
+II Prize
+2
+B.L.Balaji	
+III
+FROZEN TROJUN
+National Institute of Technology
+28 & 29 – 08 - 2010
+II Prize
+3
+M.K.Karthick Din	
+III
+BEST MANAGER
+Paavai Engineering College, Namakkal
+27, 28 -08 - 2010
+I Prize
+4
+M.C.Muraliesh	
+III
+Code Debugging
+Paavai Engineering College, Namakkal
+27, 28 -08 - 2010
+II Prize
+5
+M.K.Karthick	
+III
+Code Debugging
+Paavai Engineering College, Namakkal
+27, 28 -08 - 2010
+II Prize
+6
+K.M.Yadeesh Kumar	
+III
+Software Development
+Thiagarajar School of Management
+20,21-03-2010
+I Prize
+7
+K.M.Yadeesh Kumar	
+III
+Project Contest
+KLN College of Engineering
+09 – 09 - 2010
+I Prize
+8
+B.L.Balaji	
+III
+Debugging
+NGM College
+3 & 4 – 09 - 2010
+I Prize
+9
+K.K.Ramlal	
+II
+Marketing
+NGM College
+3 & 4 – 09 - 2010
+I Prize
+10
+J.Prabaharn	
+III
+Marketing
+NGM College
+3 & 4 – 09 - 2010
+I Prize
+11
+A.J.Venkatesh Kumaran	
+III
+Debugging
+NGM College
+3 & 4 – 09 - 2010
+I Prize
+12
+A.Babu	
+III
+Quiz
+NGM College
+3 & 4 – 09 - 2010
+I Prize
+13
+N.G.Govindarajan	
+III
+Marketing
+NGM College
+3 & 4 – 09 - 2010
+I Prize
+14
+B.R.Karthick	
+III
+Marketing
+NGM College
+3 & 4 – 09 - 2010
+I Prize
+15
+K.M.Yadeesh Kumar	
+III
+Quiz
+NGM College
+3 & 4 – 09 - 2010
+I Prize
+16
+K.M.Yadeesh Kumar	
+III
+Marketing
+NGM College
+3 & 4 – 09 - 2010
+I Prize
+17
+M.Muthukumar	
+III
+Grill
+Nadar Saraswathi College , Theni
+29 – 09 -2010
+I Prize
+18
+R.Raghuraman	
+III
+Grill
+Nadar Saraswathi College , Theni
+29 – 09 -2010
+I Prize
+19
+M.Paulpandi	
+II
+Debugging
+Sethu Institute of Technology,
+06-10-2010
+II Prize
+20
+M.A.Karthick	
+II
+Marketing
+Velammal College of Engineering and Technology
+01-10-2010
+II Prize
+21
+G.Suganya Devi	
+II
+Debugging
+Velammal College of Engineering and Technology
+01-10-2010
+I Prize
+22
+J.V.Kumaresh Babu	
+II
+Debugging
+Velammal College of Engineering and Technology
+01-10-2010
+I Prize
+23
+B.Vijay Prakash	
+II
+Marketing
+Velammal College of Engineering and Technology
+01-10-2010
+II Prize
+24
+B.Vijay Prakash	
+II
+Paper Presentation
+Velammal College of Engineering and Technology
+01-10-2010
+II Prize
+25
+V.Vijaya Lakshmi	
+II
+Paper Presentation
+Velammal College of Engineering and Technology
+01-10-2010
+II Prize
+26
+V.Vijaya Lakshmi	
+II
+Marketing
+Velammal College of Engineering and Technology
+01-10-2010
+II Prize
+27
+S.M.Sharmila	
+II
+Marketing
+Velammal College of Engineering and Technology
+01-10-2010
+II Prize
+28
+S.M.Sharmila	
+II
+Multimedia
+Velammal College of Engineering and Technology
+01-10-2010
+II Prize
+29
+J.Seeni Sheik Mohamed	
+II
+Marketing
+Velammal College of Engineering and Technology
+01-10-2010
+II Prize
+30
+J.Seeni Sheik Mohamed	
+II
+Multimedia
+Velammal College of Engineering and Technology
+01-10-2010
+II Prize
+31
+K.J.Lakshmi Narayanan	
+II
+Marketting
+Velammal College of Engineering and Technology
+01-10-2010
+II Prize
+32
+M.A.Karthick	
+II
+Multimedia Contest
+KLN College of Engineering
+16-09-2010
+II PriZe
+33
+S.M.Sharmila	
+II
+Multimedia Contest
+KLN College of Engineering
+16-09-2010
+II PriZe
+34
+T.J.Ramraj	
+II
+Multimedia Contest
+KLN College of Engineering
+16-09-2010
+II PriZe
+35
+M.K.Karthick	
+II
+Multimedia Contest
+KLN College of Engineering
+16-09-2010
+I PriZe
+36
+T.S.B.Senthil Nathan	
+II
+Multimedia Contest
+KLN College of Engineering
+16-09-2010
+I PriZe
+37
+N.K.Ganesan	
+II
+Multimedia Contest
+KLN College of Engineering
+16-09-2010
+I PriZe
+38
+A.J.Venkateshkumaran	
+III
+Debugging
+Apollo college of Engg
+24-09-2010
+I Prize
+39
+A.J.Venkateshkumaran	
+III
+Debugging
+St.Joseph college of Engg.
+25-09-2010
+II Prize
+40
+R.Venkatesh	
+III
+Debugging
+St.Joseph college of Engg.
+25-09-2010
+II Prize
+
+Overall Shield in NGM College of Engineering, Pollachi won by 2008 – 2011 Batch Students on 3 & 4 – 09 – 2010
+Overall Shield in Vellamaml College of Engineering and Technology, Madurai won by  2009 – 2012 Batch Students on 01-10-2010
+
+Students Participation In National Conferences / Technical Symposiums And Other Events 2009
+
+S.NO
+NAME
+YEAR
+NAME OF THE EVENT
+VENUE
+DATE
+AWARDS
+ 
+N.C.Murali	
+II
+BLAST THE BUG	Sri Meenakshi Govt College for women  -	29-08-09	 I -  prize
+ 
+M.K.Karthick Dinesh	
+II
+CRACK & HACK	Kodaikanal Christian College	15-09-09	III  - Prize
+ 
+A.G.Vikash Sagar	
+II
+Noise Reduction & edge enhancement filters	Kodaikanal Christian College	14-09-09	National Conference
+ 
+B.S.Jegathesswaran	
+II
+Noise Reduction & edge enhancement filters	Kodaikanal Christian College	14-09-09	National Conference
+ 
+P.S.Sabharish	
+II
+Data mining of its application	Kodaikanal Christian College	14-09-09	National Conference
+ 
+R.R.Manoj Kumar	
+II
+Data mining of its application	Kodaikanal Christian College	14-09-09	National Conference
+ 
+N.C.Murali	
+II
+PSE JAVA	Kodaikanal Christian College	15-09-09	 II -  prize
+ 
+T.S.Krishna Kumar	
+II
+ZEERNBOOCH	National Institute of Technology – Tiruchirappalli	29-08-09 & 29-09-09	I Prize with Rs.1000 Cash Prize
+ 
+T.S.Krishna Kumar	
+II
+CYBER – SHILPI	National Institute of Technology – Tiruchirappalli	29-08-09 & 29-09-09	I Prize with Rs.1000 Cash Prize
+ 
+B.R.Karthik	
+II
+ZEERNBOOCH	National Institute of Technology – Tiruchirappalli	29-08-09 & 29-09-09	I Prize with Rs.1000 Cash Prize
+ 
+B.R.Karthik	
+II
+CYBER – SHILPI	National Institute of Technology – Tiruchirappalli	29-08-09 & 29-09-09	I Prize with Rs.1000 Cash Prize
+ 
+K.M.Yadessh Kumar	
+II
+Program Development	Yadava College	05-03-09	I Prize
+ 
+K.M.Yadessh Kumar	
+II
+Quiz	Thiyagarajar College of Engineering	09-02-09	II Prize
+ 
+J.Thangamani	
+II
+Quiz	Thiyagarajar College of Engineering	09-02-09	II Prize
+ 
+T.G.Ram Karthick	
+III
+Web Designing	Thiyagarajar College of Engineering	09-02-09	II Prize
+ 
+M.K.Deepak kumar	
+III
+SDLC	Thiyagarajar College of Engineering	09-02-09	II Prize
+ 
+T.G.Mani Kumar	
+III
+SDLC	Thiyagarajar College of Engineering	09-02-09	II Prize
+ 
+M.Siva Jothi	
+III
+Web Designing	Thiyagarajar College of Engineering	09-02-09	II Prize
+ 
+N.G.Govinda Rajan	
+II
+Web Designing	Anjalai Ammal Mahalingam College of Engineering	30-09-09	II Prize
+ 
+J.Prabaharan	
+II
+Web Designing	Anjalai Ammal Mahalingam College of Engineering	30-09-09	II Prize
+ 
+K.M.Yadessh Kumar	
+II
+Debugging	PSNA College of Engineering	07-10-09	I Prize
+ 
+Balaji.B.L	
+II
+Debugging	PSNA College of Engineering	07-10-09	I Prize
+ 
+N.C.Murali	
+II
+Debugging	KLN College of Information Technology	01-10-09	I Prize
+ 
+T.S.Krishna Kumar	
+II
+Debugging	KLN College of Information Technology	01-10-09	I Prize
+ 
+K.M.Yadessh Kumar	
+II
+Debugging	Institute Of Road and Transport Technology	17-10-09 & 18-10-09	II Prize
+ 
+N.C.Murali	
+II
+Danger Zone	Thiagarajar College of engineering	17-27 Feb 2010	III Prize
+ 
+P.J.Karthik	
+II
+Expert	Thiagarajar College of engineering	17-27 Feb 2010	II Prize
+ 
+R.Venkatesh	
+II
+Program development	Yadava College	10 Mar 2010	II Prize
+ 
+T.K.Arunlal	
+II
+Debugging	Yadava College	10 Mar 2010	I Prize
+
+
+
+Sports activities for the Year 2014 – 2015.
+Sl.No.
+Events.
+Prize / Won Position.
+Name of the Students / Teams.
+Level / Local / District / State.
+Venue.
+1.
+Boxing (Men) 25.02.2015
+to
+04.03.2015
+
+M. Srenivasa Ragahvan - II / MCA
+Anna University Chennai Represent To Participate All India Inter University Boxing Tournament
+LOVELY PROFESSIONAL UNIVERSITY, JALANDHAR.
+2.
+Basket Ball (Men) 29.12.2014 to 30.12.2014
+THIRD PLACE 
+1. N. VIGNESH – II / MCA
+2. N.B. KUMARAN – II/MCA
+Anna University Chennai
+Zone – Xvi Zonal Level
+Mount Zion College of Engineering & Technology, Karaikudi
+3.
+Boxing (Men) 25.10.2014
+to
+26.10.2014
+Gold Medal
+
+M. Srenivasa Ragahvan - II / MCA
+Anna University Chennai
+Inter Zone Competition
+K.L.N.C.E.
+
+Sports activities for the Year 2012 – 2013.
+S.No.
+Events
+Prize / Won Position
+Name of the Students / Teams
+Level / Local / District / State.
+Venue.
+1.
+Table Tennis (Men) 15.10.2012
+Runner Up
+
+1. T.J. Madhan Lal – II /MCA	
+Anna University Chennai Zone – XVI Zone Level.
+Alagappa Chettiyar College of Engineering and Technology, Karaikudi.
+2.
+Swimming (Men)
+11.09.2012
+
+1. V. Kathiravan -  II / MCA 100 Mts Brest Stroke Bronze  Medal
+2. V. Kathiravan  - II /MCA This Team Secured Third Place In 4 * 100 Mts Free Style Relay & 4*100 Individual Medley Relay
+3. V. Kathiravan  - II / MCA
+This Team Secured Third Place In 4*200 Free Style Relay.	
+Anna University Chennai Inter- Zonal Level Swimming
+Competition
+K.L.N. College Of Engineering, Sivagangai
+3.
+Foot Ball Men 22.09.2012 To 25.09.2012
+Winner Up
+
+1. G. Venkatesh - I / MCA	
+Anna University Chennai Zonal Level Foot Ball
+Tournament
+K.L.N. College Of Engineering, Madurai.
+4.
+Foot Ball Men Combined Team
+27.09.12 To 29.09.12
+Participated
+
+1. G. Venkatesh - I / MCA	
+Anna University, Chennai Inter- Zonal Level Foot Ball
+Tournament
+J.J. College Of Engineering And Technology, Trichy.
+
+Sports activities for the Year 2013 – 2014.
+Sl.No.
+Events
+Prize / Won Position
+Name of the Students / Teams
+Level / Local / District / State.
+Venue.
+1.
+Table Tennis (Men) 18.09.2013
+Winner Up
+
+1. T.J. Madhan Lal – III / MCA
+Anna University Chennai Zone – XVI Zone Level.
+Alagappa Chettiyar College of Engineering and Technology, Karaikudi.
+2.
+Table Tennis (Men) 24.09.2013
+to
+25.09.2013
+Participated
+
+1. T.J. Madhan Lal – III / MCA
+Anna University Chennai Inter Zone Level Participated
+C. Abdul Hackiam College Of Engineering And Technology, Vellore.
+3.
+Athletics (Men And Women)
+26.09.13
+To
+28.09.13
+Bronze Medal In 4 X 100 Mts Relay
+
+1. Shobhana  II / MCA
+Anna University Zone – Xvi Athletics Meet
+K.L.N. College Of Engineering, Madurai.
+4.
+Boxing Men
+07.12.13 To 08.12.2013
+
+1. M. Srinivasa Raghavan – I / MCA -  Silver Medal
+Anna University Chennai TwoZone Basis Level Boxing
+Tournament
+Dr. Sivanthi Athidanar College Of Engineering And And Technology, Tiruchendur
+5.
+Boxing Men
+14.12.13 To 15.12.2013
+
+1. M. Srinivasa Raghavan – I / MCA -  Bronze Medal
+Anna University Chennai Inter Zone Level Participated
+Valiammai College Of Engineering, Chennai.
+6.
+Boxing Men
+14.12.13 To 15.12.2013
+Over All Runner Up
+
+1. M. Srinivasa Raghavan – I /MCA -  Bronze Medal
+Anna University Chennai Inter Zone Level Participated
+Valiammai College Of Engineering, Chennai.
+
+
+
+Publications & Presentations by MCA staff Members
+S.No.
+Name of the staff
+Title of the Presentation / Title of the Paper Publication
+Conference Name / Journal Details
+Month and year
+1
+Mr. P. Ganesh Babu	A Gradient Optimized Deep Learning Model for Botnet Threat Detection	V International Conference on Artificial Intelligence, 6G Communication and Network Technologies (ICA6NT 2025) Organized by ECE department of Velammal Institute of Technology, Chennai	17th and 28th March 2025
+2
+Mrs. K.Soundarya	A Gradient Optimized Deep Learning Model for Botnet Threat Detection	V International Conference on Artificial Intelligence, 6G Communication and Network Technologies (ICA6NT 2025) Organized by ECE department of Velammal Institute of Technology, Chennai	17th and 28th March 2025
+3
+Mr. K.Tamilselvam	Presented a paper in an International Conference	International Conference organized by KLNCE	Apr’2024
+4
+Mr. R. Somaskandan	Performance enhancement of image
+segmentation analysis for multi-grade tumour
+classification in MRI image	IET The Institution of Engineering and Technology
+Image Process.	March’2021
+5
+Dr.S.R.Raja	Presented a paper titled “IOT based water quality monitoring system” in Fatima College	International Conference @ Fathima College	Sep’2019
+6
+Mrs. M.S.C.Sujitha	Published a paper titled “Women as Educationalist”	Women Empowerment ISBN No. 978-81-936264-1-2	Dec’2019
+7
+Ms N Gunaseeli	Published a pape titled “Securing web applications from SQLIA using progressive detector	Information systems and change management Vol. 9, No.4 2017 (Anna University Annexure 1)	2017
+8
+Mrs R Uma Maheswari	Published a paper titled “Heuristic based time-aware multi criteria test case prioritization technique”	Information systems and change management Vol. 9, No.4 2017 (Anna University Annexure 1)	2017
+9
+Mrs B Subhashini	Published a paper titled “Test suite reduction based on traceability matrix with association rule mining technique”	Information systems and change management Vol. 9, Issues 3, 2017 (Anna University Annexure 1)	2017
+10
+Mrs. B Subhashini	Published a paper titled “Some Investigations on Test suite reduction using clustering techniques”	International Journal of Control theory and Applications	2017
+
+Academic Year July 2015 - April 2016
+INTERNATIONAL JOURNAL:
+S. No
+Title
+Journal
+Staff
+1.
+Combined Genetic and Simulated Annealing Approach for Test Case Prioritization	Indian Journal of Science and Technology (Annexure II), Vol 8(35), DOI:10.17485/ijst/2015/v8i35/81102, December 2015 ISSN (Print) : 0974-6846 ISSN (Online) : 0974-5645	Mrs. R. Umamaheshwari
+
+Academic Year July 2014 - June 2015
+International Journal:
+S. No
+Title
+Journal
+Staff
+1.
+Survey of Gray Level Co-Occurrence Matrix Techniques on Image Texture Classification	International Journal of Applied Engineering Research (IJAER) PP: 16873 – 16884, Volume 9, Number 22 (2014). Anna University Annexure II Journal.	Mrs.B.Vijayalakshmi
+2.
+Lung segmentation in digital chest x-ray images using graph cut optimization Method	International Journal of Science, Technology & Management, Volume No 04, Special Issue No. 01, March 2015, ISSN (online): 2394-1537	Dr. N. Ravia Shabnam Parveen
+3.
+Graph Cut Optimization Methods in Digital Chest X-Ray images for Lung Segmentation	International Journal of Applied Engineering Research", RIP, Volume 10, Number 43 (2015)Special Issues, pp.30561-30565, Anna University Annexure II Journal.	Dr. N. Ravia Shabnam Parveen
+4.
+A Novel Image Encryption Method using Customized AES algorithm with Discrete Wavelet Transformation associated with Hill Ciphering	International Journal of Applied Engineering Research", RIP, Volume 10, Number 43 (2015)Special Issues, pp.30622-30630, Anna University Annexure II Journal.	Mr.S.Suresh Raja
+5.
+Enhanced Image Texture Feature Extraction Method using Local Tetra Patterns for Plant Leaf Classification System	International Journal of Control Theory and Applications, Volume. 7 No.2 2014, ISSN: 0974 – 5572. Anna University Annexure II Journal.	Mrs.B.Vijayalakshmi
+6.
+Automatic Contextual Cropping and Feature Extraction for Plant Leaf Recognition	International Journal of Applied Engineering Research, Volume 4, Issue 3, March 2015, ISSN: 2278 – 0882	Mrs.B.Vijayalakshmi
+7.
+Graph Cut Optimization Method For Detecting Pneumonia Infection Using Lung Segmentation	International Journal of Applied Engineering Research", RIP, Volume 10, Number 32 (2015)Special Issues, pp.23459-23463. Anna University Annexure II Journal.	Dr. N. Ravia Shabnam Parveen,
+Mrs. M.S.C. Sujitha
+8.
+A Novel Approach of Secret Communication using Douglas – Peucker Algorithm	International Journal of Applied Engineering Research", RIP, Volume 10, Number 32 (2015)Special Issues, pp.30437-30441. Anna University Annexure II Journal.	Mrs. R.Kiruthika,
+Dr. A. Kannan
+9.
+Routing Protocols In Manet Qos Survey	International Journal of Innovative Research in Advanced Engineering " (IJIRAE) Issue 5, Volume 2 (May 2015) ISSN: 2349 - 2163.	Mr. S.R. Raja
+10.
+An Improved Contrast Enhancement Approach for Panoramic Dental X-ray Images	ARPN Journal of Engineering and Applied Sciences, ISSN 1819-6608, Vol. 10 No.4 (2015). Anna University Annexure II Journal.	Mr. R. Somas Kandan
+
+
+Academic Year July 2013 - June 2014
+S. No
+Title
+Journal
+Staff
+1.
+A Novel Approach for test case prioritization	IEEE Explorer(Page(s):1 - 5 Print ISBN:978-1-4799-1594-1 Digital Object Identifier : 10.1109/ICCIC.2013.6724209 )
+December 2013	Mrs. R. Uma Maheswari
+2.
+A Method to Mine the Feeling and Gestures of the Object From the Video.	International  European Journal of Scientific Research ISSN 1450-216X/ 1450-202X, Vol. 110 No 4 August, 2013, pp.579 – 585.	Mrs. N.Ravia Shabnam Parveen
+Academic Year July 2012 - June 2013
+S. No
+Title
+Journal
+Staff
+1
+Automatic grayscale classification using histogram clustering for Geometric Active contour models	International Journal of Current Engineering and Technology,  Volume 3 No 2 June 2013	Dr.S.Naga Nandini Sujatha
+2
+Component selector: Protection of web application using Hybrid training	Special Issue of Elsevier Publication proceeding of the National conference on Advancements in the Era of Multi Disciplinary Systems in April 2013	Ms. N.Gunaseeli
+3
+An Enhanced brain tumor classification using support vector machine	Special Issue of Elsevier Publication proceeding of the National conference on Advancements in the Era of Multi Disciplinary Systems in April 2013	Mr. R.Somaskandan
+4
+Component sensitivity based test case Prioritization	Special Issue of Elsevier Publication proceeding of the National conference on Advancements in the Era of Multi Disciplinary Systems in April 2013	Mrs. R. Uma Maheswari
+5
+GTSSA – A Hybrid Technique for Test Case Prioritization	International Journal of Computing, Jan 2013	Mrs. R. Uma Maheswari
+6
+Projected Clustering Algorithms – A review	International Journal of Engineering Research and Technology,  Volume 1, Issue 8, October 2012	  Dr.MR.Ilango
+7
+Hybrid Segmentation Method for Malignancy
+Detection Using Fuzzy-C-Means and Active Contour Model	International Journal of  Engineering Inventions,  Volume 1,Issue 11, 
+PP:13-20ISSN:2278-7461,Dec’2012	Dr.S.Naganandini Sujatha,
+8
+MR images classifications using Hybrid KNNSVM Algorithm	Journal of Signal Processing Research,  Vol-I,Issue-I, ISSN Online:2327-171X,ISSN Print: 2327-1701,  Dec’2012	Dr.A.Kannan
+Academic Year July 2011 - June 2012
+S. No
+Title
+Journal
+Staff
+1
+PCFA: Mining of Projected Clusters in high dimensional data using modified FCM Algorithm	International Arab Journal of Information Technology May 2012.	Dr.MR.Ilango
+2
+Automatic grayscale classification using histogram clustering for Active contour models	Asian Journal of Computer Science and Technology (AJCST),  ISSN:2249-0701,  Jan 2012	Dr.S.Naganandini Sujatha
+3
+Segmentation of Medical Image using Directional force Active Contour Model	International Journal of Advanced Computer Engineering, Vol 4
+ISSN:0974-5785, Jan’2012	Dr.S.Naganandini Sujatha
+4
+An implementation of Hybrid Algorithm for Diagnosing MR Images using Image Mining Concepts	Communications in Computer and Information Science (CCIS), Springer Series, ISSN: 1865-0929, November 2011	Dr. A. Kannan
+5
+Detection of Pneumonia in Chest X-Ray Images	International Journal of X-Ray Science and Technology with ISSN : 0895-3996, Volume 19, Number 4, july 2011	Mrs. N.Ravia Shabnam Parveen
+
+Academic Year July 2010 - June 2011
+S. No
+Title
+Journal
+Staff
+1
+Image Clustering and Retrieval using Image Mining Techniques	International Journal of Imaging Science and Engneering", April 2011, ISSN: 1934-9955, ITFR Signal Processing Society, Special Issue.	Dr. A. Kannan
+2
+Generalized NXN Network concept for location and Mobility Management	Communications in Computer and Information Science (CCIS), ISSN 1865 – 0929, January 2011	Mr.C.Ashok Baburaj
+3
+Image Features extraction and classification using Convergance index filter and histogram clustering.	International Journal of Advanced Computer Engineering, ISSN: 0974-5785, Volume 3, Number 2, Dec 2010.	Dr. S. Naga Nandini Sujatha
+4
+A Fast Geometric Active Contour Model with Automatic Region Grid	Paper published in IEEE Digital Library, Dec 2010.	Dr. S. Naga Nandini Sujatha
+5
+Segmentation of Cervical Cancer Images using Active Contour Model	Paper published in IEEE Digital Library, Dec 2010.	Dr. S. Naga Nandini Sujatha
+6
+Image Retrieval Based on Clustering and Non-Clustering Techniques.	International Journal of Engineering and Techno science (IJETS)", November 2010, Vol 1(1) 2010,54-61, ISSN:0976-9293.	Dr. A. Kannan
+7
+An Effective Method of Image Retrieval using Image Mining Techniques.	International Journal of Multimedia & Its Applications (IJMA), Vol.2, No.4, November 2010. DOI : 10.5121 / ijma. 2010. 2402. ISSN : 0975-5578(Online); 0975-5934 (Print)	Dr. A. Kannan
+8
+A Review on various Network Results for Reporting Cell Planning in Genetic Algorithm    Technique.	International Journal of Engineering Science and  Technology, September 2010 Volume : 2(9) issue.  PP : 4088-4094   ISSN  : 0975- 5462.	Mr. C.Ashok Baburaj
+9
+Performance Analysis of Image Denoising using Wavelet Thresholding Techniques.	International journal of Computing, ISSN-0976-6928, Vol 1 Issue 5, Sep 2010.	Mrs. B. Vijayalakshmi
+10
+A survey of Grid Based Clustering algorithms	International Journal of Science and Technology, Volume 2(8), 2010. ISSN: 0975 5462	Dr. MR. Ilango
+
+Academic Year July 2009 - June 2010
+S. No
+Title
+Journal
+Staff
+1
+Fracture detection in Colored Images using Bit-Plane Slicing	Paper published in International Journal of Advanced Research in Computer Science (IJARCS) ISSN: 0976 - 5697,  June 2010	Mrs. N.Ravia Shabnam Parveen
+2
+Color Image Classification and Retrieval using Image Mining Techniques	International Journal of Engineering Science and Technology,  Volume(2) Issue 5
+ISSN: 0975-5462,  May 2010	Dr.A.Kannan
+3
+Feature Extraction in Fractured X-Ray Images by Bit Plane Analysis Technique.	Paper Published in International Journal of Computing, Communication and Information System (IJCCIS) with ISSN: 0976-1349. Volume 1,
+April 2010 Issue	Mrs. N.Ravia Shabnam Parveen
+Academic Year July 2008 - June 2009
+S. No
+Title
+Journal
+Staff
+1
+Automatic Object Detection for surveillance application by minimizing the Gradient Energy	International Journal of advanced Computer Engineering,  Volume 1 Issue 2 ISSN: 0974-5785,  Jul’2008	Dr.S.Naganandini Sujatha
+Academic Year July 2007 - June 2008
+S. No
+Title
+Journal
+Staff
+1
+Adaptive Source Pixel based Prediction for lose less Intra Coding of H264 MPEG-4 / AVC	Journal of Convergence Information Technology,  Volume 1 No.3, March 2008	Dr.S.Naganandini
+Sujatha
+
+
+
+Sl.No.	Name	Designation	Qualification	Date of Joining	Exp. (Y.M)	
+1	DR. MR. ILANGO
+[16106001]
+	Director, MCA	M.C.A., M.PHIL.(COMP.SCIENCE), PH.D.,	06-01-1999	33.3	
+2	DR. S. SURESH RAJA
+[16110005]
+	Professor / MCA & H.O.D. I/c. / AI & DS	M.C.A., M.PHIL.(COMP.SCI.). M.E.(CSE), PH.D.	21-03-2001	25.2	
+3	DR. C.ASHOK BABURAJ
+[16120005]
+	Associate Professor 1	M.C.A., M.PHIL.(COMP.SCIENCE)., PH.D.,	01-07-1998	28.3	
+4	SOMAS KANDAN R
+[16120008]
+	Associate Professor 1	M.C.A.,M.PHIL.(COMP.SCI).,(PH.D.,)	01-07-2009	27.7	
+5	GANESH BABU P
+[16135013]
+	Assistant Professor 1	M.C.A.,	23-06-2008	27.1	
+6	DEEPIKA S
+[16135038]
+	Assistant Professor 1	B.SC.(COMP.SCI.), M.C.A.	07-08-2023	2.2	
+7	TAMILSELVAM K
+[16135039]
+	Assistant Professor 2	M.C.A., M.PHIL (COMP.APPLN.). (PH.D.)	04-09-2023	7.1	
+8	SOUNDHARYA K
+[16135040]
+	Assistant Professor 1	B.C.A., M.C.A..	01-04-2024	1.6	
+Supporting Faculty
+Sl.No.	Name	Designation	Qualification	Date of Joining	Exp. (Years)	
+1	VENKATESH B S
+[26126004]
+	Lab Instructor	M.A., P.G.D.C.A.	01-11-2021	21.11	
+2	SHIROTHAM SIDDHA
+[26145016]
+	Lab Assistant	DIP.COMP.ENGG.	01-11-2024	0.11	

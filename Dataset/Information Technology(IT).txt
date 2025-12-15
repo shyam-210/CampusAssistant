@@ -1,0 +1,4965 @@
+
+VISION
+To emerge as a center of excellence through innovative technical education and research in Information Technology.
+MISSION
+To produce competent Information Technology professionals to face the industrial and societal challenges by imparting quality education with ethical values.
+
+
+PROGRAM SPECIFIC OUTCOMES (PSOs)
+PSO 1 : To create better learning environment in line with technological updation and research progress.
+
+PSO 2 : To give industry exposure through research and consultancy in Information and Communication Technologies.
+
+Program Educational Objectives (PEO)
+PEO 1: To excel in industrial or graduate work in Information Technology and multi-disciplinary Environments.         
+
+PEO 2: To adapt to ever changing technologies by applying Engineering Principles.
+
+PEO 3: To practice professionalism conforming to ethical values, team work and Leadership.
+
+
+PROGRAM OUTCOMES (POs)
+PO1: Engineering knowledge: Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialization to the solution of complex engineering problems.
+PO2: Problem analysis: Identify, formulate, research literature, and analyze complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.
+PO3: Design/development of solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for the public health and safety, and the cultural, societal, and environmental considerations.
+PO4: Conduct investigations of complex problems: Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.
+PO5: Modern tool usage: Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modeling to complex engineering activities with an understanding of the limitations.
+PO6: The engineer and society: Apply reasoning informed by the contextual knowledge to assess societal, health, safety, legal and cultural issues and the consequent responsibilities relevant to the professional engineering practice.
+PO7: Environment and sustainability: Understand the impact of the professional engineering solutions in societal and environmental contexts, and demonstrate the knowledge of, and need for sustainable development.
+PO8: Ethics: Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice.
+PO9: Individual and team work: Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings.
+PO10: Communication: Communicate effectively on complex engineering activities with the engineering community and with society at large, such as, being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions.
+PO11: Project management and finance: Demonstrate knowledge and understanding of the engineering and management principles and apply these to one’s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments.
+PO12: Life-long learning: Recognize the need for, and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change.
+
+
+HISTORY OF THE DEPARTMENT
+PROGRAM OF STUDY
+DESCRIPTION
+B.TECH
+INFORMATION TECHNOLOGY
+(Permanently Affiliated to Anna University)	Started with 30 seats in 1999(AICTE Approved)
+Intake increased to 60 in 2000(AICTE Approved)
+Intake increased to 90 in 2007(AICTE Approved)
+Accredited by NBA-AICTE in May 2007 for 3 Years
+F.No: NBA/ACCR-242/2003 dt:22/5/2007
+Accredited by NBA-AICTE in August 2013 for 2 Years
+F.No:33-01/2010-NBA dt:14/08/2013
+Accredited by NBA-AICTE in February 2017 for 2 Years F.No 33-01/210-NBA dt : 04.02.2017
+Accredited by NBA-AICTE in March 2019 for 3 Years     F.No 33-01/210-NBA dt : 22.03.2019
+B.TECH
+ARTIFICIAL INTELLIGENCE AND DATA SCIENCE	Started with 30 seats in 2021 (AICTE Approved)
+Intake increased to 60 in 2022(AICTE Approved)
+M.E
+CSE - [With Specialization in Networks]	Started with 18 seats in 2013 (AICTE Approved)
+At present the student’s intake is 9(AICTE Approved)
+Ph.D.
+INFORMATION & COMMUATION ENGINEERING	Research Centre Recognition From 2019
+(Affiliated to Anna University)
+Renewal up to December 2025
+
+
+General
+
+  IT DEPARTMENT BROCHURE - Click here to download the Brochure
+
+Information Technology offers a four-year B.Tech Degree Course in the state of the art technology started in 1999. The Department is accredited by NBA and has an intake of 90, approved by AICTE
+Permanent Affiliation from Anna University Chennai.
+Accredited in 2007 (First time), Re-accredited in 2013 (Second time) for 2 years, Re-accredited third time in 2017 and Re-accredited fourth time in 2019 by National Board Accreditation, New Delhi & the accreditation status granted is valid upto 30.06.2022.
+Started offering M.E. in CSE with specialization in Networks in the year 2013 with an intake of 18. At present the intake is 9.
+Infrastructure
+The department consists of seven laboratories viz CASE TOOLS Lab, DBMS Lab, FOSS Lab, MPMC Lab, WiFi Lab, R&D Lab and Networks Lab & One Industry Collaborated Honeywell Sentience Lab.
+We have our own Microprocessors, Microcontrollers and Interfacing kits for doing experiments under the University framed syllabus.
+The Department having, 208 computers [188-Desktops & 20 Notebook] some are loaded with Windows 7 and Windows 10 its applications,  25 Head Phones, 25 Logitech Web Camera are available.
+Exclusive library of more than 1300 books.
+NPTEL Repository & Spoken Tutorial [IIT Bombay] Contents is available in every Lab
+All classrooms are equipped with Multimedia Projector, Projector Screen, OHP, Blackboard and Wi-Fi enabled department.
+Faculty
+Dedicated and Industry experienced faculty members.
+Four faculty members are with Ph.D. qualifications, two are pursuing Ph.D and all other faculty members are with M.E/M.Tech qualification.
+Faculties are deputed for Guest Lecture / Expert Talk / Judges / Resource Person for FDP / Workshop / Seminar / Paper reviewed for Journals / Conferences.
+Membership in IE, CSI, ISTE etc.
+For Every 25 Students one faculty will be acting as a counselor, One Student  with one faculty counselor periodically performs counseling.
+Students
+Our students are working in TBI- INFINITY UNIQUERS Consulting and Services within our campus.
+We have produced 53 University Rank Holders.
+Students had undergone Remote Project Mentoring program in Honeywell Technologies Solutions, Madurai.
+Symposium, National / International Conference, Project Exhibition, Workshop, Seminar conducted for getting recent technical exposures.
+Industry Visits and Inplant Training in Kodaikanal Solar Observatory, ISRO, BSNL, Doordharshan, Chettinad Cements, Tata Consultancy Services, Athena Health, etc.
+Industrial Projects at Tata Consultancy Services, InfoFace, Solaritis Technology Services, TVS Sundaram medical devices-Chennai, TVS Sundaram brake liners-Chennai and Honeywell Technology solutions.
+Special attention given to learn content beyond the syllabus for every subject.
+Every student has been a member in Special Interest Group (SIG).
+Our student has won many prizes in other college national / international events.
+Research and Development
+We have an exclusive R&D Lab.
+One faculty member is recognized as research supervisors by Anna University for guiding Ph.D / M.S. Scholars.
+Received funds from MSME for student projects.
+Faculty members are constantly publishing research papers in National and International Journals/Conferences.
+Faculty members are doing consultancy Projects in India and Abroad.
+
+
+
+CLASS TOPPERS – 2021-2025  Batch (Up to III Semester )
+S.No
+Roll No
+Register Number
+Name of the student
+CGPA
+1
+215015
+910621105088
+VISVESH KHANNA T R V	
+9.38
+2
+215039
+910621105090
+YOHESWARAN R G	
+9.16
+3
+215103
+910621105042
+MADHURUSHA V B	
+8.99
+4
+215107
+910621105045
+MEENADHARSHINI R S	
+8.86
+5
+215026
+910621105052
+OSONA S R	
+8.83
+
+CLASS TOPPERS – 2020-2024 Batch (Up to V Semester )
+S.No
+Roll No
+Register Number
+Name of the student
+CGPA
+1
+205025
+910620105017
+GAYATHRE RANGA SRI R	
+9.5
+2
+205010
+910620105048
+NEELARAM J S	
+9.4
+3
+205003
+910620105038
+MAHALAKSHMI T G	
+9.38
+4
+205028
+910620105031
+KARTHIYAYINI T G	
+9.35
+5
+205021
+910620105051
+PONKALPANA P	
+9.27
+
+CLASS TOPPERS – 2019-2023 Batch (Up to VII Semester )
+S.No
+Roll No
+Register Number
+Name of the student
+CGPA
+1
+195023
+910619205037
+POOJA S	
+9.36
+2
+195025
+910619205038
+PRATHUSHA DEVI J S	
+9.3
+3
+195008
+910619205004
+AMIRTHAVARSHINI T R	
+9.29
+4
+195010
+910619205068
+VENKATESH T	
+9.29
+5
+195004
+910619205022
+HARSIKA T K K	
+9.14
+
+CLASS TOPPERS – 2018-2022  Batch (Up to VIII Semester )
+S.No
+Roll No
+Register Number
+Name of the student
+CGPA
+1
+185108
+910618205015
+HARSHINI  A K	
+9.07
+2
+185014
+910618205003
+AKSHAYA  R G	
+8.97
+3
+185016
+910618205004
+ALAGAMMAI  A	
+8.9
+4
+185039
+910618205011
+GOWSALYA  S	
+8.84
+5
+185011
+910618205014
+HARISH KUMAR  M K	
+8.73
+
+CLASS TOPPERS – 2020-2024 Batch (Upto II Semester )
+S.No
+Roll No
+Register Number
+Name of the student
+CGPA
+1
+205314
+910620105058
+RISHIKESAN P	
+9.49
+2
+205025
+910620105017
+GAYATHRE RANGA SRI R	
+9.49
+3
+205010
+910620105048
+NEELARAM J S	
+9.31
+4
+205008
+910620105078
+SUPRAJA R B	
+9.30
+5
+205308
+910620105076
+SUBASRI M	
+9.27
+
+CLASS TOPPERS –BATCH 2019-2023 III YEAR (Semester Upto IV Semester )
+S.No
+Roll No
+Register Number
+Name of the student
+CGPA
+1
+195023
+910619205037
+POOJA S	
+9.4
+2
+195010
+910619205068
+VENKATESH T	
+9.25
+3
+195025
+910619205038
+PRATHUSHA DEVI J S	
+9.23
+4
+195008
+910619205004
+AMIRTHAVARSHINI T R	
+9.15
+5
+195017
+910619205040
+RAJASRI J	
+9.03
+CLASS TOPPERS -2018-2022 (I sem and II sem)
+S.No
+Roll No
+Register Number
+Name of the student
+CGPA
+1
+185002
+910618205027
+MADHUMITHA B S	
+8.52
+2
+185108
+910618205015
+HARSHINI A K	
+8.22
+3
+185039
+910618205011
+GOWSALYA S	
+7.86
+4
+185011
+910618205014
+HARISH KUMAR M K	
+7.82
+5
+185004
+910618205046
+SHAMILI  P	
+7.82
+
+2017-2021 batch (Upto IV semester)
+S.No
+Roll No
+Register Number
+Name of the student
+CGPA
+1
+175032
+910617205053
+Revathi  J K	
+8.4
+2
+175029
+910617205055
+Sandhiya  K S	
+8.22
+3
+175002
+910617205039
+Nithya  S	
+8.1
+4
+175011
+910617205004
+Abirami Shri  O B	
+8.07
+5
+175004
+910617205063
+Sri Harish  A R J	
+8.03
+
+2016-2020 batch ( Upto VI semester)
+S.No
+Roll No.
+Register Number
+Name
+CGPA
+1
+165039
+910616205065
+Sri Uthra V	
+8.85
+2
+165002
+910616205022
+Jagruthy D	
+7.95
+3
+165038
+910616205034
+Lakshmi Prabha P	
+7.92
+4
+165047
+910616205033
+Lakshminarayanan P	
+7.82
+5
+165106
+910616205032
+Kumar  A R J	
+7.79
+
+2012-2016 Batch VII and VIII
+Sl. No.
+Roll No.
+Reg. No.
+Name
+Percentage/CGPA
+1
+125020
+910612205028
+NEETHIPRIYA S
+8.588
+2
+125303
+910612205033
+PAVITHRA K
+8.324
+3
+125027
+910612205042
+RASHMI J K
+8.324
+4
+125031
+910612205001
+AARTHY R
+8.324
+5
+125005
+910612205034
+PAVITHRA P
+8.235
+
+2013-2017 (V sem and VI sem)
+Sl.No.
+Roll No.
+Reg.No.
+Name
+Percentage/CGPA
+1
+135022
+910613205027
+MERLIN PRIYADHARSHINI M
+8.38
+2
+135018
+910613205034
+PRIYA M
+8.28
+3
+135030
+910613205050
+SIVASANKARI K
+8.22
+4
+135005
+910613205033
+PRAVEENA B
+8.1
+5
+135020
+910613205010
+GAYATRI T
+8.1
+2014-2018 (I sem and II sem
+Sl. No.
+Roll No.
+Reg. No.
+Name
+Percentage/CGPA
+1
+145027
+910614205010
+DEEPIKA M
+8.902
+2
+145029
+910614205006
+ANITHA S
+8.529
+3
+145009
+910614205041
+SANDHIYA R
+8.49
+4
+145041
+910614205019
+KIRUTHIGA N
+8.176
+5	145007	910614205053	SUBASHRI A	8.118
+2011-2015 Batch
+Batch Toppers (I to VIII Semester)
+S.NO
+ROLL.NO
+REG.NO
+NAME
+CGPA
+RANK
+1
+115028
+910611205021	R.JAYA PRIYA	
+8.79
+1
+2
+115002
+910611205041	L.MYMOON FARISHA	
+8.73
+2
+3
+115026
+910611205011	S.DHIVYA	
+8.48
+3
+4
+115004
+910611205031	K.LAVANYA	
+8.45
+4
+5
+115027
+910611205020	N.JAHITHA BEGUM	
+8.31
+5
+
+Third Year Toppers (I to VI Semester)
+S.NO
+ROLL.NO
+REG.NO
+NAME
+CGPA
+RANK
+1
+115028
+910611205021	R.JAYA PRIYA	
+8.773
+1
+2
+115002
+910611205041	L.MYMOON FARISHA	
+8.766
+2
+3
+115001
+910611205056	M.D.RUBINI	
+8.69
+3
+4
+115005
+910611205087	S.YOGESWARI	
+8.44
+4
+5
+115026
+910611205011	S.DHIVYA	
+8.48
+5
+
+Second Year Toppers (I to IV Semester)
+S.NO
+ROLL.NO
+REG.NO
+NAME
+CGPA
+RANK
+1
+115002
+910611205041	L.MYMOON FARISHA	
+8.84
+1
+2
+115001
+910611205056	M.D.RUBINI	
+8.74
+2
+3
+115005
+910611205087	S.YOGESWARI	
+8.74
+2
+4
+115028
+910611205021	R.JAYA PRIYA	
+8.72
+3
+5
+115004
+910611205031	K.LAVANYA	
+8.51
+4
+6
+115019
+910611205078	P.N.S.SWASTHIKA	
+8.50
+5
+
+First Year Toppers (I and II Semester put together)
+S.NO
+ROLL.NO
+REG.NO
+NAME
+CGPA
+RANK
+1
+115028
+910611205021	R.JAYA PRIYA	
+8.8
+1
+2
+115001
+910611205056	M.D.RUBINI	
+8.67
+2
+3
+115004
+910611205031	K.LAVANYA	
+8.59
+3
+4
+115002
+910611205041	L.MYMOON FARISHA	
+8.52
+4
+5
+115026
+910611205011	S.DHIVYA	
+8.5
+5
+6
+115019
+910611205078	P.N.S.SWASTHIKA	
+8.5
+5
+
+2012-2016 Batch
+Third Year Toppers (I to VI Semester)
+S.NO
+ROLL.NO
+REG.NO
+NAME
+CGPA
+RANK
+1
+125027
+910612205042	J.K.RASHMI	
+8.432
+1
+2
+125012
+910612205002	S.S.AARTHY	
+8.29
+2
+3
+125005
+910612205034	P.PAVITHRA	
+8.277
+3
+4
+125021
+910612205043	S.RASHMI	
+8.11
+4
+5
+125009
+910612205008	K.APSAANAFATHIMA	
+8.097
+5
+6
+125031
+910612205001	R.AARTHY	
+8.097
+5
+
+Second Year Toppers (I to IV Semester)
+S.NO
+ROLL.NO
+REG.NO
+NAME
+CGPA
+RANK
+1
+125027
+910612205042	J.K.RASHMI	
+8.58
+1
+2
+125012
+910612205002	S.S. AARTHY	
+8.38
+2
+3
+125005
+910612205034	P.PAVITHRA	
+8.18
+3
+4
+125009
+910612205008	K.APSANA FATHIMA	
+8.12
+4
+5
+125026
+910612205023	G.KIRTHIK PRIYA	
+8.03
+5
+
+First Year Toppers (I and II Semester put together)
+S.NO
+ROLL.NO
+REG.NO
+NAME
+CGPA
+RANK
+1
+125027
+910612205042	J.K.RASHMI	
+8.92
+1
+2
+125012
+910612205002	S.S. AARTHY	
+8.6
+2
+3
+125021
+910612205043	S.RASHMI	
+8.33
+3
+4
+125009
+910612205008	K.APSANA FATHIMA	
+8.2
+4
+5
+125018
+910612205057	SWETHA SERMAKKANI	
+8.2
+4
+6
+125031
+910612205001	R.AARTHY	
+8.19
+5
+
+2013-2017 Batch
+Second Year Toppers (I to IV Semester)
+S.NO
+ROLL.NO
+REG.NO
+NAME
+CGPA
+RANK
+1
+135005
+910613205033	B.PRAVEENA	
+8.94
+1
+2
+135003
+910613205052	K.G.SOWMIYA	
+8.90
+2
+3
+135022
+910613205027	M. MERLIN PRIYADHARSHINI	
+8.44
+3
+4
+135020
+910613205010	T. GAYATRI	
+8.34
+4
+5
+135038
+910613205031	B.NIRANJANA	
+8.24
+5
+
+First Year Toppers (I and II Semester put together)
+S.NO
+ROLL.NO
+REG.NO
+NAME
+CGPA
+RANK
+1
+135003
+910613205052	K.G.SOWMIYA	
+9.47
+1
+2
+135005
+910613205033	B.PRAVEENA	
+9.29
+2
+3
+135022
+910613205027	M. MERLIN PRIYADHARSHINI	
+8.84
+3
+4
+135020
+910613205010	T. GAYATRI	
+8.8
+4
+5
+135032
+910613205005	S.AMAL LEO	
+8.76
+5
+
+2014-2018 Batch
+First Year Toppers (I and II  Semester put together)
+S.NO
+ROLL.NO
+REG.NO
+NAME
+CGPA
+RANK
+1
+145027
+910614205010	DEEPIKA.M	
+8.90
+1
+2
+145029
+910614205006	ANITHA.S	
+8.53
+2
+3
+145009
+910614205041	SANDHIYA.R	
+8.49
+3
+4
+145041
+910614205019	KIRUTHIGA.N	
+8.18
+4
+5
+145007
+910614205053	SUBASHRI.A	
+8.12
+5
+
+
+
+Batch Year	Branch	No. of Rank Holders
+2016 - 2020	IT	1
+2014 - 2018	IT	1
+2013 - 2017	IT	3
+2011 - 2015	IT	4
+2010 - 2014	IT	15
+2009 - 2013	IT	11
+2008 - 2012	IT	12
+2007 - 2011	IT	3
+2005 - 2009	IT	1
+2002 - 2006	IT	1
+1999 - 2003	IT	1
+Total - 53
+
+
+
+2014-2018 BATCH - PLACEMENT RECORD
+ 	
+Students
+Offers
+Single Offers	
+18
+18
+Dual Offers	
+-
+-
+More than 2 Offers	
+-
+-
+Total	
+18
+18
+
+No. of Offers
+No. of Students
+Roll.No.
+Name of the Student
+Email ID
+Mobile No
+Designation the Company
+CTC
+Lakhs/Annum
+1
+1
+145010
+VISHALI P U	vishaliuthamanpk@gmail.com	8608933127	ARICENT	
+3.5
+2
+2
+145021
+SAICHITRA T N	tnsaichitra@gmail.com	9698874984	ARICENT	
+3.5
+3
+3
+145023
+SULOSH MEENA R B	suloshvasanthi@gmail.com	8695504310	ARICENT	
+3.5
+4
+4
+145002
+PRADEEP K R	pradeepkende@gmail.com	9600973193	ARICENT	
+3.5
+5
+5
+145020
+ABHISHEK S A	s.a.abishek@gmail.com	7200559846	ARICENT	
+3.5
+6
+6
+145004
+DIXIT JAIN R	dixitjain.gowani@gmail.com	8122202009	VURAM TECHNOLOGIES	
+3.9
+7
+7
+145009
+SANDHIYA R	sandhiyanirmala.r@gmail.com	9566605434	INFO VIEW	
+5.5
+8
+8
+145027
+DEEPIKA M	deepikambtech@gmail.com	9524167091	SOLARTIS	
+3.1
+9
+9
+145104
+SHANTHI C V	shanthivengateshc@gmail.com	9944565579	SOLARTIS	
+3.1
+10
+10
+145034
+SUSMITHA S	sus.sugu@gmail.com	7708524909	TCS	
+2.75
+11
+11
+145106
+DEEKSHITHA RANI T R K	deekshithakumaranbabu@gmail.com	8489876941	METAVARSE	
+3
+12
+12
+145043
+SHANTHI RATHNA K	shanthirathna.k@gmail.com	8220559951	APPTIVO	
+2
+13
+13
+145042
+YAAMINI P R	yaaminirajkumar@gmail.com	8870676863	SUTHERLAND	
+2
+14
+14
+145007
+SUBASHRI A	subaanandarajan@gmail.com	8903674785	SUTHERLAND	
+2
+15
+15
+145013
+AARTHY M G	aarthyganeshbapu@gmail.com	9047767303	INFOSYS	
+3.25
+16
+16
+145041
+KIRUTHIGA	kiruthigadeepthi@gmail.com	9597840780	INFOSYS	
+3.25
+17
+17
+145032
+JEEVA LAKSHMI A D	jeevadamodaran@gmail.com	9944254717	METAVARSE	
+3
+18
+18
+145005
+KAMALESH JAIN P	kamaleshpbohra@gmail.com	7402227726	SANTI SOLUTION	
+1.62
+
+DETAILS OF PLACEMENT 2017 RECORD
+ 	
+Students
+Offers
+Single Offers	
+25
+25
+Dual Offers	
+14
+28
+More than 2 Offers	
+02
+06
+Total	
+41
+59
+
+No. of Offers
+No. of Students
+Roll.No.
+Name of the Student
+Name of the Company
+CTC
+Lakhs/Annum
+Mode of Placement
+1
+1
+135005
+PRAVEENA B	TCS	
+3.36
+ON & OFF
+2
+2
+135008
+ARUN KUMAR M R	Fleet Studio (Internship)	
+1.2
+ON
+3
+Tech Mahindra	
+1.2
+ON
+4
+IVTL	
+5.5
+ON
+5
+3
+135032
+AMAL LEO S	Aspire System	
+2.2
+ON
+6
+Tech Mahindra	
+1.2
+ON
+7
+4
+135020
+GAYATRI T	Vuram Technologies	
+3.97
+ON
+8
+IVTL	
+5.5
+OFF
+9
+5
+135040
+KARTHICK BABU A V	Azureiken
+(Internship)	
+3.2
+OFF
+10
+6
+135009
+ABIRAMI S	Aricent
+(Internship)	
+1.2
+ON
+11
+Soft Square	
+1.8
+ON
+12
+7
+135046
+KARUPPASAMY B	Soft Square	
+1.8
+ON
+13
+8
+135030
+SIVASANKARI  K	Amphisoft	
+2.1
+ON
+14
+Solver Minds	
+1.2
+ON
+15
+9
+135303
+KRITHIGA B	Sutherland Global        Services	
+1.8 – 2.4
+ON
+16
+Tech Mahindra	
+1.2
+ON
+17
+IDBI Federal Life Insurance	
+3
+ON
+18
+10
+135025
+SIVARANJINI R	Sutherland Global      Services	
+1.8 – 2.4
+ON
+19
+IDBI Federal Life Insurance	
+3
+ON
+20
+11
+135010
+HEPHZIBA JOY  R	IDBI Federal Life Insurance	
+3
+ON
+21
+12
+135048
+MADHUBALA R	IDBI Federal Life Insurance	
+3
+ON
+22
+13
+135043
+SIVAKARAN  G	IDBI Federal Life Insurance	
+3
+ON
+23
+Apptivo	
+1.2
+OFF
+24
+14
+135304
+VASANTHA LAKSHMI P	IDBI Federal Life Insurance	
+3
+ON
+25
+Tech Mahindra	
+1.2
+ON
+26
+15
+135042
+ILAKKIYA M	IDBI Federal Life Insurance	
+3
+ON
+27
+Sutherland Global     Services	
+1.8 – 2.4
+ON
+28
+16
+135028
+MOHANAPRIYA KJ	Ethnus	
+2.4
+ON& OFF
+29
+17
+135105
+NANDHINI R S	E-Care	
+1.27
+OFF
+30
+18
+135021
+NISHA B	Cogzidel	
+0.96
+ON
+31
+Sutherland Global        Services	
+1.8 – 2.4
+ON
+32
+19
+135027
+RAMANATHAN B	Cogzidel	
+0.6
+ON
+33
+Solver Minds	
+1.2
+ON
+34
+20
+135006
+MAHEEMA L	Cogzidel	
+0.6
+ON
+35
+21
+135106
+RAJKAMAL M M	OFS	
+2.75
+OFF
+36
+Sutherland Global    Services	
+1.8 – 2.4
+ON
+37
+22
+135019
+GUNA SEKARAN S	Silicon Technology	
+1.2
+ON
+38
+23
+135016
+VANDANA SRI K R	Sutherland Global   Services	
+1.8 – 2.4
+ON
+39
+24
+135001
+SOPHIYA K	Sutherland Global     Services	
+1.8 – 2.4
+ON
+40
+25
+135038
+NIRANJANA B	Sutherland Global       Services	
+1.8 – 2.4
+ON
+41
+Hatsun (Hr)	
+1.2 – 3.0
+OFF
+42
+26
+135014
+NANDHINI DEVI M	Sutherland Global Services	
+1.8 – 2.4
+ON
+43
+27
+135302
+GIRIDHARAN S	Sutherland Global    Services	
+1.8 – 2.4
+ON
+44
+Tech Mahindra	
+1.2
+ON
+45
+28
+135041
+SWATHIKA T	HGS	
+1.2
+ON
+46
+29
+145901
+LAVANYA P	HGS	
+1.2
+ON
+47
+30
+135003
+SOWMIYA K G	HGS	
+1.2
+ON
+48
+31
+135029
+SAMSRITHA T J	HGS	
+1.2
+ON
+49
+32
+135307
+RAJESWARI R	HGS	
+1.2
+ON
+50
+33
+135305
+SINEGA K	HGS	
+1.2
+ON
+51
+34
+135002
+SATHIYA PRIYA S	HGS	
+1.2
+ON
+52
+35
+135018
+PRIYA M	HGS	
+1.2
+ON
+53
+36
+135039
+JAMAN S	HGS	
+1.2
+ON
+54
+37
+135034
+AFRAH A	Tech Mahindra	
+1.2
+ON
+55
+38
+135004
+AISHWARYA K	Tech Mahindra	
+1.2
+ON
+56
+Solartis	
+1.2
+ON
+57
+39
+135103
+ASWINI M B	Tech Mahindra	
+1.2
+ON
+58
+40
+135024
+SHANMUGA PRIYA B	Solver Minds	
+1.2
+ON
+59
+41
+135101
+VIGNESH L B	Tech Mahindra	
+18.69
+OFF
+
+DETAILS OF PLACEMENT 2016 RECORD
+No. of Offers
+No. of Students
+Roll.No.
+Name of the Student
+Name of the Company
+CTC
+Lakhs/Annum
+Mode of Placement
+1
+1
+125012
+AARTHY S S	
+TCS
+3.33
+ON
+2
+2
+125008
+PRIYADARSHINI R
+3
+3
+125010
+MONICA MAI O S L
+4
+4
+125011
+SANJEEV RAM N
+5
+5
+125003
+AMRITHA T R
+6
+6
+125013
+SIVA KUMAR S
+7
+7
+125018
+SWETHA     SERMAKKANI
+8
+8
+125021
+RASHMI S
+9
+9
+125103
+RUBINI R M
+10
+10
+125027
+RASHMI J K
+11
+11
+125031
+AARTHY R
+12
+12
+125033
+VIGNESH R
+13
+13
+125038
+GAYATHRI E	
+IVTL
+4.5
+ON
+14
+IBM
+3.5
+ON
+15
+14
+125025
+RADHA M	
+IBM
+3.5
+ON
+16
+15
+125107
+PRIYADARSHNI CV	
+3.5
+17
+16
+125004
+PRIYANKA R	
+IVTL
+4.5
+ON
+18
+17
+125022
+SRINITHIKANNAMMA N
+19
+18
+125032
+SUNDAR M	
+POLARIS
+3
+OFF
+20
+OFS
+3
+OFF
+21
+19
+125015
+NATCHIAPPAN S	
+SOFTSQUARE
+1.8
+ON
+22
+20
+125019
+VISHNU PRASAD S
+23
+21
+125009
+APSANA FATHIMA K	
+CTS
+3
+OFF
+24
+22
+125111
+SRI VIDHYA G M
+25
+23
+125034
+PALANIAMMAL M	
+MAXWELLCS
+1.2
+ON
+26
+24
+125310
+RAJA PRABHU M
+27
+25
+125024
+RAMYA A
+28
+26
+125105
+SANGEETHA N J
+29
+27
+125304
+SUNDARESWARI S
+30
+28
+125301
+KARUPPIAH N	
+HCL
+2.3
+OFF
+31
+29
+125101
+AKSHAY KUMAR	
+ACUBE TECHNOLOGY SOLUTIONS
+1.44
+OFF
+32
+30
+125102
+NAGARJUN E G	
+VEE TECHNOLOGIES
+1.2
+OFF
+33
+31
+125105
+SANGEETHA N J	
+A2 SOFTWARE SOLUTIONS
+1.2
+OFF
+34
+32
+125309
+ABIRAMI V	
+NEEYAMO
+1.8
+ON
+
+Placement Details 2014 - 2015
+2011 - 2015 Batch - PLACED STUDENTS Details as on JUNE 2015
+Details
+No. of Students
+Total number of Students
+96
+No. of Students graduated
+84
+Students who are placed as on JUNE 2015
+52
+No. of Students gone for higher studies
+1
+
+S.NO
+ROLL NO
+NAME OF THE STUDENT
+NAME OF THE COMPANY
+MODE OF PLACEMENT
+1
+115001
+M.D. RUBHINI	TATA CONSULTANCY SERVICES	
+ON
+2
+115027
+N. JAHITHA BEGUM
+3
+115002
+L. MYMOON FARISHA
+4
+115026
+S. DHIVYA
+5
+115114
+K.T. VAISHNAVI
+6
+115005
+S. YOGESWARI	TCS & MIND TREE	
+ON & OFF
+7
+115028
+R. JAYA PRIYA	TCS & ARICENT	
+ON & OFF
+8
+115007
+J. DIMPLE BHANDARI	IBM	
+ON
+9
+115008
+O.R.S. PREETHI
+10
+115011
+K. YOGITHA
+11
+115014
+V. SUNDARA PANDIAN
+12
+115122
+V.J. PRASANNA
+13
+115101
+J. LAAVANYA
+14
+115105
+T.N. ABINAYA
+15
+115304
+S. KIRUTHIKA
+16
+115023
+C. HANISHMA FERNANDO
+17
+115131
+R.S. KEERTHANA	ARICENT	
+OFF
+18
+115106
+S.D. VENKATESH
+19
+115112
+K.J. SONIA SHRI	MIND TREE	
+OFF
+20
+115016
+P. JEYA MURUGAN
+21
+115030
+B. AISHWARYA	MIND TREE & ARICENT	
+OFF & OFF
+22
+115037
+RATHNAVEL VIJA	COGNIZANT TECHNOLOGY SOLUTIONS	
+OFF
+23
+115017
+K.R. MEENA SHRI
+24
+115019
+P.N.S. SWASTHIKA
+25
+115022
+A. AHALYA
+26
+115004
+K. LAVANYA
+27
+115104
+M.R. PRIYA DHARSHINI	INFOFACES	
+ON
+28
+115132
+T.S. MANOJ KUMAR
+29
+115124
+N.K.K. SIVACHANDRAN	INFOFACES & BLUDACNIS	
+ON & OFF
+30
+115129
+S.R. SARAVANA KUMAR	EXTERRO, INFOFACES & VEE TECHNOLOGIES	
+OFF, ON & ON
+31
+115312
+V. SRIRAM	L4 SUPPORT AND SERVICES	
+OFF
+32
+115003
+C. NIVETHINI	POLARIS	
+OFF
+33
+125908
+M.R. NAGARAJAN	RELIANCE	
+ON
+34
+115115
+T.S. ASMITHA CHANDHINI
+35
+115128
+S.G. KAUSHIK KUMAR
+36
+125909
+P. SUBASH
+37
+115015
+P. PAISULKHAN
+38
+115314
+J. SRIRAM
+39
+115010
+A. VETRIVEL PANDIARAJAN
+40
+115102
+M.G. MONISHA	BLUDACNIS & FACE	
+OFF & ON
+41
+115108
+G. GOKULA NANDHINI	VEE TECHNOLOGIES	
+ON
+42
+115103
+R.J. VAISHNAVI
+43
+115302
+A. NAVEENA	VEE TECHNOLOGIES & TVS INFOTECH	
+ON & OFF
+44
+115133
+R.S. ASHA	FACE	
+ON
+45
+115316
+R. MADHANA SUNDARAN	ETHANUS	
+ON
+46
+115009
+S. ROSY PONMARY	INFOSYS	
+OFF
+47
+115119
+R.S. SIVA RAMA KRISHNAN	SUTHERLAND GLOBAL SERVICES, EVOLUZIN CLOUD STORAGE SOLUTIONS	
+OFF
+48
+115118
+V.B. ARVIND	TVS INFOTECH	
+OFF
+49
+115123
+M.S. SUGANYA
+50
+115013
+A.C. SUGANTHI
+51
+125906
+P. VELAYUTHAM	Kumaran Systems, Chennai.	
+OFF
+52
+115136
+R.E. SIVA PRIYA	FLEXTRONICS	
+OFF
+
+
+Placement Details 2013 - 2014
+S.No
+Roll  No
+Name
+Company
+Venue
+1
+105024
+K.Keerthana	TATA CONSULTANCY SERVICES
+(14.10.2013 & 19.102013)	Kalasalingam University &
+Sethu Institute of Technology.
+(OFF CAMPUS)
+2
+105015
+P.Parthasarathi
+3
+105018
+T.Padmini
+4
+105025
+G.Srinivasan
+5
+105325
+K.Sarada
+6
+105104
+R.R.Noubra Ashika	Solartis
+(23.10.2013)	KLNCE
+7
+105313
+N.Srijanani
+8
+105316
+R.Balaji	Athena health Technology(07.11.2013 & 08.11.2013)	Kalasalingam University & Anna University – Tirunelveli
+(OFF CAMPUS)
+9
+105117
+T.J.Sakthi Priya	CTS(20.12.2013 & 21.12.2013)	Kongunadu college of Engg.
+(OFF CAMPUS)
+10
+105304
+S.Nahid Thazin	Infosys
+(10.01.2014 & 11.01.2014)	PSN College of Engg
+(OFF CAMPUS)
+11
+105124
+C.M.Siva Prasath
+12
+105302
+V.Venkata Krishnan
+13
+105307
+P.Subanesh Karthick	Mphasis (21.01.2014)	Off Campus - Bangalore
+14
+105020
+C.G.Saravanan	Reliance Group (19.12.2013)	KLNCE
+15
+105307
+P.Subanesh Karthick
+16
+105320
+P.Ambresh
+17
+105319
+S.Balaji
+18
+105008
+N.Naganandini
+19
+105019
+M.B.Ishwarya
+20
+105311
+A.Vijaya Sundar
+21
+105125
+P.K.Sabarish	Mega Soft World (07.01.2014)	KLNCE
+22
+105008
+N.Naganandini
+23
+105303
+A.Swathi
+24
+105111
+K.S.Ashok Kumar
+25
+105020
+C.G.Saravanan
+26
+105009
+G.V.Jeyameena
+27
+105019
+M.B.Ishwarya
+28
+105312
+P.Keerthana
+29
+105042
+T.Jeeva Bharathi
+30
+115910
+T.Surya
+31
+105027
+S.Priyadharshini
+
+Placement Details 2013
+S.No.
+Name of Employer Industry
+Name of the students
+Date of
+Recruitment
+Venue
+1
+TCS
+1)095019 – S. Aparna
+2)095002 – K.K.Balaji
+3)095302 – P.Barathi
+4)105914 – K.Geethayazini
+5)095025 – J.Manjula
+6)095026 – M.K.B.Kirthika
+7)095020 – C.Swedha	14.10.2012
+15.10.2012	
+KLNCE
+2
+IDEAZ Global Pvt. Ltd.
+095022 - T.S.Abinaya	22.12.2012	
+KLNCIT  
+3
+Samcys
+1)095307 - G.Preethi
+2)095029 - K.Nivethika	08.01.2013	
+KLNCE
+4
+Aspin
+1)095028 – S.P.Manikanda Dharathi
+2)095107 – S.S.Karthika
+3)095010 – M.Preethi
+4)095013 – S.H.Manjula	09.01.2013	
+KLNCE
+5
+Sun Visions
+1)095031 – S.Theiventhiran
+2)095305 – V.Lakshmi Abinaya
+3)095036 – G.S.D. Yazhini Devi	10.01.2013	
+KLNCE
+6
+HCL BServ
+1)095035 - T.N.Swathi
+2)095018 - K.M.Ilakkia	02.02.2013	
+KLNCE
+7
+Sutherland
+1)095018 - K.M.Ilakkiya
+2)095303 - M.Janani
+3)095306 - R.Pavithra
+4)095102 - V.S.Aravinth	06.02.2013	
+KLNCE
+8
+Verona Informatics
+1)095014 – S.M.Priyanka
+2)095001 – R.S.Arun Kumar
+3)105913 – V.Shanmuga Sundaram
+4)115401 – P.Yoga Preetha	07.02.2013	
+KLNCE
+9
+SUMTWO
+1)095108 – R.G.Kirthika
+2)095022 – T.S.Abinaya
+3)105913 – V.Shanmugasundaram
+4)095027 – S.G.Nivethitha
+5)095001 – R.S.Arunkumar
+6)105918 – A.H.Sudharshanan
+7)095038 – B.Jennifer
+8)095110 – M.J.Saranya
+9)095018 – K.M.Ilakkiya	12.02.2013	
+KLNCE
+10
+L4 Support Services
+095308 - Siddharth Gupta	21.02.2013	
+KLNCE
+11
+Calydon Tech
+1)095104 - K.J.Dhana Rekha
+2)095111 - C.D.Shalini	23.02.2013	
+KLNCE
+12
+CSS Corp
+095104 - V.S.Aravinth	25.02.2013	
+SIT
+13
+CSS Corp
+095015 – K.Jothilakshmi	26.02.2013	
+ULTRA
+14
+EXL-INFOTEL
+1)105903 – K. Ayyankalai
+2)105913 – Shanmuga Sundaram
+3)115401 – P.Yoga Preetha
+4)095016 – T.Ishwarya
+5)105921 – M.Shobiya
+6)095035 – T.N.Swathi
+7)095003 – M.J.Vinothini
+8)095014 – S.M.Priyanka
+9)095022 – T.S.Abinaya
+10)105917 – J.Abdul Khadar  	11.03.2013	
+KLNCE
+15
+Silicon House
+1.095101 – K.C.Archana	12.03.2013	
+KLNCE
+16
+ORIONIS
+1)105901 - T.S. Vignesh Waran
+2)105902 - M.J. Prasanna Kumar
+3)105903 - Ayyan Kaalai
+4)095010 - M. Preethi
+5)105927 - G. Vijaya Kumar
+6)095101 - K.C. Archana
+7)095004 - S. Viji
+8)095021 – N.Subhasini	13.03.2013	
+KLNCE
+17
+Acliv Technologies
+1)095306 – R.Pavithra
+2)095010 – M.Preethi	14.04.2013	
+KLNCE
+18
+ITAAC
+105904 - M. Syeed Nizamdeen	25.04.2013	
+
+OFF Campus
+19
+ACHERON TECHNOLOGIES
+ 095025 – J.Manjula	25.04.2013	
+KLNCE
+20
+MphasiS Ltd
+095030 – D. Abhishek	23.04.2013	
+OFF Campus
+
+Placement Details 2008 - 2012
+Sl.no
+Name
+Company
+Place
+Status
+1
+T.M.Anandh Babu
+TCS
+Chennai	On Campus
+2
+K.Manoj kumar
+TCS
+Chennai	On Campus
+3
+S.Dinesh
+TCS
+Chennai	On Campus
+4
+S.Karthick Maharajan
+TCS
+Chennai	On Campus
+5
+R.G.Arvindh
+TCS
+Chennai	On Campus
+6
+K.R.Balaji
+TCS
+Chennai	On Campus
+7
+C.S.Ashwini
+TCS
+Chennai	On Campus
+8
+S.Arifa
+TCS
+Chennai	On Campus
+9
+G.Pushparega
+TCS
+Chennai	On Campus
+10
+D.Rubini
+TCS
+Chennai	On Campus
+11
+V.Divya
+TCS
+Chennai	On Campus
+12
+R.Abinaya
+Solaritis
+Madurai	On Campus
+13
+S.Rajalakshmi
+CSS Corp
+Chennai	On Campus
+14
+A.Vallikannu
+CSS Corp
+Chennai	On Campus
+15
+P.Vishnu kumar
+CSS Corp
+Chennai	On Campus
+16
+S.Kavitha
+Virtusa
+Chennai	On Campus
+17
+T.G.Sreedevi
+Virtusa
+Chennai	On Campus
+18
+S.Dinesh Raj
+Prokarma
+Hyderabad	Off Campus
+19
+P.R.Amsa rani
+Prokarma
+Hyderabad	Off Campus
+20
+R.M.Balaji
+Prokarma
+Hyderabad	Off Campus
+21
+V.R.Anusha priyadarshini
+Aricent
+Chennai	Off Campus
+22
+C.C.Reshmarani
+HCL Technologies Ltd
+Chennai	Off Campus
+23
+T.Saranya
+Syntel
+Chennai	Off Campus
+24
+A.V.Umadevi
+Ammex
+Chennai	Off Campus
+25
+P.K.Gitanjali
+MAVERIC
+Chennai	Off Campus
+26
+C.R.Venkatesh
+Capgemini
+Pune	Off Campus
+
+
+BATCH : 2007 – 2011:
+
+S.NO
+NAME OF THE STUDENT
+COMPANY
+POSITION
+1
+M.ANNAPOORANI	TCS	ASSISTANT SYSTEM ENGINEER
+2
+J.V.BARATHI	TCS	ASSISTANT SYSTEM ENGINEER
+3
+R.S.DEEPA KARTHIGA MAI	TCS	ASSISTANT SYSTEM ENGINEER
+4
+K.D.GANESH BABU	TCS	ASSISTANT SYSTEM ENGINEER
+5
+S.GOKULAKRISHNAN	TCS	ASSISTANT SYSTEM ENGINEER
+6
+X.KAVIN  	TCS	ASSISTANT SYSTEM ENGINEER
+7
+S.PRAVEEN KUMAR	TCS	ASSISTANT SYSTEM ENGINEER
+8
+J.N.SABARISH	TCS	ASSISTANT SYSTEM ENGINEER
+9
+B.SARASWATHI	TCS	ASSISTANT SYSTEM ENGINEER
+10
+N.SIVA SUBRAMANI	TCS	ASSISTANT SYSTEM ENGINEER
+11
+R.SOMASUNDARRAJ	TCS	ASSISTANT SYSTEM ENGINEER
+12
+P.J.SRIVIDHYA	TCS	ASSISTANT SYSTEM ENGINEER
+13
+SUDHISNA SENDHILVELAN	TCS	ASSISTANT SYSTEM ENGINEER
+14
+P.SURYAPRAKASH 	TCS	ASSISTANT SYSTEM ENGINEER
+15
+T.K.THIRILOSHINI	TCS	ASSISTANT SYSTEM ENGINEER
+16
+K.P.DIVYA	SMARTEK'21	JUNIOR SOFTWARE ENGINEER
+17
+M.S.ARUN KUMAR	SOLARTIS	JUNIOR SOFTWARE ENGINEER
+18
+K.K.PRATHAP	SOLARTIS	JUNIOR SOFTWARE ENGINEER
+19
+M.MUTHAPPAN	CSS CORP	SUPPORT ENGINEER
+20
+K.N.R.SANTHOSH RAJ	CSS CORP	SUPPORT ENGINEER
+21
+K.P.DIVYA	ARICENT	JUNIOR SOFTWARE ENGINEER
+22
+S.NEERAJA	ARICENT	JUNIOR SOFTWARE ENGINEER
+23
+B.SARASWATHI	ARICENT	JUNIOR SOFTWARE ENGINEER
+24
+T.K.THIRILOSHINI	ARICENT	JUNIOR SOFTWARE ENGINEER
+25
+S.R.VIJAY	ARICENT	JUNIOR SOFTWARE ENGINEER
+26
+K.S.ARUN PRASSATH	SYNTEL	SOFTWARE ENGINEER
+27
+S.NEERAJA	SYNTEL	SOFTWARE ENGINEER
+28
+M.SRIRAM	SYNTEL	SOFTWARE ENGINEER
+29
+M.S.ARUN KUMAR	BIRLASOFT	SOFTWARE ENGINEER
+30
+K.S.METHUNA PRABHU	BIRLASOFT	SOFTWARE ENGINEER
+31
+D.PRASHANNA VAISHNAVI	BIRLASOFT	SOFTWARE ENGINEER
+32
+T.K.SRIRAM	BIRLASOFT	SUPPORT ENGINEER
+33
+P.S.SINDHUJA	HEXAWARE	SOFTWARE ENGINEER
+34
+K.S. VINEETH SHAYM	MAHINDRA TECH	SUPPORT ENGINEER
+35
+ARJUN RAO	NEXT SOFTWARE	SOFTWARE TRAINEE
+36
+S. BALAJI	NEXT SOFTWARE	SOFTWARE TRAINEE
+37
+VIGNESH BABU	NEXT SOFTWARE	SOFTWARE TRAINEE
+38
+SATHYA NARAYANAN	NEXT SOFTWARE	SOFTWARE TRAINEE
+39
+DEEPAK	NEXT SOFTWARE	SOFTWARE TRAINEE
+40
+S.T. VIGNESH	NEXT SOFTWARE	SOFTWARE TRAINEE
+41
+V.V. DINESH BABU	NEXT SOFTWARE	SOFTWARE TRAINEE
+42
+R.S. BALAJI	EMPHASIS	SOFTWARE ENGINEER
+43
+M. MUTHAPPAN	EMPHASIS	SOFTWARE ENGINEER
+44
+R. VISHNU PRASATH	MAHINDRA TECH	SUPPORT ENGINEER
+45
+B. RAJ KUMAR	BROAD.COM	SOFTWARE ENGINEER
+46
+RAGHU TILAK	UNITED TECH	SOFTWARE ENGINEER
+
+
+2010 Batch Status – ON CAMPUS
+S.No
+Name of the Student
+Company
+Place
+Position
+1
+P.B.Vaishnavi	Aricent	Gurgaon	Software Trainee
+2
+R.Sarika	Aricent	Gurgaon	Software Trainee
+3
+K.Karthikeyan	Aricent	Gurgaon	Software Trainee
+4
+M.P.Arun Prasath	Aricent, TCS	Gurgaon, Chennai	Software Trainee
+5
+G.Subarna	TCS	Chennai	Software Trainee
+6.
+B.M. Divya	Educomp	Madurai	Software Trainee
+7
+Deepika. R.J	Virtusa	Chennai	Software Trainee
+8
+Velmani. C	Virtusa	Chennai	Software Trainee
+9
+Saranya Devi. T.K	Virtusa	Chennai	Software Trainee
+10
+Karthick. K.R.D	Virtusa	Chennai	Software Trainee
+
+2010 Batch Status – OFF CAMPUS
+S.No
+Name of the Student
+Company
+Place
+Position
+1
+B.S.Viswanathan	Net Magnus	Chennai	Test Analyst
+2
+L.Radhika	Slash Support	Chennai	BPO
+3
+K.L.Abilasha	Slash Support	Chennai	BPO
+4
+S.Mani Mala	Slash Support	Chennai	BPO
+5
+A.Abdul Hazeeb	Slash Support	Chennai	BPO
+6
+S.Gomuki	Ramco Systems	Chennai	Software Trainee
+7
+C.Velmani	Nobel Software	Madurai	Software Trainee
+8
+R.J.Deepika	Nobel Software	Madurai	Software Trainee
+9
+K.R.Aadhithiya	Solartis	Madurai	Software Trainee
+10
+S.Srividhya Lakshmi	Solartis	Madurai	Software Trainee
+
+
+2009 Batch Status-ON CAMPUS
+Sl.NO	Name of the student	Company	Place	Position
+1	P.S.Deepika Rani	Infosys	Mysore	Software trainee
+2	C.Monica	Infosys	Mysore	Software trainee
+3	Nisanthi S.M	Keane	Bangalore	Software trainee
+4	Amrutha A A	Keane	Bangalore	Software trainee
+5	Rajasekar M	TESCO	Bangalore	Software trainee
+6	Anitha T.S	TESCO	Bangalore	Software trainee
+7	Ramya P	TESCO	Bangalore	Software trainee
+8	C R Ramkumar	City Group	Chennai	Software trainee
+9	L S Iyyappan	City Group	Chennai	Software trainee
+10	E. Sridhar	City Group/Aricent	Chennai	Software trainee
+11	Sri Ramanan P U	Aricent	Chennai	Software trainee
+12	Saraswathi priya S	Aricent	Chennai	Software trainee
+13	Ram Prasath M S	Rolland Tech	Chennai	Software trainee
+14	Ranjith S.M	Spectrum	Madurai	Software trainee
+15	Madhumitha  M	Sutherland/Slash Support	Chennai	BPO
+16	Aswini.V	Slash Support	Chennai	BPO
+17	Anuroopa.R	Slash Support	Chennai	BPO
+18	Theivanai Sundari.S.P	Slash Support/IWS	Chennai	BPO
+19	Nithya.T.R.V	Slash Support	Chennai	BPO
+20	Vairamani.T.S	IWS	Chennai	Software trainee
+21	Kamalanathan.A	IWS	Chennai	Software trainee
+22	Vignesh Babu.T.S	IWS	Chennai	Software trainee
+23	Sri Durgeshwaran.P	IWS	Chennai	Software trainee
+24	Apparnesh Singh Jadoun.H	IWS	Chennai	Software trainee
+
+2008 Batch Status-ON CAMPUS
+Sl.No.
+Name of the student
+Company
+Place
+Position
+1	Anitha A	Wipro	Chennai	Software trainee
+2	Dhivya K	Wipro	Chennai	Software trainee
+3	Hajiran Beevi S	Wipro	Chennai	Software trainee
+4	Lakshmi Narayanan R S H	Wipro	Chennai	Software trainee
+5	Nasrin Banu A	Wipro	Chennai	Software trainee
+6	Sankar A	Wipro	Chennai	Software trainee
+7	Sethu Narayanan S	Wipro	Chennai	Software trainee
+8	Shantha Kumar K S	Wipro	Chennai	Software trainee
+9	Subbha B	Wipro	Chennai	Software trainee
+10	Iswarya G	Caritor India Pvt Ltd	Bangalore	Software trainee
+11	Mohammed Dulgha	Caritor India Pvt Ltd	Bangalore	Software trainee
+12	Sethu Narayanan S	Caritor India Pvt Ltd	Bangalore	Software trainee
+13	Sridhar raja N	Caritor India Pvt Ltd	Bangalore	Software trainee
+14	Baskaran M	Caritor India Pvt Ltd	Bangalore	Software trainee
+15	Nagarajan K M	Caritor India Pvt Ltd	Bangalore	Software trainee
+16	Flora Jennifer F	Caritor India Pvt Ltd	Bangalore	Software trainee
+17	Devi Siva Supriya D A	Caritor India Pvt Ltd	Bangalore	Software trainee
+18	Shanmuga priya K	Caritor India Pvt Ltd	Bangalore	Software trainee
+19	Nagapradha R	Caritor India Pvt Ltd	Bangalore	Software trainee
+20	Gnanam R	Caritor India Pvt Ltd	Bangalore	Software trainee
+21	Preethi mai C B	Infosys	Mysore	Software trainee
+22	Swedha A R	Infosys	Mysore	Software trainee
+23	Dhana Priya V	Infosys	Mysore	Software trainee
+24	Manimegalai U	Infosys	Mysore	Software trainee
+25	Vasudaven B S	Infosys	Mysore	Software trainee
+26	Devika A S	Infosys	Mysore	Software trainee
+27	Rebekha KanagaRani J	Infosys	Mysore	Software trainee
+28	Lavanya R	Lucid Imaging	Chennai	Software trainee
+29	Daniel praveen kumar K	Slash Support	Chennai	BPO
+30	Edhayakumari G E	Slash Support	Chennai	BPO
+31	Bhuvaneswari K R	Slash Support	Chennai	BPO
+32	Roobini R S	Slash Support	Chennai	BPO
+33	Dhivya janani C K	Slash Support	Chennai	BPO
+34	Mohanapriya M	Slash Support / Benchmark	Chennai	BPO Software trainee
+35	Punitha C	Sutherland	Chennai	BPO
+36	Lavanya K	Sutherland	Chennai	BPO
+37	Rashmeka Rani	Sutherland	Chennai	BPO
+38	Uma Sankar K G	Sutherland	Chennai	BPO
+39	Elango M	Sutherland	Chennai	BPO
+
+2008 Batch Status-OFF CAMPUS
+Sl.no
+Name of the student
+Company
+Place
+Position
+1	Roobini R S	KLN College of IT	Madurai	Lecturer
+2	Edhayakumari G E	KLN College of IT	Madurai	Lecturer
+3	Lakshmi Narayanan R S H	Honey Well	Madurai	Programmer
+4	Ganesh babu T G	HCL KPO	Chennai	KPO
+5	Elango M	Dylus Technologies	Bangalore	Program Developer
+
+2007 Batch Status-ON CAMPUS
+Sl.no
+Name of the student
+Company
+Place
+Position
+1	Sabari C	Caritor India pvt Ltd	Bangalore	Software trainee
+2	Nalini S	Caritor India pvt Ltd	Bangalore	Software trainee
+3	Sirajunisha S	Caritor India Pvt Ltd	Bangalore	Software trainee
+4	BalaSubramaniyan C	Igate Pvt Ltd	Chennai	Software trainee
+5	Brintha S	Wipro	Bangalore	Project Engineer
+6	Arunjunaikumar A S	Wipro	Bangalore	Project Engineer
+7	Archana V	Virtusa	Chennai	Software trainee
+8	Dhinakaran K	IFlex Solutions Pvt Ltd	Bangalore	Software trainee
+9	Priyadarshini B	TCS	Chennai	Software trainee
+10	Sree Krishnan R	TCS	Chennai	Software trainee
+11	Durga devi B V	TCS	Chennai	Software trainee
+12	Venkata subramaniyan K	TCS	Chennai	Software trainee
+13	Sarojkumari	TCS	Chennai	Software trainee
+14	Guna Ranjan C S	Slash support	Chennai	BPO
+15	Vinoji R	Slash support	Chennai	BPO
+16	Kennath Sam Sundar	Infosys	Chennai	Software trainee
+17	Sundar K	Zylog	Chennai	Software trainee
+18	Vinoth K	Eureka Forbes	Chennai	Customer Sales Specialist
+19	Sheeba	L & T InfoTech	Chennai	Software trainee
+20	Sathya seenu Priya A	Silver soft	Bangalore	Software trainee
+
+2007 Batch Status-OFF CAMPUS
+Sl.No.
+Name of the student
+Company
+Place
+Position
+1	S.Siva rama Krishnan	Peri Software Solution Pvt Ltd	Chennai	HR Executive
+2	Raja A	Apple sun Technologies	Chennai	Web Designer
+3	Abdul Kalam	Reliance Insurance	Madurai	Executive
+4	Mahadavan M	Wonder soft	Chennai	Executive(Quality assistance)
+5	I V Priya	Sri Ramanujar college of Engineering	Chennai	Lecturer
+6	G.Venkateshwaran	WIPRO	Bangalore	Technical Support
+
+
+2006 Batch Status-ON CAMPUS
+Sl.No.	Name of the student	Company	Place	Position
+1	Anis Fathima A.	Hexaware	Chennai	Software trainee
+2	Arun kumar S.	Wipro	Bangalore	Software trainee
+3	Devi ShanthiPriya D.	Sify	Chennai	Software trainee
+4	Raj kumar T.	Wipro	Bangalore	Software trainee
+5	Ramya G.	Hexaware	Chennai	Software trainee
+6	Sri karthikayini devi S.S	Wipro	Bangalore	Software trainee
+7	Sudar mathy E.	Cognizant Technologies	Chennai	Software trainee
+8	Ramya Lakshmi R	HCL	Chennai	Software trainee
+9	Nandhini K M	HCL	Chennai	Software trainee
+10	Kumarash M K	HCL	Chennai	Software trainee
+11	Saravanan A	HCL	Chennai	Software trainee
+
+2006 Batch status – OFF CAMPUS
+Sl.No.
+Name of the student
+Company
+Place
+Position
+1	Gokulnath V	Infosys	Bangalore	Software trainee
+2	A.D. Kumaresh	Hindusthan Lever Ltd	Chennai	System Manager
+3	Gokila	Servion Global solutions Ltd	Chennai	Software trainee
+4	Karthick K	Dellco Technnology solution pvt Lmt.	Chennai	Software test engineer
+5	Kamala S	Hewitt Associates	Chennai	Software trainee
+6	Devi ShanthiPriya D.	Infosys-	Chennai	Software trainee
+7	Deivendra padmanaban	Nittany	Chennai	Software programmer
+8	P.Ashok	HCL Info System	Madurai	System Engineer
+9	Sudan P	TCS	Bangalore	Software trainee
+10	Ranjitha M S	TCS	Pune	Software trainee
+11	Satheish	PEROT Systems	Bangalore	System Engineer
+12	Vignesh	Ardor	Chennai	Web Designer
+13	Vijaya Raja	Snaliza I-tech solutions	Madurai	Software trainee
+14	Arun Prasath	Snaliza I-tech solutions	Madurai	Software trainee
+15	Manikandan	Snaliza I-tech solutions	Madurai	Software trainee
+16	M.Aluguraj	Star Track wireless Technology	Chennai	Developer
+17	Ashok P	Wipro InfoTech	Chennai	Residential Engineer
+18	Ananth Babu	Albion	Turkey	Programmer Analyst
+
+2005 Batch Status-ON CAMPUS
+Sl.No	Name of the student	Company	Place	Position
+1	Durga Devi T.S.	Cognizant Technology Solutions	Chennai	Programmer Analyst Trainee
+2	RajKumar R.R	Wipro Technologies	Bangalore	Project Engineer
+3	Senthil kumar K.R	Caritor India Pvt Ltd	Bangalore	Software Engineer Trainee
+4	Senthil N.S.	Caritor India Pvt Ltd	Bangalore	Software Engineer Trainee
+5	Shanmuga raj B	Caritor India Pvt Ltd	Bangalore	Software Engineer Trainee
+6	Visvac Firvin T.J	Cognizant Technologies	Chennai	Software Engineer Trainee
+7	V.Radha	Sonic Services	Bangalore	Customer Support Executive
+8	C.Sangeetha	Sonic Services	Bangalore	Customer Support Executive
+9	T.R.Pradeep Kumar	Sonic Services	Bangalore	Customer Support Executive
+10	R.M.Annamalai	Marshal’s Technology	Chennai	Engineer Trainee
+
+2005 Batch Status-OFF CAMPUS
+Sl.No.	Name of the student	Company	Place	Position
+1	Dyana kumar	Visual soft	Chennai	Trainee
+2	Jeya Bhavani A.J	Tamenos India Pvt Ltd	Chennai	Trainee Programmer Analyst
+3	Kasinath K.S.V	Mahindra British Telecom	Mumbai	Software Developer
+4	Kavitha G.	INFOSYS	Chennai	Software Engineer
+5	Nagaratna pandi U	Borry-webmiller International Resources	Chennai	Software Trainee
+6	Prashant K.A.	Aztec software	Bangalore	Software Developer
+7	Radha V.	Vee-gribe pvt ltd	Madurai	Trainee
+8	Sabari Nivash	Krishna engineering college	Coimbatore	Lecturer
+9	Sangeetha C.	Tata Consultancy Services	Chennai	Software Engineer
+10	Suba malai. R.	KLNIT	Madurai	Lecturer
+11	Vijay Daniel S.	Megasoft Ltd	Chennai	Technical Associate
+12	Anna Malai R.M	Cmc Ltd	Chennai	Software Engineer
+13	Kiruthika K	Docser TechnologiesPvt Ltd	Chennai	Programmer
+14	Pradeep Kumar K.S	Shriram Transport Finance Company Ltd	Salem	Executive Trainee
+15	Sudha P	Infobase Systems	Madurai	Software Trainee
+ 
+2004 BATCH STATUS-ON CAMPUS
+Sl.No
+Name of the student
+Company
+Place
+Position
+1	B.D Magesh	Infertech Globel India	Chennai	Programmer
+2	R. Sharanya	Infertech Globel India	Chennai	Programmer
+3	Raghul G. Pandianjarethil	Saskan Communications	Bangalore	Software Engineer
+4	K.Karthick	Scape Velocity	Chennai	Software Engineer Trainee
+5	R.Rajesh	Sure soft Systems Ltd	Pondicheary	Software Engineer
+6	A.D. Muthiya	Sure soft Systems Ltd	Pondicheary	Software Engineer
+7	P.S.Nirmal Bhaskar	Sure soft Systems Ltd	Pondicheary	Software Engineer
+8	P.Sundar	Sure soft Systems Ltd	Pondicheary	Software Engineer
+9	K.G.Kishore Kumar	Igate Global Solutions	Chennai	Software Engineer
+
+2004 BATCH STATUS-OFF CAMPUS
+Sl.No
+Name of the student
+Company
+Place
+Position
+1	Aarthimai K K	Honeywell Technologies Solution Lab	Madurai	Software Engineer
+2	Anitha P R	Misys International Financial Solutions at International Technical park	Bangalore	Software Engineer Trainee
+3	Ashok Kumar RM	UCA systems	NewDelhi	Software Engineer Trainee
+4	Devika S	INFOSYS	Chennai	Software Engineer Trainee
+5	Dhivya Manohar	Sutherland Global Services	Chennai	Software Engineer Trainee
+6	Karnan S D	Electronics Data Systems Ltd	Chennai	Software Engineer Trainee
+7	Karthik K.	Scape Velocity	Chennai	Software Engineer Trainee
+8	Krithika T J	INFOSYS	Bangalore	Programmer
+9	Lakshmi Rani T N	Pharmaceuticals	Chennai	Trainee
+10	Lavanya L R	CERNER corp	Bangalore	Trainee
+11	Navin N	HCL BPO	Chennai	Trainee
+12	Nirmal Babu P S	Bharat Planet	Chennai	Domain Architect
+13	Rajesh R	Speech & software Technologies Pvt Ltd	Chennai	Software Engineer Traniee
+14	Ram kumar S S	Logix Microsystems	Bangalore	Junior Programmer
+15	Sathish Kumar A E	Sutherland Global Service	Chennai	Trainee
+16	Sharanya R.	Hexaware People Soft	Bangalore	Programmer
+17	Thusintha L R	Gensys	Chennai	Programmer
+18	Uma K V	INFOSYS	Chennai	Programmer
+19	Venkata Subramanian V	Tata Infotech	Mumbai	Programmer Analyst Trainee
+20	Vijay N.S.	Sasken Communications	Bangalore	Software Engineer
+21	Vinothkannan R	Akmin Technologies Pvt Ltd	Chennai	Programmer
+
+2003 BATCH STATUS –ON CAMPUS
+Sl.No
+Name of the student
+Company
+Place
+Position
+1	N.S. Vijay	Netvision	Chennai	Call Center Executive
+2	K.R. Abinaya	South India Systems Ltd	Chennai	Technical Call Center – Executive
+3	N.Ramraj	Intitutive Object	Chennai	Programmer Trainee
+4	T.R. Karthick	Synergy Login Systems	Chennai	Trainee
+5	S.R. Karthick	Synergy Login Systems	Chennai	Trainee
+
+2003 BATCH STATUS-OFF CAMPUS
+Sl.No
+Name of the student
+Company
+Place
+1	Karthik Kumar KS	Wipro Technologies	Chennai
+2	Sundaram PG	Sure Soft	Pondi Chery
+3	Sakthi Priya TR	Wipro Technologies	Bangalore
+4	Abinaya Sathish	City Bank	Chennai
+5	Vijay NS	Flextronics	Chennai
+6	Susee R	TCS	Chennai
+7	Sita Lakshmi N	Infosys	Chennai
+8	Rathna Prabha V	SunTec Business Solutions	Trivandrum
+9	Suguna V	Pandian Sarawathi Engineering College	Madurai
+10	Karthik TR	TCS	Mumbai
+11	Vivek Kumar TS	Wipro Technologies	Chennai
+12	Aravindh MM	Wipro Technologies	Bangalore
+13	Rekha MM	ConverGys	Hydrabad
+14	Lalitha Kameshwari MS	HCL Perot Systems	Bangalore
+15	Vishwak Senar M	Wipro Technologies	Chennai
+16	Bala Saras Krishna BS	Sutherland Global Servics	Chennai
+17	Ramraj KM	Patni	Chennai
+18	Uma Devy S	Blach Berry	Canada
+19	Lokesh Kumar KJ	Wipro Technologies	Bangalore
+20	Vimal Prashanth MG	City Group	Chennai
+21	Siva Prakash P	Robert Bosch	Bangalore
+22	Arumuga Raja J	J J textiles	Madurai
+23	Srinivasa Kumar JJ	Wipro Technologies	Chennai
+24	Vijay M	ITES	Chennai
+25	Bala Murugesan M	Anriuddha technology Services	Madurai
+26	Bharath Kumar MP	TCS	Chennai
+27	Ramaswamy S	Sthyam	Chennai
+28	Vidhu Bala SS	LNT Info Tech	Chennai
+
+
+
+
+We wish to inform that, National Board of Accreditation (NBA), New Delhi, the Accreditation board of Engineering and Technology, has created an outcome based accreditation procedure to promote continual improvement in academic Engineering programmes. A crucial step in this procedure is to identify and assess the Program Educational Objectives (PEOs). PEOs are defined as the statements those describe the expected accomplishments of graduates, three to five years after graduation.
+
+We need your kind help in assessing these PEOs by filling this survey, if the graduate from our program has been working in your concern. Please fill individual forms for all the employees from our college. Please click the following link to complete the survey about our graduates.
+
+Employer Survey Form - Click to download the form Fill it and sent to
+Emailid: it@klnce.edu
+
+We wish to inform that, National Board of Accreditation (NBA), New Delhi, the Accreditation board of Engineering and Technology, has created an outcome based accreditation procedure to promote continual improvement in academic Engineering programmes. A crucial step in this procedure is to identify and assess the Program Educational Objectives (PEOs). PEOs are defined as the statements those describe the expected accomplishments of graduates, three to five years after graduation.
+
+We need your kind help in assessing these PEOs by filling this survey. Please click the following link to complete the survey.
+
+Alumni Survey Form - Click to download the form Fill it and sent to
+Emailid: it@klnce.edu
+
+
+2022 - 2023    [Show Details...]	Show Details...
+2021 - 2022    [Show Details...]	Show Details...
+2020 - 2021   [Show Details...]	Show Details...
+2019 - 2020    [Show Details...]	Show Details...
+2018 - 2019   [Show Details...]	Show Details...
+
+Sl.No
+Course Code
+Course Title
+Institution Name
+Content type
+Coordinators
+Web Link
+SEMESTER I
+1
+GE6151
+Computer Programming
+IIT Kanpur
+Web
+Prof. Rathish Kumar
+Prof. V. Raghavendra
+Prof. M.K. Kadalbajoo
+Prof. P.B. Sunil Kumar
+Web Link
+2
+GE6152
+Engineering Graphics
+IIT Kanpur
+Video
+Dr. Nihar Ranjan Patra
+Web Link
+SEMESTER II
+1
+CS6201
+Digital Principles and System Design
+2
+CS6202
+Programming and Data Structures I
+IIT Madras
+Video
+Dr. N S. Narayanaswamy ,
+Web Link
+SEMESTER III
+1
+CS6301
+Programming and Data Structures II
+IIT Madras
+Video
+Dr. N S. Narayanaswamy ,
+Web Link
+2
+CS6302
+Database Management Systems
+IIT Madras
+Web
+P Sreenivasa Kumar
+Web Link
+3
+CS6303
+Computer Architecture
+IIT Delhi
+Video
+Prof. Anshul Kumar
+Web Link
+IIT Kanpur
+Video
+Dr. Mainak Chaudhur
+Web Link
+4
+CS6304
+Analog and Digital Communication
+SEMESTER IV
+1
+EC6504
+Microprocessor and Microcontroller
+IISc Bangalore
+Web
+Prof. Krishna Kumar
+Web Link
+2
+CS6401
+Operating Systems
+IISc Bangalore
+Web
+Prof. P.C.P. Bhatt
+Web Link
+IIT Madras
+Video
+Prof. Chester Rebeiro
+Web Link
+3
+CS6402
+Design and Analysis of Algorithms
+IIT Bombay
+Video
+Prof. Sundar Viswanathan
+Prof. Ajit A Diwan
+Prof. Abhiram G Ranade
+Web Link
+4
+CS6403
+Software Engineering
+IIT Bombay
+Video
+Prof. N.L. Sarda
+Prof. Umesh Bellur
+Prof. Rushikesh K Joshi
+Web Link
+SEMESTER V
+1
+CS6551
+Computer Networks
+IIT KHARAGPUR
+Video
+Prof. Ajit Pal
+Web Link
+,IIT Kharagpur
+Video
+Prof. Sujoy Ghosh
+Web Link
+2
+IT6501
+Graphics and Multimedia
+3
+CS6502
+Object Oriented Analysis and Design
+4
+IT6502
+Digital signal Processing
+IIT Delhi
+Video
+Prof. S.C .Dutta Roy
+Web Link
+IIT Kanpur
+Video
+Prof. T.K. Basu
+Web Link
+5
+IT6503
+Web Programming
+6
+EC6801
+Wireless Communicaton
+SEMESTER VI
+1	CS6601	Distributed System	IIT MADRAS	Web	Prof. Ananthanarayana V.S	Web Link
+2	IT6601	Mobile Computing	IIT Madras	Video	Prof. Pushpendra Singh	Web Link
+3	CS6659	Artificial Intelligence	IIT KHARAGPUR	Video	Prof.D.Dasgupta	Web Link
+4	CS6660	Compiler Design	IISc Bangalore	Video	Prof. Y.N. Srikanth	Web Link
+5	IT6602	`Software Architectures	IIT Kanpur	Web	Prof. T.V. Prabhakar	Web Link
+SEMESTER VII
+1	IT6701	Information Management				
+2	CS6701	Cryptography and Network Security	IIT Kharagpur	Video	Dr. Debdeep Mukhopadhyay	Web Link
+3	IT6702	Data Ware Housing and Data Mining				
+4	CS6703	Grid and Cloud Computing				
+SEMESTER VIII
+1	IT6801	Service Oriented Architecture				
+
+
+STUDENTS ACHIEVEMENTS   [Show Details...]	Show Details...
+Students Participation   [Show Details...]	Show Details...
+
+Co- CURRICULAR ACTIVITIES BY STUDENTS
+
+Co-CURRICULAR ACTIVITIES 2020-2021 Click to view
+
+
+ACADEMIC YEAR 2019-2020
+
+S.No
+Date
+Details of students
+Roll no
+Details of Event
+Name of the Instiution / Industry
+Particiapted/ Prize won/Award
+1
+12.10.19
+L.Godwin	
+165032
+Cliqtrix	Zoho Cliq	First Position
+2
+22.10.19
+A.Sanjana Devi	
+195016
+Chem-Energy '19	Thiagarajar College	Participated
+3
+22.10.19
+A.Jegathratchagha	
+195037
+Chem-Energy '19	Thiagarajar College	Participated
+4
+22.10.19
+S.Susmitha	
+195313
+Chem-Energy '19	Thiagarajar College	Participated
+5
+22.10.19
+P.Arsadha	
+195031
+Chem-Energy '19	Thiagarajar College	Participated
+6
+26.09.19
+M.Noufal Rizwan	
+185040
+Rotafest'19	KLNCE	winner
+7
+28.09.19 & 29.09.19
+M.Noufal Rizwan	
+185040
+Srishti	PSG College of Technology	Participated
+8
+20.09.19
+A.G.Karthik Kumar	
+175401
+Postershop	KLNIT	Participated
+9
+12.09.19
+J.Muskaan	
+175301
+ERUPTA 2019	Sethu Institute of Technology	Participated
+10
+30.08.19
+A.R.J.Sri Harish	
+175004
+GENEXT 2019	Velammal College of Engineering & Technology	Second prize
+11
+30.08.19
+S.S.Sarweswaran	
+175031
+GENEXT 2019	Velammal College of Engineering & Technology	Participated
+12
+30.08.19
+R.S.Yugendran	
+175013
+GENEXT 2019	Velammal College of Engineering & Technology	Participated
+13
+30.08.19
+A.C.Hariharan	
+175026
+GENEXT 2019	Velammal College of Engineering & Technology	Participated
+14
+30.08.19
+M.B.Gnanakumar	
+175041
+GENEXT 2019	Velammal College of Engineering & Technology	Participated
+15
+30.08.19
+G.H.Aravindan	
+175109
+GENEXT 2019	Velammal College of Engineering & Technology	Second prize
+16
+30.08.19
+Ajith Kumar	
+175027
+GENEXT 2019	Velammal College of Engineering & Technology	Participated
+17
+30.08.19
+Mithun Kumar	
+175036
+GENEXT 2019	Velammal College of Engineering & Technology	Participated
+18
+30.08.19
+M.Noufal Rizwan	
+185040
+GENEXT 2019	Velammal College of Engineering & Technology	Participated
+19
+19.08.19 & 22.08.19
+M.Noufal Rizwan	
+185040
+Power Point Presentation	KLNCE	Participated
+20
+28.08.19
+M.Noufal Rizwan	
+185040
+RESNOVAE 2k19	SSM Institute of Engineering & Technology	Participated
+21
+10.10.19 & 11.10.19
+K.Shameem Banu	
+195012
+Ball Badminton	Mount Zion College of Engineering	Second Place
+22
+04.10.19 & 05.10.19
+S.Surya Bharathi	
+175305
+Volley Ball	Syedammal College of Engineering	Second Place
+23
+19.10.19 & 20.10.19
+S.Sivabalan	
+175040
+Athletics - 100 mts	Velammal College of Engineering	Bronze
+24
+19.10.19 & 20.10.19
+S.Sivabalan	
+175040
+Athletics - High Jump	Velammal College of Engineering	Silver
+24
+19.10.19 & 20.10.19
+C.Jeyakarthikeyan	
+195308
+Athletics - 4X400mts	Velammal College of Engineering	Silver
+25
+19.10.19 & 20.10.19
+G.Dhanapriya	
+165304
+Athletics - Javelin Throw	Velammal College of Engineering	Gold
+26
+19.10.19 & 20.10.19
+G.Dhanapriya	
+165304
+Athletics - Hammer Throw	Velammal College of Engineering	Bronze
+27
+29.08.19 & 30.08.19
+A.G.Karthik Kumar	
+175401
+Badminton (Men)	Thigarajar College of Engineering	Third Place
+28
+29.08.19 & 30.08.19
+R.B.Santhosh	
+175008
+Badminton (Men)	Thigarajar College of Engineering	Third Place
+29
+29.08.19 & 30.08.19
+M.R.G.Prasanna	
+175105
+Badminton (Men)	Thigarajar College of Engineering	Third Place
+30
+29.08.19 & 30.08.19
+V.Priyadharshini	
+165045
+Badminton (Women)	Thigarajar College of Engineering	Third Place
+31
+29.08.19 & 30.08.19
+K.Shameem Banu	
+195012
+Badminton (Women)	Thigarajar College of Engineering	Third Place
+32
+29.08.19 & 30.08.19
+A.Jegathratchagha	
+195037
+Badminton (Women)	Thigarajar College of Engineering	Third Place
+33
+14.02.20
+T.D.Nanda Kumar	
+195024
+Project Expo 2020	KLNCE	Participated
+34
+14.02.20
+P.K.Bala Kumar	
+195002
+Project Expo 2020	KLNCE	Participated
+35
+14.02.20
+S.V.Akash Babu	
+195029
+Project Expo 2020	KLNCE	Participated
+36
+14.02.20
+M.Noufal Rizwan	
+185040
+Project Expo 2020	KLNCE	Participated
+37
+09.02.20
+M.Noufal Rizwan	
+185040
+Paper Presentation - Coffee with Java,Parsel Tonque	Association of Computer Technologies	Participated
+38
+07.02.2020
+M.Shalini	
+185017
+Recall - Automovil 2k20	KLNCE	Participated
+39
+07.02.2020
+M.Shalini	
+185017
+Recall - Automovil 2k20	KLNCE	3rd prize
+40
+07.02.2020
+K.P.Siranjeevi	
+185032
+Recall - Automovil 2k20	KLNCE	Participated
+41
+07.02.2020
+K.P.Siranjeevi	
+185032
+Mr.Brainy- Automovil 2k20	KLNCE	2nd prize
+42
+07.02.2020
+M.N.Yashwanth Kumar	
+185101
+Mr.Brainy- Automovil 2k20	KLNCE	Participated
+43
+07.02.2020
+M.N.Yashwanth Kumar	
+185101
+Mr.Brainy- Automovil 2k20	KLNCE	2nd prize
+44
+07.02.2020
+K.B.Monica	
+185103
+Mr.Brainy- Automovil 2k20	KLNCE	Participated
+45
+07.02.2020
+K.B.Monica	
+185103
+Recall- Automovil 2k20	KLNCE	3rd prize
+46
+07.02.2020
+T.Pulimurugan	
+175306
+Mr.Brainy- Automovil 2k20	KLNCE	Participated
+47
+07.02.2020
+A.Balavignesh	
+185006
+Mr.Brainy- Automovil 2k20	KLNCE	Participated
+48
+07.02.2020
+A.Gurubalaji	
+185303
+Mr.Brainy- Automovil 2k20	KLNCE	Participated
+49
+07.02.2020
+A.Ligari Pastina	
+185007
+Mr.Brainy- Automovil 2k20	KLNCE	Participated
+50
+07.02.2020
+S.Gowsalya	
+185039
+Mr.Brainy- Automovil 2k20	KLNCE	Participated
+51
+09.02.2020
+G.S.Lakshmi Narayanan	
+185106
+Paper Presentation - Coffee with Java,Parsel Tonque	Association of Computer Technologies	Participated
+52
+09.02.2020
+V.Karthik	
+185025
+Paper Presentation - Coffee with Java,Parsel Tonque	Association of Computer Technologies	Participated
+53
+01.02.2020
+G.S.Lakshmi Narayanan	
+185106
+One day National Integration day celebration programme	KLNCE	Participated
+54
+01.02.2020
+N.K.Manikandan	
+185023
+One day National Integration day celebration programme	KLNCE	Participated
+55
+01.02.2020
+N.J.Deepak Kumar	
+185034
+One day National Integration day celebration programme	KLNCE	Participated
+56
+01.02.2020
+V.Johnson	
+185033
+One day National Integration day celebration programme	KLNCE	Participated
+57
+25.07.19
+S.Nithya	
+175102
+Scholorship	Sudar Foundation	
+58
+28.02.2020
+R.Rakesh Prasanna	
+195312
+Techno Science Festival 2020	KLNCE	I Prize
+59
+04.03.2020
+C.Periya Karuppan	
+165307
+Techutsav- 2020 - Crypto Hunt	Thiagarajar college of Engineering	First
+
+ACADEMIC YEAR 2018-2019
+S.No
+Date
+Details of students
+Roll no
+Details of Event
+Name of the Instiution / Industry
+Particiapted/ Prize won/Award
+1
+12.09.18
+K.S.Sandhiya	
+175029
+DREAMZ Symposium	KLNCE	Participated
+2
+12.09.18
+A.V.Swetha	
+175005
+DREAMZ Symposium	KLNCE	Participated
+3
+12.09.18
+S.Suriya Bharathi	
+175305
+DREAMZ Symposium	KLNCE	Participated
+4
+12.09.19
+A.Sobika Devi	
+175043
+DREAMZ Symposium	KLNCE	Participated
+5
+19.02.19
+P.Saroja	
+165003
+Yaksha'19- Symposium     (Paper presentation)	National Engineering College, Kovilpatti	Participated
+6
+19.02.19
+S.Saranya Devi	
+165025
+Yaksha'19- Symposium     (Paper presentation)	National Engineering College, Kovilpatti	Participated
+7
+01.02.19- 03.02.19
+M.Noufal Rizwan	
+185040
+Workshop- Block chain and cryptocurrency	National Institute of Technology , Trichy.	Participated
+8
+12.01.19 & 13.01.19
+A.Abigail Pearlin	
+165033
+Machine Learning with AI workshop	IIT Madras	Participated
+9
+09.07.18 to 24.08.18
+Poonguyil M.u.s.e	
+175302
+Technologies for software development IX     Project contest    Learning Management System	KLNCE	Best Project
+10
+13.02.19
+Poonguyil Muse	
+175302
+Coding & Debugging, Quiz   -  CSI sponsored	KLNCE	Participated
+11
+25.02.19
+K.S.Poorvaja	
+175101
+Paper presentation- REFERATU	Alagappa Chettiar Govt college of Engg and Tech	Participated
+12
+25.02.19
+D.Sameena Begum	
+175044
+Paper presentation- REFERATU	Alagappa Chettiar Govt college of Engg and Tech	Participated
+13
+25.02.19
+K.H.Pavithra Devi	
+175003
+Technical Quiz- GEEKZ	Alagappa Chettiar Govt college of Engg and Tech	Third Prize
+14
+25.02.19
+K.H.Pavithra Devi	
+175003
+Paper presentation- REFERATU	Alagappa Chettiar Govt college of Engg and Tech	Third Prize
+15
+25.02.19
+Poonguyil Muse	
+175302
+Paper presentation- REFERATU	Alagappa Chettiar Govt college of Engg and Tech	Third Prize
+16
+09.03.19
+A.R.J.Kumar	
+165106
+SEMINAR-   MAS SYMP-CL3	Thiagarajar College of Engineering	Participated
+17
+09.03.19
+M.S.Bhuvana Prasad	
+165026
+SEMINAR-   MAS SYMP-CL3	Thiagarajar College of Engineering	Participated
+18
+29.03.2019
+A.R.J.Sri Harish	
+175004
+Certificate of Merit in Appreciation(I-year)	KLNCE	Third Rank
+19
+29.03.2019
+S.Nithya	
+175002
+Certificate of Merit in Appreciation (I-year)	KLNCE	Second Rank
+20
+29.03.2019
+M.Vasunthra Devi	
+165038
+Certificate of Merit in Appreciation (II-year)	KLNCE	Third Rank
+21
+29.03.2019
+D.Jagruthy	
+165002
+Certificate of Merit in Appreciation (II-year)	KLNCE	Second Rank
+22
+29.03.2019
+V.Vidhiya Bharathy	
+155001
+Certificate of Merit in Appreciation (III-year)	KLNCE	Third Rank
+23
+29.03.2019
+V.J.Susmitha	
+155045
+Certificate of Merit in Appreciation (III-year)	KLNCE	Second Rank
+24
+29.03.2019
+V.Sri Uthra	
+165039
+Paper Presentation in English	KLNCE	Second Prize
+24
+29.03.2019
+V.Sri Uthra	
+165039
+Certificate of Merit in Appreciation (III-year)	KLNCE	First Rank
+25
+28.02.2019
+M.Noufal Rizwan	
+185040
+Paper Presentation	KLNCE	Participated
+26
+28.02.2019
+M.Noufal Rizwan	
+185040
+Poster Painting	KLNCE	Participated
+27
+28.02.2019
+M.Noufal Rizwan	
+185040
+Web Design	KLNCE	Participated
+28
+26.05.2019
+S.Vishok Kumar	
+175057
+Selected in Free bank coaching Entrance Examination	National Institute of Banking	Selected
+
+	Project title: Library Management for department library
+Developed by: R.Priyadharshini and Swetha Sermakani (Final Year IT Students)
+
+	College Name: Mepco Schlenk Engineering College, Sivakasi
+Event Name :Web Designing Contest
+R. Priyadharshini - First Prize
+S.S.Aarthy - Second Prize
+Event Name : Mobile Application Development K. R Nivethitha - Second Prize
+	College Name: Thiagarajar College of Engineering, Madurai
+Event Name: Paper Presentation
+S.B. Abhishek - Second Prize
+	College Name: P.S.R. Engineering College, Sivakasi
+Event Name: Paper Presentation
+M.Sundar - First Prize
+Event Name - Hitler (Time Management)
+M.Sundar - Second Prize
+Gold Medal	A.Vijayasundar, Judo “University Gold Medal” below 100kg on 11.01.2014 & 12.01.2014 at KLNCIT. Selected for national level representing K L N College Of Engineering for the academic year ( 2013 - 2014 ).
+Prasanna Img	T.M. Prasanna Vijayan, recently won a title as Google Student Ambassador by Google.Inc representing K L N College Of Engineering for the academic year ( 2013 - 2014 ).
+S. Aparna has done her internship project "ONLINE QUIZ MODULE FOR CAMPUS COMMUNE PORTAL” with Tata Consultancy ServicesTCS) at Chennai, Shollinganallur from 18-12-12 to 18-02-13.	Aprana Img
+C. Swedha has awarded the "Best Outgoing Student" for the academic year 2012-13 by our college and got selected in "RJ-HUNT”, serving as social activist radio jockey in "Hello-FM”.	Swedha Img
+C. Swedha, T.N. Swathi and T.M. Prasanna Vijayan are interns at "The 4cast.com" and functioning as technical bloggers & web designers.
+T.M.Prasanna Vijayan, V.Venkatakrishnan,C.M.Siva prasath, V.J.Prasanna currently working on "thetechize.com" as a bloggers and editor in chief.
+
+NAME OF THE STUDENT
+ACTIVITY
+DATE/
+LOCATION
+PRIZE WON
+Sharmila – III Yr IT
+Vaishnavi- III Yr IT
+Padmini -  III Yr IT
+R.Gayathri – III Yr IT
+G.V. Jeyameena - III Yr IT
+S.Maheswari - III Yr IT
+K.Keerthana - III Yr IT
+M.B.Iswarya - III Yr IT
+P.Jege Vishnu Priya - III Yr IT
+L.M.Keerthiga - III Yr IT	Workshop on "Internals Of Internet”	
+Mepco Schlenk Enng College
+Attended Workshop
+R.R. Noubra Ashika- III Yr IT
+S.N. Srijanani III Yr IT
+K.Sarada III Yr IT	Paper Presentation
+YOTTA'12
+Technical Symposium	
+Velammal College of Engg.
+Participated
+T.M.Prasanna Vijayan III Yr IT	WEB-O-CRAFT
+CSENIA -Technical Symposium	
+Velammal College of Engg.
+II Prize
+C.M.SivaPrasath III Yr IT
+V.Venkatakrishnan -III Yr IT
+V.J.Prasanna -II Yr IT
+N.K.K.Sivachandran -II Yr IT	WEB Designing
+CSENIA -Technical Symposium	
+Velammal College of Engg.
+Participated
+V.Venkatakrishnan -III Yr IT
+P.Krishnaveni -III Yr IT
+B.R.Dheepthee -III Yr IT	QUIZ-CSENIA -Technical Symposium	
+Velammal College of Engg.
+Participated
+T.K.C.Ajith Vignesh III Yr IT
+R.Balaji -III Yr IT	Paper presentation CSENIA -Technical Symposium	
+Velammal College of Engg.
+Participated
+P.Balachandran -IV Yr IT
+S.Esanth Basha -IV Yr IT
+K.Nagamani -IV Yr IT
+S.SeetharamKumar -IV Yr IT
+R.Joshwa -IV Yr IT
+D.Abishek -IV Yr IT	National Level Technical Symposium
+CYBORG'12	
+KLNCIT 05/10/12
+Participated
+M.G.Shri Barath - II Yr IT
+P.Jeyamurugan -II Yr IT
+S.R.Saravana Kumar -II Yr IT
+K.B. Hansa Krish  -II Yr IT	ARISTA2K12- Technical Symposium	
+KGISL Institute of Technology
+Participated
+R.G.Anu -III Yr IT
+A.Swathi-III Yr IT
+S.Sivagami-III Yr IT
+M.RajaPoornima-III Yr IT
+M.Preethiga-III Yr IT
+N.NagaNandhini -III Yr IT
+S.Sivagami-III Yr IT	INTUIT'12
+Technical Symposium	
+KLNCIT
+12/10/12
+Participated
+P.K.Sabarish -III Yr IT
+T.M.PrasannaVijayan -III Yr IT
+Project Presentation INTUIT'12
+Technical Symposium	
+KLNCIT
+12/10/12
+Participated
+K.S.Suganthi- III Yr IT
+T.J.SakthiPriya -III Yr IT
+K.S.Suganthi- III Yr IT
+S.Nahid Thahzin -III Yr IT
+M.R.Sukanya  -III Yr
+K.Sarada  -III Yr IT
+N.SriJanani -III Yr IT
+R.R.Noubra Ashika  -III Yr IT	MATH CARNIVAL
+Poster Presentation
+Puzzle & Riddles
+MATH Album
+SUDOKU
+DUMB C
+KLNCE
+12/10/12
+Participated
+C.Swedha
+Final Yr IT	National conference- on  "Reaching The Unreached- A Challenge to Technical Education”  	
+05/09/2012
+Anna University Chennai- Madurai Region
+Presented paper entitled "Industry Institute Partnership for Technical Education-- A tool to visualise innovative ideas "
+R.Balaji
+III Yr IT	Paper Presentation	
+28/09/2012
+Velammal College of Engineering
+I Prize
+R.Parthasarathi
+III Yr IT	National workshop on "Emerging Trends in Cloud Computing "	
+12/09/12 & 13/09/12
+Anna University Chennai- Madurai Region
+Attended Workshop
+R.E. SivaPriya
+II Yr IT	Workshop on " Research Issues in Cloud Computing And Its Simulation”	
+12/09/12 & 13/09/12
+MEPCO SCHLENK Engg College , SIVAKASI
+Attended Workshop
+
+Ms. R.Sarika, (2010 Batch), B.Tech (IT) got "Best Project – Technical Award" during her onsite training period at ARICENT Technology Pvt. Ltd. Bangalore held between Sep’10 and Feb’2011.	SARIKA Img
+Ms. Amrutha, A.A., 2005-2009 batch B.Tech (IT) has been directly admitted for 2010 Ph.D. at Indian Institute of Science, Bangalore.	Amrutha Img
+T.S.Vairamani, 2005-2009 batch, B.Tech (IT) got "Best Project" award at ARICENT School of Training, Delhi during her training period. She was placed in ARICENT on campus last year.	vairamani Img
+
+Academic year : 2009-2010
+OCA	The following student passes the Oracle Certified Associate, Conducted by Oracle University at KLNCE Dt. 28.06.2010
+Name	Score
+P. Venkatesh	93% and 98%
+B. Jegan	98% and 78%
+A. Abdul Hazeeb	86% and 84%
+
+Students Participation in National Conferences Technical Symposium and Other Events
+NAME	YEAR	TITLE OF EVENT	LOCATION	PRIZE WON
+N.R.Anitha Rani
+P.B.Vaishnavi	
+III
+State Level Seminar	Thiagarajar College of Engineering, Madurai	
+II
+P.B.Vaishnavi	
+III
+National Level Technical Symposium -Project Presentation	Vickram College of Engineering,
+Madurai	
+II
+B.Raj Kumar
+K.R.Vaishnavi Devi	
+II
+Paper Presentation	Sethu Institute of Technology	
+I
+B.Raj Kumar	
+II
+Multimedia Presentation	Sethu Institute of Technology	
+II
+B.Raj Kumar	
+II
+C-Debugging	Sethu Institute of Technology	
+III
+P.Suryaprakash	
+II
+Dr.R.M.Alagappa Chettiar State level tournament	Karaikudi	
+III
+S.Balaji	
+II
+Dr.R.M.Alagappa Chettiar State level tournament	Karaikudi	
+V
+B.Jegan
+M.P.Arun Prasath	
+IV
+Paper Presentation	IT VISION 2K9
+At Madurai Institute of Social Science, Madurai	
+I
+S.Gokula Krishnan
+M.P.Arun Prasath	
+III IV
+Technical Quiz	IT VISION 2K9
+At Madurai Institute of Social Science, Madurai	
+II
+Balaji Prasad	
+IV
+Zonal level Chess Tournament	Zone-9 AnnaUniversity	
+II
+Senthl Srinivas
+Viswanathan	
+IV
+Zonal level Cricket tournament	Zone-9 AnnaUniversity	
+III
+T.Thirumurugan
+P.Jeyarama Jegan	
+IV
+Zonal leve Foot Ball Tournament	Zone-9 AnnaUniversity	
+III
+K.S.Abilash Babu	
+III
+HOW STUFF WORKS
+Kongu Engineering College, Erode	
+III
+J.N.Sabarish	
+III
+WEB ANGELO
+Thiagarajar College of Engineering, Madurai	
+II
+K.R.Ashok	
+III
+WEB ANGELO
+Thiagarajar College of Engineering, Madurai	
+II
+P.R.Shamindeshwari	
+IV
+WALL CLIMPING ROBOTS
+M.P Nachimuthu M.Jeganathan engineering college	
+II
+T.G Vishnu Priya	
+IV
+WALL CLIMPING ROBOTS
+M.P Nachimuthu M.Jeganathan engineering college	
+II
+S.Sathish Kumar	
+II
+Multimedia
+Kamaraj College of Engineering & Technology	
+III
+T.N.N.Kamala Kannan	
+II
+Multimedia
+Kamaraj College of Engineering & Technology	
+III
+S.Gomuki	
+IV
+Singing
+State level engineering colleges competition	
+II
+
+
+
+ACADEMIC YEAR 2023-2022
+No of students participated in Co-curricular activities	
+267
+16 (won prize)
+No of students participated in other Extra- curricular activities	
+14
+14 (won prize)
+No of students attended in workshop	
+177
+No of students attended NPTEL Courses	
+62
+No of students attended Value Added Courses	
+171
+No of Student Publication in Journal and Conference	
+26
+
+ACADEMIC YEAR 2021-2022
+No of students participated in Co-curricular activities	
+135
+4 (won prize)
+No of students participated in other Extra- curricular activities	
+9
+9 (won prize)
+No of students attended NPTEL Courses	
+6
+No.of Student Publication in Journal and Conference	
+13
+
+ACADEMIC YEAR 2020-2021
+No of students participated in Co-curricular activities	
+55
+No of students participated in other Extra- curricular activities	
+4
+4 (won prize)
+
+ACADEMIC YEAR 2019-2020
+No of students participated in Co-curricular activities	
+46
+10(won prize)
+No of students participated in other Extra- curricular activities	
+13
+13(won prize)
+No of students attended in workshop	
+19
+No of students participated in In plant Training and Internship	
+29
+No.of Students completed short-term course using online Platform	
+52
+Value Added Courses	
+163
+No.of Student Publication in Journal and Conference	
+31
+
+ACADEMIC YEAR 2018-19
+No of students participated in Co-curricular activities	
+28
+12(won prize)
+No of students participated in other Extra- curricular activities	
+10
+8 (won prize)
+No of students attended in workshop	
+12
+No of students participated in In plant Training and Internship	
+57
+No.of Students completed short-term course(NPTEL)	
+50
+No.of Student Publication in Journal and Conference	
+34
+
+ACADEMIC YEAR 2017-18
+Total No of Participants	
+237(Click to view the participants)
+
+Total No of Winners	
+33
+No of students participated in Project Presentation	
+33
+3(won prize)
+No of students participated in other Technical Events	
+149
+8 (won prize)
+No of students attended in workshop	
+15
+No of students participated in Inplant Training	
+7
+
+ACADEMIC YEAR 2016-17
+Total No of Participants
+
+129(Click to view the participants)
+
+Total No of Winners	
+6
+No of students participated in Project Presentation	
+39
+ 4(won prize)
+No of students participated in other Technical Events	
+36
+2 (won prize)
+No of students attended in workshop	
+49
+No of students participated in Inplant Training	
+5
+
+
+Faculty Publication in National / International Journals & Conferences
+Year
+Conferences / Journals
+Total Achieved
+2013 - 2014
+Conferences	International	
+11
+National	
+07
+Journals	International	
+13
+National	
+-
+2014 - 2015
+Conferences	International	
+18
+National	
+25
+Journals	International	
+26
+National	
+-
+2015 - 2016
+Conferences	International	
+13
+National	
+04
+Journals	International	
+27
+National	
+-
+2016 – 2017
+Conferences	International	
+4
+National	
+13
+Journals	International	
+22
+National	
+-
+2017 – 2018
+Conferences	International	
+04
+National	
+06
+Journals	International	
+16
+National	
+-
+2018 – 2019
+Conferences	International	
+03
+National	
+02
+Journals	International	
+16
+National	
+-
+2019– 2020	Conferences	International	-
+National	2
+Journals	International	13
+National	Nil
+2020 – 2021	Conferences	International	-
+National	-
+Journals	International	4
+National	-
+2021-2022	Conferences	International	Nil
+National	Nil
+Journal	International	13
+National	Nil
+2022-2023	Conferences	International	Nil
+National	Nil
+Journal	International	26
+National	Nil
+
+
+Academic Year  2022 -2023
+S.No
+Date
+Name of the Industry
+Year & Semester
+Number of students visited
+1
+23.11.2022
+Kodaikanal Solar Observatory, Kodaikanal	
+III / V
+60
+2
+09.03.23
+Madurai Agribusiness Incubation Forum (MABIF) 	
+I/I
+89
+
+Academic Year  2021 -2022
+S.No
+Date
+Name of the Industry
+Year & Semester
+Number of students visited
+1
+20.05.2022
+Kodaikanal Solar Observatory, Kodaikanal	
+IV / VIII
+45
+2
+26.05.2022
+Kodaikanal Solar Observatory, Kodaikanal	
+III / VI
+55
+
+Industrial Visits details- 2019-2020
+S.No
+Date
+Name of the Industry
+Year & Semester
+Number of students visited
+1
+01.08.2019
+HCL Technologies, Madurai	
+I / I
+70
+2
+20.01.2020
+ISRO Propulsion Complex (IPRC), Mahendragiri, Tirunelveli Dt, Tamil Nadu- 627133	
+III / VI
+60
+3
+05.03.2020
+Kudankulam Nuclear Power Plant, Kudangulam PO -627106	
+II/IV
+55
+
+Industrial Visits –Academic year 2018-2019
+S.No
+Date
+Name of the Industry
+Year & Semester
+Number of students visited
+1
+27.02.19
+ISRO Propulsion Complex (IPRC), Mahendragiri, Tirunelveli Dt, Tamil Nadu- 627133	
+III / VI
+70
+2
+14.12.18
+Adani Green Energy (TN) Ltd, Sengapadai village	
+II /IV
+65
+
+Industrial Visit-Academic year 2017-2018
+S.NO
+Date
+Name of the Company
+Number of students visited
+1
+09.03.2018 & 10.03.2018
+EID-Parry-INDIA Ltd, Distillery Unit,Udaikullam village,Sivagangai-630561
+74
+2
+01.09.2017
+ISRO Propulsion Complex (IPRC), Mahendragiri, Tirunelveli Dt	
+52
+3
+30.08.2017
+Kudankulam Nuclear Power Plant, Kudankulam.	
+54
+
+Industrial Visit-Academic year 2016-2017
+S.NO
+Date
+Name of the Company
+Number of students visited
+1
+18.08.2016
+ISRO Propulsion Complex (IPRC), Mahendragiri, Tirunelveli Dt	
+54
+2
+08.09.2016
+Kudankulam Nuclear Power Plant, Kudankulam.	
+54
+3
+09.09.2016
+TIFAC-CORE centre at KALASALINGAM UNIVERSITY, Krishnankoil	
+50
+4
+17.02.2017.
+Chettinad Cement Corporation Limited, Karikkali Works, Dindigul District - 624 703	
+40
+
+Industrial Visit-Academic year 2015-2016
+S.NO
+Date
+Name of the Company
+Number of students visited
+1
+03.09.2015
+ISRO Propulsion Complex (IPRC), Mahendragiri, Tirunelveli Dt
+55
+2
+05.10.15 & 06.10.15
+TIFAC-CORE centre at KALASALINGAM UNIVERSITY, Krishnankoil
+64
+3
+15.10.2015
+Kudankulam Nuclear Power Plant, Kudankulam.
+60
+  Industrial Visit-Academic year 2014-2015
+S.NO
+Date
+Name of the Company
+Number of students visited
+1
+06.02.15
+Chettinad cement corporation Ltd.
+Dindigul DT
+57
+2
+20.08.14
+BSNL Telephone Exchange,
+Kodaikanal
+95
+
+
+
+Organized Events 2022-2023   [Show Details...]	Show Details...
+Organized Events 2021-2022   [Show Details...]	Show Details...
+Organized Events 2019-2020   [Show Details...]	Show Details...
+Organized Events 2018-2019   [Show Details...]	Show Details...
+
+Organized Events : 2018 - 2019
+Detail
+Resource Person/Chief Guest
+Date
+PO Mapping
+Guest Lecture on General Motivation & Innovation	
+Resource person:
+Prof. K.Manikandan, Grow Yourself Organization, Madurai
+15.03.19
+PO6 to PO10
+Expert Talk on Introduction about Mobile OS	
+Resource person:
+Mr.R.Kabilesh, Aurora Technovation,Thirumangalam
+14.03.19
+P01, PO2, PO3, PO5, PO12
+Workshop on Artificial Intelligence on Machine Learning	
+Resource Person :
+Mrs.GayathriDevi,AP/IT,KCET, Virudhunagar
+08.03.19
+P01, PO2, PO3, PO11, PO12
+Guest Lecture on HOW TO FACE INTERVIEW	
+Resource Person:
+P. AnanthBabu
+Associate Manager, Accenture Technology
+
+06.03.19
+PO6 to PO10
+Workshop on Ember Java	
+Resource Person : Mr.T.M.PrasannaVijayan, alumni of our department(2014 batch)
+26.02.19 one day
+P01, PO2, PO3, PO5, PO11, PO12
+Workshop on Agile Methodology and software testing	
+Resource Person :
+Mr.C.BABU RAJAN, GROUP LEAD,Ms.K.Indhu, Project Lead & Ms.M.Karthiga, Project Lead ,TCS, chennai
+
+22.2.19 HALF DAY
+P01, PO2, PO3, PO5, PO11, PO12
+Guest Lecture on BYJU Learning app	
+Resource Person: PRASANNA , IIM AHMEDABAD,BYJU AMBASSIDOR
+21.2.19 HALF DAY
+PO6 to PO10
+IIPC Sponsored Expert Talk on 
+Artificial Intelligence and 
+Automation Tools	
+Resource Person : Mr. Praveen Rajendran,  Infra Developer
+
+02.02.19
+PO1, PO2, PO3, PO05, PO06, PO11,PO12
+ISTE Sponsored Expert 
+Talk and Career Guidance	
+Resource Person : Mr. Amal Leo, Aerospace Engineer, Honeywell.
+
+02.02.19
+PO1, PO2, PO3, PO05, PO06, PO11,PO12
+TFSD Prize Distribution
+Ceremony	
+
+30.01.19
+PO06, 07,
+08,09,10
+Talent Hunt 2019.
+K.L.N. Krishnan Rolling Trophy – 
+A District Level Inter-school
+Online Quiz Competition	
+750+ Students from various Schools in Madurai 
+
+29.01.19
+and 30.01.19
+PO6, PO7, PO8, PO9, PO11, PO12
+Pie-Braces, CSI Sponsored Technical Event	
+
+17.09.18
+Students involved in very technical events and gained knowledge on latest technologies 
+Mapping PO :
+PO1, PO2, PO3, PO4, PO5, PO6 PO7, PO8, PO9 PO10, PO11, PO12.
+Talent Expo 2019	
+Chief Guest : Dr. A. Kannan, Professor / MCA. 
+
+12.09.19
+PO6, PO7, PO8, PO9, PO10
+Honeywell Technology Solutions Mentorship Program	
+Mr. Murali & Mr. Senthil, HTS, Madurai 
+
+02.09.18
+Students were exposed to Industry problems given by Honeywell. Students gained knowledge how to devise the solution for the problems. 
+Mapping PO :
+PO1, PO2, PO3, PO4, PO5, PO6 PO7, PO8, PO9 PO10, PO11, PO12.
+IIPC Sponsored Expert Talk on Machine Learning and Artificial Intelligence	
+Resource Person : Mr. Praveen Rajendran, Infra Developer 
+
+
+25.08.18
+Students gained knowledge on Artificial Intelligence and Machine Learning and got idea about the projects under AI and ML
+Mapping PO :
+PO1, PO2, PO3, PO05, PO06, PO11,PO12
+Java Training for Third Year Students	
+Silicon Technologies Pvt. Ltd., 
+
+29.08.18
+To
+31.08.18
+Students were trained on JAVA by the Industry person and gained the knowledge about writing optimized code using JAVA. 
+Mapping PO :
+PO1, PO2, PO3, PO05, PO06, PO11,PO12
+HCL MadurAI Hackathon Workshop.	
+HCL Technologies Madurai and ZUVI
+
+09.08.18
+Students were involved in the
+Hackathon Process and developed the
+solution for the Industry Problem statements.
+Got exposure into the Industry standards. 
+Mapping PO :
+PO1,PO2,PO3,PO4,PO6,
+PO8,PO9,PO10,PO11,PO12
+Students Excellence Award Ceremony	
+Chief Guest : Dr. M. R. Thansekhar, Professor. 
+
+30.07.2018
+Students were motivated to work 
+towards Industry Problems, 
+to maintain 100% Attendance
+
+
+
+
+Organized Events 2017 - 2018
+
+Event Organized
+Resource Person/Chief Guest
+Date
+Outcomes
+A Guest Lecture on Digital Marketing	
+Resource Person : Mr. A.P. Rakesh (UK), Digital Marketing Manager.
+
+30.06.18
+Students were exposed into digital marketing and various opportunities. 
+Mapping PO :
+PO1, PO2, PO3, PO05, PO06, PO11,PO12
+Hands-on Workshop on Data Analytics
+Dr. Niipat Jongswat, Dean, Faculty of Science and Technology Section, Raja Managala University, Thailand
+
+12.05.2018
+Faculty Members were exposed to the tools for Data Analytics
+Mini Project Contest  in association with Deep	
+Judge : Dr. B. Vijayalakshmi, AP(Sr.Gr.), Department of MCA, KLNCE.
+
+02.04.18
+Students are able to identify the technical problems and able to provide the solution for the same. Students are able to improve their presentation skills.
+PO1, PO2, PO3, PO4, PO5, PO6 PO7, PO8, PO9 PO10, PO11, PO12.
+Guest Lecture on Distributed Systems	
+Resource Person : Dr. Leena Shri, Professor, Department of Computer Science, Thiagarajar College of Engineering, Madurai.
+
+23.03.18
+Students were exposed the field of Distributed systems and applications.
+PO1, PO2, PO3
+Mock Interview for Pre-Final year Students	
+Resource Person : Elysium Technologies Pvt. Ltd.,
+
+23.03.18
+Students are able to present about them and the projects developed by them. Also they are able to improve their presentation skills
+PO1, PO6, PO8, PO9, PO10
+Awareness Program on “Celebrating Life” by Youth Red Cross in association with Red Ribbon Club	
+Resource Person : Mr. M. Vettai Selvam, MSW., ICTC Counsellor, Corporation Hospital, Madurai.
+
+21.03.18
+Students are induced the spirit among youth to help and support people living with HIV/AIDS (PLWHA) thereby reducing stigma and discrimination against PLHWAs.
+PO6, PO8, PO10
+Awareness Program on “Celebrating Life” by Youth Red Cross in association with Red Ribbon Club	 
+Resource Person : Dr. P.M. Selvaraj Manoharan, MBBS., ART Medical Officer, Thirumanagalam & District Program Manager – DAPCU – Mdu.
+
+16.03.18
+Students are induced the spirit among youth to help and support people living with HIV/AIDS (PLWHA) thereby reducing stigma and discrimination against PLHWAs.
+PO6, PO8, PO10
+TechSpark – An Interdepartmental Paper Presentation Contest	
+
+05.03.18
+Students are able to identify the Engineering and Technology related issues and to present the same.
+PO1,PO2,PO3,PO4,PO6,
+PO8,PO9,PO10
+Appreciation Day	
+Chief Guest : Shri : R.Govindaswamy, Director, Mannar Thirumalai Naicker College, Madurai.
+
+17.01.18
+NA
+Guest Lecture on Software Testing	
+
+Mr. R. Srikanthan, Validation Analyst, ICON Solutions
+12.08.17
+Students are able to perform
+various testing on developed
+products po2,po3,po4,po6,po7,
+po8, po9,po11,pso1,pso2.
+Special Lecture on “How to pick the right career”	
+
+Mr. Rajesh, Co-founder, FACE Academy
+22/8/17
+Students are able to build
+confidence and understand the
+various career oppurtunities.
+po7,po8,po9,po10
+One day workshop on Raspberry pi	
+
+09/09/17
+Students are able to
+work on devices and develop
+a simple IoT project po1,po2,
+po3,po4,po5,po6,
+po7,po8,po9,po11,
+pso1,pso2.
+One day workshop on Hadoop in association with IIPC	
+
+Mr. A. Muruganantham,Senior Manager,Hexaware Technologies
+9/9/17
+Students are able to
+understand the data analytical
+tools and its functionalities
+po1,po2,po3,po4,po6,po7,
+po8,po9,po11,pso1, pso2.
+Visit by Honeywell Technology Solutions	
+
+Mr. K. Balamurugan, Project Leader, Elysium Technologies Pvt. Ltd, Madurai.
+15/9/17
+Students displayed their
+projects to HTS team
+po1,po2,po3,po4,po6,po7,
+po8,po9,po11,pso1,pso2.
+Mini-project Contest in association with ISTE	
+
+Judge  :  Mr. J. Vinothraja, Co-founder & Director, VGT, Chennai
+15.09.17
+Students are able to
+develop a product and
+present it in various domains.
+The winners are offered an
+Internship program with Virtual
+Godown Technologies.
+po1,po2,po3,po4,po6,po7,
+po8,po9,po11,pso1,pso2.
+Hackathon 2K17 in association with Honeywell Technology Solutions. A non-stop 24 hours project conbtest	
+
+Judges : Honeywell Technology Solutions and Team
+13-10-17
+&
+14-10-17
+Students are able to understand the problem statement and develop algorithms and product for a specific problem in a day. po1,po2,po3,po4,po5,
+po6,po7,po8,po9,po10,
+po11,po12.
+pso1,pso2.
+High-Q Techmaster 2017
+A Inter-Departmental Quiz contest in association with Great Innovus Pvt. Ltd.	
+
+28-09-17
+Students are able to think spontaneously and update their skills. The winners are offered with one month internship program at Great Innovus Pvt. Ltd po6,po7,po8,po9,po10.
+pso1.
+Expert Talk on “IT Opportunities”	
+
+Mr. Praveen Rajendhiran, Infra Developer, Cognizant.
+11-11-17
+Students are able to get to know the scope of IT job and career in future. Po6,po7,po8,po9. Pso2.
+
+EVENT details
+RESOURCE PERSON/ CHIEF GUEST
+DATE
+Merit cash Award for Students of IT department	
+
+22-07-2017
+Resource Person : Dr. R. Subathra, Prof/Head,  Dept of IT, KCET, Virudhunagar.
+“Guest Lecture on IoT”	
+
+17-07-2017
+Resource Person : Mr. N Balaji. EDX Technology solutions, Coimbatore Guest Lecture on “Innovation in IT” for students of IT Dept	
+  
+06-07-2017
+Inauguration of Technologies for Software development (TFSD) 2017.	
+
+05-07-2017
+
+Organized Events 2016 - 2017
+
+EVENT details
+RESOURCE PERSON/ CHIEF GUEST
+DATE
+National Level Technical Symposium “Clusiter 2017” Release of Souvenir for Clusiter 2017, A National Level Technical Symposium	
+
+22-03-2017
+Resource Person : Ms. J. Pamina AP, Dept of CSE, Kalasalingam University. Guest Lecture on BIG DATA	
+
+09-03-2017
+
+NAME AND DESIGNATION OF THE STAFF
+EVENT
+ORGANIZED
+RESOURCE PERSON/ CHIEF GUEST
+DATE
+Dr. G. Ramesh, Professor/IT
+A Guest Lecture on “Multimedia over IP Networks” in association with IIPC	
+Mr. S. Saravanakumar, Chief Technology Officer, A&T Video Networks, Madurai.
+
+23-02-2017
+Dr. N. Balaji
+HoD/IT
+Two day Workshop on “Rasperry Pi”	
+Mr. K. Balamurugan, Project Leader, Elysium Technologies Pvt. Ltd, Madurai.
+
+20-2-2017 & 21-02-2017
+Dr. N. Balaji
+HoD/IT
+A Guest Lecture on “Artificial Intelligence”	
+Dr. D. Tamilselvi, Assistant Professor, TCE. 
+18-02-2017
+Dr. N. Balaji
+HoD/IT
+Two day Workshop on “Network Simulator 2”	
+Dr. G. Preetha, Assistant Professor Fatima College (Autonomous)
+Ms. S. Shunmuga Priya, Assistant Professor, SKCET. 
+16-02-2017 &17-02-2017
+Dr. N. Balaji
+HoD/IT
+Founder’s Day Celebration, Othakkadai	
+
+08-02-2017
+Dr. N. Balaji
+HoD/IT
+Founder’s Day Celebration, Pottapalayam	
+
+06-01-2017
+Dr. Balaji, HOD / IT, KLNCE	Seminars on various SIG domains like data mining, robotics, networks, mobile communication, web technology, software engineering were conducted for second year students.	Handled by Third Year IT Students
+	
+Every Monday, Wednesday and Friday
+Dr. Balaji, HOD / IT, KLNCE	A guest lecturer on Current trent in IT industry	Resource Person : Mr.Sivachandran and M.D.Rubini, alumni
+	
+20.08.2016
+Dr. Balaji, HOD / IT, KLNCE	A workshop on Ruby on rails was conducted for third year and final year students	Resource Person : Mr.PrasannaVijayan, alumni of our department
+	
+11.08.2016
+Dr. Balaji, HOD / IT, KLNCE	A seminar on computer networks for third year students of IT Department in association with ISTE	Resource Person : Mr.Paul Xavier, Kalvi Institute
+	
+16.08.2016
+Mr.S.llankumaran,ASP/IT	Inauguration of TFSD-7 (Technologies For Software Development) classes for third year and Second year students of IT Department in association with ISTE	Chief Guest : Dr.A.V.Ramprasad, Principal/KLNCE
+	
+27.07.2016
+Dr. Balaji, HOD / IT, KLNCE	A guest lecture on R language for third year and final year students of IT Department in association with ISTE.	Resource Person : Dr.S.Sasikala, ASP/KLNCIT
+	
+23.07.2016
+Dr. Balaji, HOD / IT, KLNCE	A guest lecture on stress management was organized for our final year students	Resource Person : Mr.Parthasarthy, alumni of our department
+	
+23.07.2016
+Dr. Balaji, HOD / IT, KLNCE	A workshop on ruby on rails for TFSD class handlers of IT Department in association with ISTE	Resource Person : Mr.Gowtham
+	
+21.07.2016
+
+Organized Events 2015 - 2016
+
+NAME AND DESIGNATION OF THE STAFF
+EVENT
+ORGANIZED
+RESOURCE PERSON/ CHIEF GUEST
+DATE
+Mr.S.Ilankumaran, ASP/IT	Challengers Fest ‘16	Resource Person : Er.K.N.K.Karthik, President,KLNCE.
+	
+18.03.2016
+Dr.N.Balaji HOD/IT	One Day international seminar on “China and International Trading”	Resource Person : Ms. Kalpana Nirajana Behara, Linyi Top Network co. Ltd., China.
+	
+16.03.2016.
+Dr.N.Balaji HOD/IT	One day workshop on “Effective Teaching”	Resource Person : Dr.S.Mohan, Prof/Civil Engg., IIT Madras and Former Director NITTTR.
+	
+14.03.2016.
+Dr.N.Balaji HOD/IT	Two Days “Hands on Workshop on ARDUNIO” in association with IIPC Cell, KLNCE.	Resource Person : Dr.K.Hariharan, Associate Professor/TCE
+	
+11.03.2016 & 12.03.2016.
+Dr.N.Balaji HOD/IT	Seminar on “Communication Skill” for third year and second year students of IT Department in association with ISTE Chapter.	Team from “Voice” – Kalvi Insitute.
+	
+08.03.2016
+Mr.S.Ilankumaran, ASP/IT	Valedictory function for Short term course on “Technologies for Software Development – VI”	Resource Person : Dr.A.V.Ram Prasad, Principal/KLNCE
+	
+26.02.2016
+Mr.L.R.J.Karhik,AP/IT and Mr.S.Ramesh,AP/IT	“Celebrating life” in association with RRC and YRC club	Resource Person : Dr.Selvaraj Manoharan,MBBS
+	
+24.02.2016.
+Dr.N.Balaji HOD/IT	Two days workshop on "Data mining application using MATLAB"	Resource Person : P.Pandian, Director & Technical Head and P.Rajesh Kannan M.D,Alpha Beta Solutions.
+	
+22.02.2016 & 23.02.2016.
+Dr.N.Balaji HOD/IT	DAC meeting with stack holders		
+04.02.2016
+Dr.N.Balaji HOD/IT	Seminar on “Basics of Computer Networks” for final year students of ECE, KLN Polytechnic.	Resource Person : Dr.N.Balaji HOD/IT
+	
+19.01.2016.
+Dr.N.Balaji HOD/IT	CSR activity on “Founder’s Day Celebration” prize distribution for school children’s.	Location: Pottapalayam panchayath union school.
+	
+14.01.2016
+Dr.N.Balaji HOD/IT	FDP on Mobile Application Development for the faculties in association with ISTE Chapter.	Resource Person : A. John Paul Antony, Assistant Professor, Kamaraj College of Engineering and Technology, virdhunagar.
+	
+12-01-2016 to14-01-2016
+Dr.N.Balaji HOD/IT	An expert talk on “Information security” was conducted for the toppers of all the four years.	Resource Person : Er.R.P.Dyana Kumar, alumnus of 2005 batch.
+	
+09-10-2015
+Dr.N.Balaji HOD/IT	Seminar on “Engineering Graphics” for First Year Students of IT Department in association with ISTE.	Resource Person : Mr.S.Selvakumar , Anna University, Regional center Madurai.
+	
+09-10-2015
+Dr.N.Balaji HOD/IT	A paper presentation completion in the name “CLUSITER‘15” on the topic ―Emerging trends in IT.	Jury: Our department senior faculties.
+	
+30-09-2015
+Dr.N.Balaji HOD/IT	Seminar on “Analog and Digital Communication” for second year Students of IT Department in association with ISTE.	Resource Person : Mrs.Bhuvaneshwari ASP/CSE,KLNCE.
+	
+28-09-2015
+Dr.N.Balaji HOD/IT	One Day Workshop on “Angular JS” for TFSD students of IT Department in association with ISTE.	Resource Person : Sivachandran, alumnus of KLNCE, 2015 batch.
+	
+19-09-2015
+Dr.N.Balaji HOD/IT	Seminar on “wireless networks” for Third Year Students of IT Department in association with ISTE.	Resource Persons : Kalvi institute of Technology and Research
+	
+01-09-2015
+Dr.N.Balaji HOD/IT	“Workshop on BIG DATA ANALYTICS” for IV year students (70 Students) of IT department in association with IIP Cell.	Resource Person :Mr.G.S.Raman, ASP/KLNCIT
+	
+08-08-2015
+Mr.S.Ilankumaran,ASP/IT	Short Term course
+“Technologies for Software development - VI” for II year students (37 Students) of IT department in association with IE Chapter.	Resource Person: IT Department students
+	
+29.07.2015 – 04.09.2015(60 Hours)
+Dr.N.Balaji HOD/IT	“Guest lecture on PDS-II” for second year students (65 students) of IT department sponsored by IIP Cell. Date:25.07.15	Resource Person :Mr.P.Prasanna, AP/TCE
+	
+25-07-2015
+Dr.N.Balaji HOD/IT	“Digital India Week” for all students of IT Department	Resource Person :Dr.N.Balaji, HOD/IT.
+	
+07-07-2015
+Dr.N.Balaji HOD/IT	“Java Programming” for IT department students in association with ISTE Chapter	Resource Person :Mr.Rajendran, CEO/Silicon Technology.
+	
+08-06-2015 to 19-06-2015
+
+
+Organized Events 2014 - 2015
+
+NAME AND DESIGNATION OF THE STAFF
+EVENT
+ORGANIZED
+RESOURCE PERSON/ CHIEF GUEST
+DATE
+Dr.N.Balaji HOD/IT, KLNCE	“Remedial Measures for Harmful Diseases” for Third year students of IT department in association with ISTE.	Resource Person :Dr. V. Suganthi, MBBS, Medical Officer, KLNCE
+	
+18.03.2015
+Dr.N.Balaji HOD/IT, KLNCE	Guest Lecturer on “Micro processor and Micro Controller” for Second year students of IT department.	Resource Person : Dr.K.Hariharan,ASP / TCE.
+	
+14.03.2015
+Dr.N.Balaji HOD/IT, KLNCE	CSR Program on “Maram Valarpom, Manitha Neyam Kappom” for Third Year students of IT department in association with ISTE.	Resource Person : Mr.R.Senthil Kumar,AP/IT
+	
+12.03.2015
+Dr.N.Balaji HOD/IT, KLNCE	Seminar on “ Web Technology” for Third Year Students of IT Department in association with ISTE.	Resource Person : Mr. Munishwaran, Dream Zone.
+	
+11.03.2015
+Dr.N.Balaji HOD/IT, KLNCE	ISTE “Nutritious food for sound mind” for second year students of IT department a Health Awareness Program.	Resource Person : Dr.V.Suganthi, M.B.B.S, Medical Officer, KLNCE
+	
+10.03.2015
+Dr.N.Balaji HOD/IT, KLNCE	Corporate Social Response (CSR): Lecture on “Computer Networks” for K.L.N Polytechnic students and visit of laboratory.	Lecturer given by : Dr.N.Balaji, HOD/IT
+	
+09.03.2015&17.03.2015
+Dr.N.Balaji HOD/IT, KLNCE	“Entrepreneurship Awareness Programme” for final year students of IT department in association with ISTE.	Resource Person : Mr. Jeya Kumar, Entrepreneurship Consultant, Tamil nadu Council for Enterprise Development, Madurai.
+	
+09.03.2015
+S.Ilankumaran, ASP / IT.	Challenger’s fest 15 Events: Code debugging, quiz, multimedia and web design contest.	Chief Guest : Dr.A.V.Ramprasad, Principal / KLNCE
+No. of participants: 46
+	
+06.03.2015
+Dr.N.Balaji HOD/IT, KLNCE	Lecture on “Internet of Things – (IOT)” for Final Year students of IT department students in association with ISTE.	Resource Person : Dr.P.Ganesh Kumar, Prof / IT, KLNCE
+	
+05.03.2015
+Dr.N.Balaji HOD/IT, KLNCE	“Human Value and Professional Ethics” for Third Year IT Department Students in association with IIPC, KLNCE.	Resource Person : Prof. K. Sornalatha, Department of Tamil, WAKF Board College.
+	
+27.02.2015
+Dr.N.Balaji HOD/IT, KLNCE	Seminar on “ Web Design” for Third Year Students of IT Department in association with ISTE.	Resource Person : R.Abirami, Dream Zone.
+	
+20.02.2015
+Dr.N.Balaji, HOD/IT	Founders Day celebration, “Scope of Engineering Disciplines and Latest Trends in Information Technology” For Higher Secondary Girls of Sourashtra Girls Hr. Sec. School, Anupanadi, Madurai	-
+02.01.2015
+
+Dr.N.Balaji, HOD/IT	IIPC sponsored two days Workshop on “Hands-on Session on 8086 Microprocessor” for second year students of Information Technology (58 Students)	Resource Person : Dr.K.Hariharan, ASP/TCE
+23.01.2015 & 24.01.2015
+
+Dr.N.Balaji HOD/IT	“Students Morale Enhancement Program” Lecture, for III year A section (35 Students) of IT department.	Resource Person : Dr.Gomathi, Counselor
+	
+10.02.2015
+Dr.N.Balaji HOD/IT,
+Ms.M.N.Saroja AP/IT.	Guest Lecturer on “ System Software” for Third year students IT department	Resource Person :Ms.R.Leenasri, AP,TCE.
+	
+16.10.2014
+IT Department Staff and Student	SYMPOSIUM : CLUSITER '14	Resource Person :Mr.V,Pari,Consultant-Solutions Architect, TCS,Chennai.
+12.09.2014
+
+Dr.N.Balaji HOD/IT,
+Mr.S.Ramesh AP/IT	One day seminar on Computer networks for III year IT department students	Resource Person :Mr.P.Thiyagarajan and Mr.S.Sridharan,Elysium Technologies.
+	
+03.09.2014
+Dr.N.Balaji HOD/IT,
+Ms.S.Prabavathy Ap(Sr.Gr) / IT	Guest Lecturer on DBMS	Resource Person :Ms.B.Subbulakshmi, AP, TCE.
+	
+20.08.2014
+Mr.S.Ilankumaran ASP /IT,
+Mr.L.R.J.Karthik AP / IT.	Short term Development course	“Technologies for software Development” for IT students
+	
+09.07.2014 to 30.08.2014
+Mrs.J.S.KANCHANA ASP/ IT & Mr.S.ILANKUMARAN ASP/ IT	College to Corporate for final year students (96 students)	Resource Person : ALUMINUS of it department
+	
+26.07.2014
+Dr.N. Balaji, HOD	Anti – ragging Awareness all department senior students	Organized by: Dr.N.Balaji HOD/ IT
+	
+26.07.2014
+Dr.N. Balaji, HOD	Guest lecture on “Programming and Data Structure” for Second Year (69 students)	Resource Person : Mr S.PRASANNA,AP/ TCE
+	
+26.7.2014
+Dr.N. Balaji, HOD	Guest lecture on “corporate networking” for M.E Students (15 students)	Resource Person : Mr. Pandian, Pandian system solution
+	
+10.7.2014
+Dr.N.Balaji, HOD	JAVA PROGRAMMING  for Third Year Students (63 students)	Resource Person : Mr.Rajenderan,  CEO / silicon technologies madurai
+	
+07.07.2014 – 17.07.2014
+
+Organized Events 2013 - 2014
+
+NAME AND DESIGNATION OF THE STAFF
+EVENT
+ORGANIZED
+RESOURCE PERSON/ CHIEF GUEST
+DATE
+Dr.N.Balaji,HOD	Guest Lecture on “Network Protocol and Security Implementation” for  M.E Students	Resource Person : Mr.C.Namasivayam M.E(Network Engg), Dhanalakshmi Srinivasan Engg. College
+	22.04.2014
+Dr.N.Balaji,HOD	Guest Lecture on
+“Micro processor and Micro Controller”  for Second Year Students	Resource Person : Dr.M.Saravanan EEE/TCE
+	04.04.2014
+Mr.R.Srikkanthan AP2 & Mr.R.Kishore AP2	“Challengers Fest ’14"	Organized by: IT Final and Third Year Students
+	25.01.2014
+Mr.A.Selvaraj AP(Sr.Gr) & Mr.R.Srikkanthan AP2	SIG Web Technology organized “Admob Challenge Fest’14”	Resource Person : IT Final and Third Year Students
+	17.01.2014 & 18.01.2014
+Dr.N. Balaji,HOD	Founders Day Celebration		08.01.2014
+Dr.N. Balaji,HOD	Guest Lecture on “Thread level Parallelism in Multicore architecture”	Resource Person : Dr.P.Cithra, Professor, CSE, TCE.
+	22.11.2013
+S.ILANKUMARAN,Associate Professor,L.R.J. KARTHIK ,Assistant Professor	Short term course on “Technologies for Software Development - IV”	Chief Guest:Dr.A.V.Ram prasad, principal/KLNCE
+	12.10.2013
+Dr.N. Balaji,HOD/IT	One day workshop on NPTEL Tutorial	Resource Person:Mr.Balaraju Kondaveeti,IIT Madras
+	09.10.2013
+A.SELVARAJ, Assistant Professor 2	Swim in C	Resource Person:VenkataKrishnan
+(Google Search Technology) - Final year Student
+	05.10.2013
+A.SELVARAJ, Assistant Professor 2	Workshop on "Google Open House" on the basis of Google Student Ambassador Program	Resource Person: Prasanna Vijayan (Loon for ALL, Blogger, Google Maps) - Final year Student
+VenkataKrishnan (Google Search Technology) - Final year Student
+Siva Prasath (Gmail) - Final Year Student
+Prasanna Vj (Google+) - 3rd year Student
+	31.08.2013
+M.SATHEESH KUMAR, Assistant Professor.
+S.PRABAVATHY, Assistant Professor.	One day Workshop on "Android with Robotics" for final Year Students	Resource Person: Mr.C.Ranjith Kumar , Star Technology	14.08.2013
+M.SATHEESH KUMAR, Assistant Professor.	One Day Awareness workshop on NPTEL	Resource Person Mr.Nizer Ahamed,Classle-Training Manager	08.08.2013
+S.ILANKUMARAN,Associate Professor
+L.R.J. KARTHIK ,Assistant Professor	Short term course on “Technologies for Software Development - IV”	Resource Person :IT Students	05.08.2013
+R. SRIKKANTHAN ,Assistant Professor	Spoken tutorial Workshop	“C and C++” for Second Year Students – Online Workshop In Association with IIT Bombay 	31.07.2013
+R. SRIKKANTHAN ,Assistant Professor
+L.R.J. KARTHIK ,Assistant Professor	Workshop on “Web Technology and Web Based animation”	Resource Person from Dreamzone Pvt Ltd.	31.07.2013
+
+Organized Events 2012 - 2013
+
+
+Founder’s Day Celebration (11.01.13) prize distribution for school children’s
+NAME AND DESIGNATION OF THE STAFF
+EVENT
+ORGANIZED
+RESOURCE PERSON/ CHIEF GUEST
+DATE
+Mr.G.Ramesh,Prof/IT	NS – 2 Simulation Tool	K.Sunderesh CEO/Ellisium Technology	20.01.13
+Mrs.M.Jothi, ASP1/IT
+Mrs.P.JeyaDurga,AP1/IT
+Ms.B.Chandra, AP2/IT	One day workshop on Graphics and multimedia	Mr.S.Boopalan Project Head / Dream Zone Pvt Ltd.	15.02.13
+Dr.N. Balaji, HOD/IT	Receivers operating system characteristic	Dr.P.Venkat Krishnan Prof/ECE , Vickram College of Engg.	11.01.13
+R.Srikkanthan AP2/IT	One day workshop on Ubuntu for all	III Year and IV Year Students.
+	02.02.13
+Dr.N. Balaji, HOD/IT
+Mrs.J.S.Kanchana, ASP1/IT
+Mr.S.Ilankumaran, ASP1/IT
+Mr.S.Ilangovan,ASP1/IT	One day seminar on veka Tool	Ms.Srividhya Project Leader/ Ellisium Technology.	06.03.13
+Dr.N. Balaji, HOD/IT	Guest lecture on Micro Controller	Dr.M.Saravanan EEE/TCE	11.04.13
+Dr.N. Balaji, HOD/IT	Seminar on “Building Enterprise cloud – Amazon Public Cloud”	Mr.G.S.Raman, ASP/KLNCIT	12.07.13
+
+Organized Events - 2012
+
+Pudhu vazhvu project "Counselling for rural students regarding Engineering Collges selection,
+Branches available and their scope” by Dr.N.Balaji(17.07.12)
+
+NAME AND DESIGNATION OF THE STAFF
+EVENT
+ORGANIZED
+RESOURCE PERSON/ CHIEF GUEST
+DATE
+Dr.N. Balaji,HOD/IT	Special Interest Group(SIG) Inauguration	Dr.A.V.RamprasadSIG Inaguration	17/08/12
+IIT -BOMBAY- "Spoken Tutorial Workshop"	Mr.Mohamed Kazim,Project Officer,
+Spoken Tutorial Team IIT-BOMBAY	05/09/12
+Dr.N. Balaji, HOD/IT
+Mrs.J.S.Kanchana, ASP1/IT
+Mr.S.Ilankumaran, ASP1/IT
+Mr.S.Ilangovan,ASP1/IT	DBMS SIG Guest lecture "Data Base and Data Mining"	Dr. Appavu @ balamurugan ,Professor & Research Coordinator,
+PG ECE /KLNCIT.	17/09/12
+Mrs.M.Jothi, ASP1/IT
+Mrs.P.JeyaDurga,AP1/IT
+Ms.B.Chandra, AP2/IT	DIP , Graphics & Multimedia SIG Workshop	Dr.S.Md Manzoor Roomi AP/TCE
+Mr.Sundaraman, Branch Head
+ARENA Animation, Madurai
+Release of Department Newsletter “i'STORM “
+	13/10/12
+Mrs.M.Raghini, AP2/IT
+Mr.A.Selvaraj, AP2/IT
+Mr.S.Ramesh, AP2/IT	Computer Networks SIG- Seminar	Dr.P.Ganesh Kumar, Professor/CSE/KLNCE	31/08/12
+Mr.M.SatheeshKumar, AP2/IT
+Mrs.S.Prabavathy, AP2/IT	Mobile Computing SIG- Workshop on Mobile & Web Services Technologies	Mr.C.Ranjith Kumar, Marketing Head,
+Star Technologies, Madurai	18/09/12
+Ms.M.Ishwarya devi, AP2/IT
+Mrs.S.Amudha Ap2/IT	Network Security SIG-Seminar	Dr.Amudha Prabakaran,  Asso.Prof, KLNCIT	18/09/12
+Mr.S.Ilankumaran, ASP1/IT
+Mr.L.R.J.Karthick, AP1/IT	Short Term Course on "Technologies for Software Development-III"	Final Year IT and Third Year IT Students	60 Hours
+08/08/12 to
+11/10/12
+Dr.N. Balaji, HOD/IT	Seminar on "Know Your Computer"	Mr.L.Murali (Technical Expert-CIICP) & Mr.Kannan (Lap top service Enggr)	07/12/12
+
+Mr. Marc Cantelmo, SMTS of Verizonm, USA delivered a seminar on "Recent Trends in Information Technology – A special note on Cloud Computing" at the IBM Center of Excellence Labs, hosted by the Department of Information Technology along with the MCA department, K.L.N. College of Engineering, Madurai on May 21, 2012. Dr.A.V. Ram Prasad, the Principal of the Institute welcomed Mr.Marc Cantelmo, followed by the guest introductory speech by Dr.N.Balaji, the Head of the IT Department. The seminar was felicitated by the President Shri.K.N.K.Ganesh and Joint Secretary Shri. G.R.Radha Krishnan. The faculty members from the allied departments like CSE, EEE, ECE and the PG students attended the seminar.
+
+Mr. Marc Cantelmo possess vivid experience in Linux System administration and in Cloud Computing for more than 15 years. He shared his ideas on the recent developments in Cloud Computing area. He made a mention that the applications of cloud computing are practically limitless. Taking Cloud to education, a cloud environment may be setup for effective knowledge sharing and teaching which serves to be one of the best repaying investments. Any field – Health Care, Research, IT industry, Business, Backup Services, Banking – Cloud comes for the tech based infrastructure support. He then concluded the seminar after a vibrant Question-Answer session which was very fruitful. The seminar ended up well after the Vote of Thanks by Faculty Development Forum in-Charge Prof. A. Kannan of MCA department. Summarily the seminar enlightened the audience group and showed positive initiatives.
+
+Experts are
+
+Mr.Marc Cantelmo - Senior Manager-telecomm services-Verizon-USA
+Mr.Jyothivel Shivan - Technical lead-Verizon-USA
+Mr.Vamsi - Senior Tech lead
+Photo1	Photo2
+Photo1	Photo2
+Photo1	Photo2
+
+Photo1	Photo2
+Department of IT organized an one day Staff Development Program on "Algorithms in Research" exclusively meant for those who want to or pursuing research in any discipline. The program was conducted by Dr Ruppa K Thulasiram and Dr Parimala Thulasiraman, Associate Professors of Manitoba University, Canada on 6th July 2011 in IT WiFi Lab.
+
+Photo1	Photo2
+
+Department of IT organized "8th Ubuntu For All" a FOSS workshop for the students of all the departments both CSI members and non-members as a prelude to the Welcome Function for the New Members of KLNCE-CSI-SB. The workshop was attended by 135 students from all the engineering departments. Prof. R.T.Sakthidaran, Prof. G.Ramesh, Mrs. S.Amudha and Mrs. M.Ragini of IT. The program involved creating awareness on FOSS, Ubuntu OS, GSS, MySQL and BOUML among the students. The program was conducted in FOSS Lab on 5th July 2011 at IT FOSS Lab.
+
+Photo1	Photo2
+
+Photo1	Photo2
+Department of IT organized a “Welcome Function” for the "New Student Members" of KLNCE-CSI-SB on 5th July 2011 at IT FOSS Lab. The function was attended by all the 131 new student members of CSI from all the departments. President Shri K.N.K.Ganesh and Principal Dr A.V.Ramprasad graced the occassion.
+
+Photo1	Photo2
+
+CSI-Students’ Chapter - REPUBLIC DAY CELEBRATION on 31-01-2011
+
+Photo1	Photo2
+One day workshop was organized by Dept. of IT jointly with Dept. of MBA on 24-01-2011 at FOSS Lab of IT in KLNCE. The Chief Guest was Dr. Ruppa K. Thulasiram, Associate Professor, Dept. of Computer Science, University of Manitoba, Winnipeg, Canada. The sessions were handled by Dr. Ruppa K. Thulasiram and Dr. Parimala Thulasiraman, Associate Professor, Dept. of Computer Science, University of Manitoba, Winnipeg, Canada. The program was attended by staff and students of MBA, IT and CSE from different colleges.
+
+Photo1	Photo2
+
+Organized Events - 2010-2011
+TITLE
+SPONSORS
+Co-Ordinators
+DATE
+Resource Person
+Participants
+No.of participants
+Workshop on “Developing skills in C”	----	Prof. R.T.Sakthidaran, HOD/IT Mr.G.Ramesh, ASP1/IT	2.08.10 to 06.08.10	Mr.G.Ramesh, ASP1/IT	II year IT Students	17 Students
+Workshop on “Core JAVA”	--------	Prof. R.T.Sakthidaran, HOD/IT,
+Ms.S.Amutha, AP1/IT	05.08.10 to 06.08.10	Mr.G.Ramesh, ASP1/IT
+Mrs. J.S.Kanchana, ASP1/IT
+Mr. M. Satheesh kumar, AP1/IT
+Ms.S.Amutha, AP1/IT	II & III year IT Students	24 Students
+7th Ubuntu for all	-----	Prof. R.T.Sakthidaran, HOD/IT,
+Mr. M. Satheesh kumar, AP1/IT	27.08.10	Prof. R.T.Sakthidaran(Dean Academic) HOD/IT,  	II  & III year students.	73 participants.
+Workshop on “Web Development”	---------	Prof. R.T.Sakthidaran, HOD/IT	27.09.10 to 08.10.10	IV year Students	II & III year IT Students	17 Students
+Seminar on “Cloud Computing”	-------	Prof. R.T.Sakthidaran, HOD/IT, Mrs.M.Raghini, AP2/IT	28.09.10	Mrs.M.Raghini, AP2/IT	III year IT Students	40 Students
+Workshop on “J2EE & Best Practices in JAVA Program”	ICTACT	Prof. R.T.Sakthidaran, HOD/IT
+Mrs. S.Amutha ,AP1/IT
+Mr, M.Satheesh Kumar, AP1/IT	11.08.10 to 19.08.10	Mr.Aswin, Trainer, CTS
+Mr.Venkatesh, Trainer, ICTACT	Other College Staffs and Staffs of KLNCE	36 participants.
+FDP on “Computational Finance and Scientific Computing”	 	Prof. R.T.Sakthidaran, HOD/IT	24.01.2011	Dr. Ruppa K.Thulasiram,
+Dr. Parimala Thulasiram,
+Asst Prof., Department of Computer science, Manitoba University, Cananda.	MBA Faculties from other Colleges	16 Participants
+Workshop on “Software Development”	-------	Prof. R.T.Sakthidaran, HOD/IT,
+Mr. M. Satheesh kumar, AP1/IT	17.2.2011 to 30.03.2011	IV year Students	II and III year Students	24 Students
+Workshop on “Cyber Security” CSI Students National Convention	-------	Prof. R.T.Sakthidaran, HOD/IT	4.03.2011	Mr.R.Ramamurthy, Founder Chairman, Cyber Society of India, Chennai.
+Mr.R.Grace Kumar, Head, IT InfraStructure , CTS, Bangaloru.
+Mr.B.Muruganandham, Advocate & Notary, High Court, Madurai.
+Prof. R.T.Sakthidaran, HOD/IT	Students from other Colleges	241 participants.
+FDP on “Research Methodologies in Data Mining”	Anna University,  Madurai.	Prof. R.T.Sakthidaran, HOD/IT,
+Mrs.J.S.Kanachana, ASP1/IT	24.03.2011 to 25.03.2011	Dr.S.Sujatha, Prof. HOD/MCA, Anna University, Trichy,
+Dr.C.Daisy, AP(SrGr), CSE, TCE, Madurai.
+Dr.M.Indra Devi, AP(SrGr)/IT, TCE, Madurai.
+Dr.S.Appavu @ Balamurugan, AP(SrGr)/IT, TCE, Madurai.	Faculties  from other Colleges and Students from KLNCE	53 Participants
+Republic Day Celebration	-------	Prof. R.T. Sakthidaran, HOD/IT	31/01/2011	Shri. S. P. Srinivasan, Rtd Theater Artist, Gandhigram	Students from KLNCE	120
+8th Ubuntu For All	------	Prof. R.T. Sakthidaran, HOD/IT, Mr. M.Satheesh Kumar, AP1	05/07/2011	Prof. R.T.Sakthidaran(Dean Academic) HOD/IT,
+Mr.S.Ilankumaran,
+Ms.M.Raghini	I yr Students from All Dept	135
+Evolutionary Algorithms in Research	------	Prof. R.T. Sakthidaran, HOD/IT,	06/07/2011	Dr. Ruppa K. Thulasiram &
+Dr. Parimala Thulasiraman,  Associate Professor,   University of Manitoba, Canada.,	KLNCE Staff and Students	27
+PHP course	---------	Prof. R.T. Sakthidaran, HOD/IT,
+Mr. S.Ilankumaran
+Mr. L.R.J. Karthick	9-9-11 to
+22-11-11	III yr Students	II Yr Students	22
+
+Organized Events - 2008-2009
+SL.NO
+DATE
+NO OF DAYS
+EVENT TITLE
+Co ordinator
+NO OF PARTICIPANTS
+VENUE
+Under the title
+Details of Resource Person
+Staff incharge
+1	
+2/4/08
+1
+CSI Inauguration
+Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+67
+Video Library	CSI	Prof. N. Ramanathan, Director(Education), CSI.	Mr.M.Satheesh Kumar L/IT
+2
+27/6/08
+1
+Programming Contest
+Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+34
+IT Lab & IT- Project Lab	CSI	Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	Mr.M.Satheesh Kumar L/IT
+3
+30/6/08
+1
+Linux Awareness
+Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+81
+Video Library	CSI	Mr.G.S. Hariharan  (2008 Batch- IT student )                 Mr.T.S Vishnu Kumar  (2008 Batch-IT student)             Mr.R.Shanmuga Sundaram (2008 Batch-IT student)      Mr.K.S Shantha Kumar (2008 Batch-IT student)                                        	Mr.M.Satheesh Kumar L/IT
+4
+18/7/08
+1
+Storage Technologies
+Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+60
+PG Conference Hall	CSI	Mr. Rajesh. R. Nambiar,    Implementation Manager – EMC2 Academy Program.	Mr.M.Satheesh Kumar L/IT
+5
+23/7/08
+1
+Programming Contest
+Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+30
+IT Lab & IT- Project Lab	CSI	Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	Mr.M.Satheesh Kumar L/IT
+6
+24/7/08
+1
+Linux Awareness Program
+Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+110
+Video Library	CSI	Dr.Prabhakar Mateti, IEEE	Mr.M.Satheesh Kumar L/IT
+7
+5/8/08
+1
+Behind the Scene
+Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+90
+Video Library	CSI	Ms.Sudhishna Sendhilvelan  ( 2011 Batch-  IT student )	Mr.M.Satheesh Kumar L/IT
+8
+11/08/08         to 30/09/08
+45 hours
+Information Storage Management
+Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+42
+IT Lab & IT- Project Lab	IT-DEPT	Prof.R.T.Sakthidaran,    Dean Academic, HOD/IT, KLNCE                Mr.S.Ilangovan, SGL/IT,KLNCE                                   Ms.K.Suveetha, Lect/IT, KLNCE       Mrs.P.Jeyadurga,	Mr.M.Satheesh Kumar L/IT
+9
+26/8/08
+1
+Presentation Skill-Break the Ice
+Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+45
+Video Library	CSI	Dr. Jothi Murugan (Assistant Professor, MBA Department),
+Mr. Bala Senthil (Senior Lecturer, MBA Department),
+Mrs. Raghini (Lecturer, IT Department)	Mr.M.Satheesh Kumar L/IT
+10
+1/9/08
+1
+Programming Contest
+Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+42
+IT Lab & IT- Project Lab	CSI	Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	Mr.M.Satheesh Kumar L/IT
+11
+18/9/08
+1
+DB2-MYSQL Workshop
+Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+67
+Video Library	CSI	Mr.Mohammed Daulga    (2008 Batch- IT student )                   Mr.Vasudevan.V.S.  (2008 Batch- IT student ) 	Mr.M.Satheesh Kumar L/IT
+12
+30/9/08
+1
+Multimedia Contest
+Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+8
+TPO	CSI	Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	Mr.M.Satheesh Kumar L/IT
+13
+19/12/08
+1
+R&D and International Publication
+Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+53
+PG Conference Hall	IT-DEPT	Mr.Ruppa K.Thulasiram, Asst. Prof.,                  University of Manitoba,Canada.                                   Prof.R.T.Sakthidaran, Dean Academic,                   HOD/IT, KLNCE.                                 Prof.A.K.S.Sukumaran, Director -MBA	Mrs.J.S. Kanchana  AP/IT        Mr.G.Ramesh               AP/IT
+14
+12/2/09
+1
+Free Open source software workshop(for IT Dept only)
+Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+78
+FOSS LAB	Egle-IT Association	Prof.R.T.Sakthidaran,Dean Academic,HOD/IT,KLNCE        Mr.U.Logesh Chanth (batch:2010-IT student)
+Mr.Abdul Hazeeb(batch:2010-IT student)
+Mr.M.P.Arun Prasath(batch:2010-IT student)
+Ms.R.J.Deepika(batch:2010-IT student)
+Mr. B.Jegan(batch:2010-IT student)
+Mr	Mr.M.Satheesh Kumar L/IT
+15
+13/3/09
+1
+Free Open source software workshop(for  Intra College)
+Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+69 (list)
+FOSS LAB	Eagle-IT Association	Prof.R.T.Sakthidaran, Dean Academic, HOD/IT,KLNCE                                     Mr.S.M.Sivaraman (2010 Batch - IT student)   Mr.U.Logesh Chanth (2010 Batch - IT student)              Mr.A.Abdul Hazeeb(2010 Batch - IT student)         Mr.M.P.Arun Pra	M.Satheesh Kumar
+16
+17/04/09 & 18/04/09
+2
+National Conference WINGS’09 (Wireless Information and Networking in Global Systems)Paper Presented : 24
+Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+60
+PG Conference Hall	IT,CSE and MCA	Mr G Chandrasekaran,  Mr T Thangaraj
+
+Organized Events - 2009-2010
+
+SL.NO
+DATE
+NO OF DAYS
+EVENT TITLE
+Co ordinator
+NO OF PARTICIPANTS
+VENUE
+Under the title
+Details of Resource Person
+Staff incharge
+17
+15/06/09       to 26/06/09
+12
+AICTE Sponsored SDP Program on Storage Technology	Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+22
+FOSS LAB	IT-DEPT	Prof.R.TSakthidaran, Dean(Academic),HOD/IT,KLNCE.     Mr.K.P.Anandaraj,DGM(IT) – TVS Tyres                     Mr.G.S.R.Emil Selvan, Lect/IT,TCE                               Mr.D.PandiDurai, JTO – BSNL                                      Mr.P.Venkatesh,	Mrs.J.S. Kanchana  AP/IT        Mr.G.Ramesh               AP/IT
+18
+14/8/09
+1
+Programming Contest (Round I)	Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+51
+FOSS LAB	CSI	Prof.R.T.Sakthidaran, Dean (Academic) & HOD/IT, KLNCE	Mr.M.Satheesh Kumar L/IT
+19
+21/8/09
+1
+Programming Contest (Round II)	Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+22
+FOSS LAB	CSI	Prof.R.T.Sakthidaran, Dean (Academic) & HOD/IT, KLNCE	Mr.M.Satheesh Kumar L/IT
+21
+28/8/09
+1
+Ubuntu for all Workshop	Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+58
+FOSS LAB	Eagle-IT Association	Prof.R.T.Sakthidaran, Dean (Academic) & HOD/IT, KLNCE	Mr.M.Satheesh Kumar L/IT
+7/9/09
+1
+Poster Designing	Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+13
+CASE TOOLS LAB	CSI	Prof.R.T.Sakthidaran, Dean (Academic) & HOD/IT, KLNCE	Mrs.P.Jeyadurga  L/IT
+22
+16/9/09
+1
+Quiz Contest	Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+12
+FOSS LAB	CSI	Prof.R.T.Sakthidaran, Dean (Academic) & HOD/IT, KLNCE	Mr.S.Ilangovan SGL/IT
+23
+18/9/09
+1
+Ubuntu for all Workshop	Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+36
+FOSS LAB	Eagle-IT Association	Prof.R.T.Sakthidaran, Dean (Academic) & HOD/IT, KLNCE	Mr.M.Satheesh Kumar L/IT
+24
+14/10/09
+1
+Multimedia Contest                            (8  teams participate)	Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+18
+FOSS LAB	CSI	Prof.R.T.Sakthidaran, Dean (Academic) & HOD/IT, KLNCE	Mr.M.Satheesh Kumar L/IT
+25
+14/10/09
+1
+Opportunities in core / Engineering / Industry	Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+120
+PG Conference Hall	CSI	Mr.P.K. Madappa M.D. MACMET	Mr.G.Ramesh  AP/IT
+26
+23/12/09
+1
+Bharathiars' Birth Day Celebration	Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+93
+FOSS LAB	CSI	Mr.S.Pazhani Kumar, (A.P),Govt.Arts College, melur	Mr.M.Satheesh Kumar L/IT
+27
+11/01/10
+60 hours
+OCA certification	Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+21
+CASE TOOLS LAB	IT – Dept	Mrs.J.S.Kanchana  Mrs.P.Jeya Durga , Mr.S.Ilangkumaran Mrs. M.Raghini Mrs. Prabavathi Mrs.S.Amutha Mr.L.R.J.Karthik	Mrs.J.S.Kanchana Mrs.Prabavathi
+27
+5/2/10
+1
+Ubuntu for all Workshop	Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+39
+FOSS LAB	Egle-IT Association	Prof.R.T.Sakthidaran, Dean (Academic) & HOD/IT, KLNCE	Mr.M.Satheesh Kumar L/IT
+28
+16/2/10
+1
+MOU with QuteSys	Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+46
+FOSS LAB	IT – Dept	Mr. Rajendra Menon,Chief Guest,Co-Founder,President  &  Country Head	Mr.M.Satheesh Kumar L/IT
+29
+2/3/10
+1
+Ubuntu for all Workshop for staff	Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+37
+FOSS LAB	IT – Dept	Prof.R.T.Sakthidaran, Dean (Academic) & HOD/IT, KLNCE	Mr.M.Satheesh Kumar L/IT
+30
+5/3/10
+1
+Global Warming	Prof.R.T.Sakthidaran Dean(Academic)&HOD-IT	
+90
+FOSS LAB	CSI	Mr. K.S. Sathis kumar (2012 Batch -IT student ) Ms.S.Kavitha  (2012 Batch -IT student )      Ms.V.Dhivya (2012 Batch -IT student )             Ms.K.Dhivya (2012 Batch -IT student ) Ms.T.G.Sreedevi  (2012 Batch -IT student )	Mrs.D.SheebaRani L/IT
+
+
+Spoken Tutorial Workshop :
+
+
+The Spoken Tutorial project is the initiative of the ‘Talk to a Teacher’ activity of the National Mission on Education through Information and Communication Technology (ICT), launched by the Ministry of Human Resources and Development, Government of India. The Spoken Tutorial project is being developed by IIT Bombay for MHRD, GOI. Our College has been honoured as a Resource Centre for this project and our department is conducting various workshops and Online Tests  under this project.
+Snapshots of "Short Term Course on Software Development" - 21.02.2011
+Snapshots of One Day Workshop On R & D and International Publication [19-12-2008]
+
+
+
+Patent details
+Applicant
+PATENT TITLE
+APPLICATION NO
+DATE
+PATENT Publisher
+Dr.G.Ramesh
+Professor	A DEVICE FOR REAPING FRUIT ON A TREE	202041006805	17/02/2020 22/01/2021	Intellectual Property India
+Dr.G.Ramesh Professor	Hybrid Micro Grid Topology System for Rural Area	202241025614	02-05-2022 13-05-2022	Intellectual Property India
+Mr. V.Aravinda Rajan
+Assistant Professor	A Blockchain Based System
+for Multimedia Data
+Processing in IOTHealthcare	202231021404	10-04-2022
+06-05-2022	Intellectual Property India
+Mr. V.Aravinda Rajan
+Assistant Professor	New System for Faceprint
+Generation using IOT	202041055664 A	22-12-2020	Intellectual Property India
+
+S.No
+Patent Title
+Publication No/Application No& Date
+Publication Type
+Patent No
+Applicant
+1
+IoT based water fertigation system and method thereof	  201741041658A
+21-11-2017	Application
+JNL Pub Date :1-12-2017	-	 P.Ganesh Kumar
+As a Co-Inventor the following Patents which were granted by State Intellectual Property Office (SIPO), China also cited in Espacenet(European Patent office)
+2
+Method for constructing K12 education knowledge graph based on DeepDive technology	CN111061884A
+2019-11-14	Published as a Invention Patent by SIPO, China	-	 Linyi Tuopu Network Co., Ltd.
+3
+On-line updating method of test question bank based on automatic duplicate removal	CN111125443A
+2019-11-14	Published as a Invention Patent by SIPO, China	-	 Linyi Tuopu Network Co., Ltd.
+4
+Method for automatically calibrating test question knowledge points	CN111126051A
+2019-11-14	Published as a Invention Patent by SIPO, China	-	 Linyi Tuopu Network Co., Ltd.
+5
+Computerized self-adaptive test method based on cognitive diagnosis	CN111460128A
+2019-11-14	Published as a Invention Patent by SIPO, China	-	 Linyi Tuopu Network Co., Ltd.
+6
+Hand-held operation terminal based on smart classroom	CN202011521345.3
+2021-04-16	Published as a Invention Patent by SIPO, China	-	 Linyi Tuopu Network Co., Ltd.
+7
+A Method of Mathematical Symbol Recognition Based on Contour Technology	CN201911113457.2
+2021-05-14	Published as a Invention Patent by SIPO, China	-	 Linyi Tuopu Network Co., Ltd.
+8
+A teaching platform based on smart classroom	CN202110491863.3
+2021-07-30	Published as a Invention Patent by SIPO, China	-	 Linyi Tuopu Network Co., Ltd.
+9
+A smart classroom teaching aid system	CN202110609347.6
+2021-08-06     	Published as a Invention Patent by SIPO, China	-	 Linyi Tuopu Network Co., Ltd.
+S.No
+Patent Title
+Publication No/Application No & Date
+Publication Type
+Patent No
+Applicant
+1
+Data Sharing Control device and system with multiple communication protocol interfaces	CN203289478 U
+13-11-2013	Granted as a Utility Patent by SIPO, China	ZL201320331495.7	Dr. P. Ganesh Kumar
+2
+Data Sharing Control device, system  and method with various types of  communication protocol interfaces	CN103338189 A
+16-07-2014	Granted as a Invention Patent by SIPO, China	ZL201310227193.8	Dr. P. Ganesh Kumar
+3
+Data having plurality of communication protocol of the interface sharing control method	CN103338189 B
+16-07-2014	Granted as a Invention Patent by SIPO, China	ZL201310227493.8	Dr. P. Ganesh Kumar
+4
+Data Sharing Control device, system  and method with various types of  communication protocol interfaces	CN103338189 A
+16-07-2014	Granted as a Invention Patent by SIPO, China	ZL201310227193.8	Dr. P. Ganesh Kumar
+5
+Data having plurality of communication protocol of the interface sharing control method	CN103338189 B
+16-07-2014	Granted as a Invention Patent by SIPO, China	ZL201310227493.8	Dr. P. Ganesh Kumar
+
+
+
+
+Sl.No.	Name	Designation	Qualification	Date of Joining	Exp. (Y.M)	
+1	DR. P. GANESH KUMAR
+[10509005]
+	Professor & Head	B.E.(I&C), M.E.(APPL.ELECS.), PH.D.	26-06-2013	24.8	
+2	DR. G.RAMESH
+[10510004]
+	Professor	B.E. (EEE), M.E. (CSE), PH.D.	04-01-2007	23.11	
+3	DR. S.ILANGOVAN
+[10510008]
+	Professor	B.E.(EEE), M.E.(D.C.N.E.), PH.D.	18-12-2003	22.10	
+4	DR. S. ARIFFA BEGUM
+[10520010]
+	Associate Professor 1	B.SC.(MATHS)., MCA., M.E.(CSE)., PH.D.	20-06-2025	21.0	
+5	SELVARAJ A
+[10530003]
+	Assistant Professor (Sr. Gr.)	B.E. (ECE), M.E.(CSE)	27-12-2004	20.10	
+6	VIJAYASHARMILA S
+[10535038]
+	Assistant Professor 2	B.E.(CSE), M.E.(CSE)(WSN)	30-06-2015	10.4	
+7	SUGANYA RM
+[10535051]
+	Assistant Professor 2	B.E.(CSE), M.E.(CSE)	23-08-2021	4.2	
+8	SUBRAMANIAN PL
+[10535060]
+	Assistant Professor 2	MCA., M.PHIL., M.E.,	09-02-2022	18.2	
+9	RANI K
+[10535062]
+	Assistant Professor 2	B.TECH.(I.T), M.E.(CSE)	15-05-2023	9.11	
+10	NAGANANTHINI T S
+[10535064]
+	Assistant Professor 2	A.M.I.E., M.E.(CSE)	07-08-2023	2.2	
+11	AKILA M
+[10535066]
+	Assistant Professor 2	B.E.(CSE), M.E.(CSE)	03-06-2024	13.0	
+12	NIRMALA DEVI D
+[10535067]
+	Assistant Professor 2	B.E.(CSE), M.E.(CSE)	01-07-2024	11.4	
+13	MEENA M
+[10535068]
+	Assistant Professor 2	DIT., B.TECH.(I.T)., M.E.CSE(WSN)	23-07-2024	1.3	
+14	DHARSHINI M
+[10535069]
+	Assistant Professor 2	B.TECH.(I.T.), M.E.CSE (WSN)	01-08-2024	1.2	
+15	NAGALAKSHMI P
+[10535070]
+	Assistant Professor 2	B.E.(CSE)., M.E.CSE(WSN)	01-09-2024	1.1	
+16	PAVITHRA DEVI R
+[10535071]
+	Assistant Professor 2	B.E.(CSE).,M.E.CSE(WSN).,	28-07-2025	0.3	
+17	STALIN J
+[10535072]
+	Assistant Professor 2	B.TECH,(I.T.), M.TECH.(CSE)	01-09-2025	5.10	
+Supporting Faculty
+Sl.No.	Name	Designation	Qualification	Date of Joining	Exp. (Years)	
+1	SHANTHI N K
+[20539011]
+	Lab Instructor	D.E.C.E., D.C.A.	05-12-2011	31.3	
+2	MADHUMITHA R
+[20545028]
+	Lab Assistant	B.SC. (I.T.), B.LI.SC.	01-06-2023	5.8	
+3	PRIYANKA T B
+[20545032]
+	Lab Assistant	B.COM.,	04-11-2024	5.7	
+
+
+List of candidates admitted in IT department for the year of 2021-2025.
+
+Reg.No.	Name	Quota	Sex	Community	Cut of Mark	State	Parent Yearly Income
+ 	MEENADHARSHINI R S	MINORITY SEAT ACTD CATEGORY III	F	BC	188.67	TAMILNADU	500000.00
+262615	NIVETHA M	GOVT SEAT CATEGORY - I ACTD	F	BC	181.50	TAMIL NADU	400000.00
+250905	AAKASH CHANDAR S	GOVT SEAT CATEGORY - I ACTD	M	BC	178.21	TAMILNADU	485000.00
+210440	CHANDRAPRAKASH K	GOVT SEAT CATEGORY - I ACTD	M	BC	177.81	TAMILNADU	85000.00
+228617	DHARSHINI K	GOVT SEAT CATEGORY - I ACTD	F	BC	177.74	TAMIL NADU	150000.00
+279229	SANJEEV S	GOVT SEAT CATEGORY - I ACTD	M	BC	177.32	TAMIL NADU	0.00
+202068	BALAKUMAR K K	GOVT SEAT CATEGORY - I ACTD	M	BC	177.08	TAMILNADU	120000.00
+227832	KARTHIKEYAN U	GOVT SEAT CATEGORY - I ACTD	M	BC	176.15	TAMIL NADU	1000000.00
+290755	OSONA S R	GOVT SEAT CATEGORY - I ACTD	F	BC	176.01	TAMILNADU	96000.00
+271115	YOHESWARAN R G	GOVT SEAT CATEGORY - I ACTD	M	BC	176.00	TAMIL NADU	150000.00
+260916	SHAFRIK S	GOVT SEAT CATEGORY - I ACTD	M	BC	176.00	TAMIL NADU	700000.00
+283182	SHAMLI S	GOVT SEAT CATEGORY - I ACTD	F	BC	175.71	TAMILNADU	0.00
+244024	BOSHINI T P	GOVT SEAT CATEGORY - I ACTD	F	BC	175.65	TAMILNADU	80000.00
+217746	VAISHNAVI G K	GOVT SEAT CATEGORY - I ACTD	F	BC	175.59	TAMIL NADU	96000.00
+00338128	DHANUSH R	GOVT SEAT CATEGORY - I ACTD	M	MBC	175.57	TAMILNADU	84000.00
+276270	LAKSHMI PRIYA R K	GOVT SEAT CATEGORY - I ACTD	F	BC	175.50	TAMILNADU	50000.00
+00274918	HARSHINI B B	GOVT SEAT CATEGORY - I ACTD	F	BC	175.41	TAMILNADU	120000.00
+303066	DHARANI M Y	GOVT SEAT CATEGORY - I ACTD	F	BC	175.07	TAMIL NADU	60000.00
+268857	SHAMIHA SHERIN M	GOVT SEAT CATEGORY - I ACTD	F	BC	175.06	TAMIL NADU	110000.00
+242978	ISHRATH MASHUDA M	GOVT SEAT CATEGORY - I ACTD	F	BC	175.04	TAMILNADU	150000.00
+239938	VAISHNAVI L G	GOVT SEAT CATEGORY - I ACTD	F	BC	175.00	TAMIL NADU	72000.00
+211176	SHYLA SREE K V	GOVT SEAT CATEGORY - I ACTD	F	BC	174.85	TAMIL NADU	360000.00
+301864	VIMAL R M C	GOVT SEAT CATEGORY - I ACTD	M	BC	174.60	TAMIL NADU	72000.00
+330889	NAGAMMAI S	MANAGEMENT SEAT ACTD CATEGORY III	F	OC	174.59	TAMILNADU	5150000.00
+246145	SANTHOSH E G	GOVT SEAT CATEGORY - I ACTD	M	BC	174.10	TAMIL NADU	72000.00
+216453	VENKATARAMANA K R	GOVT SEAT CATEGORY - I ACTD	M	BC	173.93	TAMILNADU	0.00
+329530	KALAI SELVAN B	GOVT SEAT CATEGORY - I ACTD	M	BC	173.75	TAMIL NADU	72000.00
+221117	SIVAGURU S	GOVT SEAT CATEGORY - I ACTD	M	BC	173.64	TAMILNADU	108000.00
+00296362	PRIYA DHARSHINI L S	GOVT SEAT CATEGORY - I ACTD	F	BC	173.52	TAMIL NADU	72000.00
+229590	PRASANNADEVI A	GOVT SEAT CATEGORY - I ACTD	F	BC	173.45	TAMIL NADU	96000.00
+266522	SAKTHEESWARAN R S M	GOVT SEAT CATEGORY - I ACTD	M	DNC	172.77	TAMIL NADU	72000.00
+224701	RAKSHITHA B	GOVT SEAT CATEGORY - I ACTD	F	DNT	172.44	TAMIL NADU	84000.00
+-	MADHURUSHA V B	MINORITY SEAT ACTD CATEGORY III	F	BC	169.84	TAMILNADU	120000.00
+2110386	AFRA FAREEN A	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	169.64	TAMILNADU	100000.00
+330743	HARINI M BS	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	169.33	TAMILNADU	300000.00
+210958	JONES S	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	169.07	TAMILNADU	50000.00
+215339	KRUTHIGA G	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	167.57	TAMILNADU	1100000.00
+327507	SAMEERKHAN S	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	166.50	TAMILNADU	150000.00
+229224	ARIHARARAJ G M	GOVT SEAT CATEGORY - I ACTD	M	DNC	166.25	TAMIL NADU	86000.00
+ 	SANKAVI S R	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	165.71	TAMILNADU	200000.00
+212844	SUKI K	GOVT SEAT CATEGORY - I ACTD	F	DNC	165.60	TAMILNADU	84000.00
+ 	VENGATA SUBIRAMANI K S	MINORITY SEAT ACTD CATEGORY III	M	BC	165.41	TAMILNADU	120000.00
+-	MOHAMED IRFAN M	MANAGEMENT SEAT ACTD CATEGORY III	M	BCM	164.26	TAMIL NADU	72000.00
+-	SASTHA C A	MINORITY SEAT ACTD CATEGORY III	M	BC	163.67	TAMILNADU	100000.00
+-	AATHI SANKAR T	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	163.28	TAMILNADU	180000.00
+-	MADHAN C	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	163.16	TAMILNADU	250000.00
+6210909	HARINI K	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	163.00	TAMILNADU	500000.00
+6122512	HARINI S	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	161.43	TAMILNADU	100000.00
+-	VALLIMAYIL R	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	160.27	TAMILNADU	200000.00
+-	AHMED FAIZAL S A	MANAGEMENT SEAT ACTD CATEGORY III	M	BCM	160.13	TAMILNDU	84000.00
+ 	PONSWETHA M	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	160.00	TAMILNADU	60000.00
+ 	VIGNESH R	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	159.61	TAMILNADU	720000.00
+-	DEVADHARSHANA R	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	158.26	TAMILNADU	84000.00
+-	AMJAD I	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	157.74	TAMILNADU	100000.00
+ 	ACHUTHEN K S	MINORITY SEAT ACTD CATEGORY III	M	BC	157.63	TAMILNADU	72000.00
+-	SANTHOSH G	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	157.58	TAMILNADU	96000.00
+258924	ANBARASI K	GOVT SCHOOL STUDENTS ACTD	F	MBC	157.09	TAMILNADU	0.00
+-	SAMEER AHMED KHAN I	MANAGEMENT SEAT ACTD CATEGORY III	M	BCM	157.05	TAMILNADU	400000.00
+ 	RIMSATHHAROON M	MANAGEMENT SEAT ACTD CATEGORY III	M	BCM	156.37	TAMILNADU	500000.00
+6102087	PRAKASH MOORTHY M	MANAGEMENT SEAT ACTD CATEGORY III	M	DNC	156.29	TAMILNADU	72000.00
+ 	SHARMILA B	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	156.02	TAMIL NADU	30000.00
+ 	YOGALAKSHMI V	MANAGEMENT SEAT ACTD CATEGORY III	F	DNC	155.75	TAMILNADU	100000.00
+-	RINDHIA SREE T S	MINORITY SEAT ACTD CATEGORY III	F	BC	154.93	TAMILNADU	120000.00
+ 	IYSHWARYA S	MANAGEMENT SEAT ACTD CATEGORY III	F	OC	154.78	TAMILNADU	1000000.00
+ 	HANISH RAM B	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	154.50	TAMILNADU	100000.00
+327508	SIVA RANJANI S	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	154.00	TAMILNADU	200000.00
+ 	ROHINESH J	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	154.00	TAMIL NADU	0.00
+ 	LALITH KISHORE K	MANAGEMENT SEAT ACTD CATEGORY III	M	MBC	153.84	TAMILNADU	0.00
+-	AAKAASH R S	MINORITY SEAT ACTD CATEGORY III	M	BC	153.61	TAMILNADU	300000.00
+292380	MANGAIYARKARASI M	GOVT SEAT CATEGORY - I ACTD
+Library Books [ Department - IT ]
+
+1	2	3	4	5	6	7	8	9	10	...	>>
+Sl.no.	Accn. No.	Title Name	Edition	Author Name	Publisher Name	Status	Shelf
+1785	00018190	A COURSE IN DIRTRIBUTION THEORY AND APPLICATIONS	ED2ND	RICHARD C LEE WILLIAM M TEPFENHART	PRENTICE HALL OF INDIA P. LTD.	Outside	Outside
+4065	00043418	.NET 3.5 PROGRAMMING COVERING, .NET FRAME WORK, VB2008, C#2008, AND ASP.NET 3.5 BLACK BOOK WITH CD	RP2011	KOGENT LEARNING SOLUTION	DREAM TECH PRESS	Inside	CR/R1/C
+3910	00042042	100 SHELL PROGRAMS IN UNIX	1STED	JAIN SARIKA JAIN SHIVANI	FIREWALL MEDIA	Inside	IT/R8/B
+4426	00046570	1000 + PROBABLE Q & A FOR GENERAL STUDIES PAPER - I 2013 FOR UPSC & STATE CIVILL SERVICES	LAST REVISED ED	GAUTAM NARAYANRAM	UNIQUE PUBLISHERS	Outside	Outside
+1095	00012055	2 COMPLETE HAND BOOK ON COMPUTER PROGRAMMING LABORATORY		SHEELA KUMAR T, SRIDHAR.S.S	ANURADHA PUBLISHERS,	Inside	IT/R/AL13E
+4114	00043467	2.5 G MOBILE NETWORKS : GPRS AND EDGE	2NDRP 2012	KASERA SUMIT NARANG NISHIT PRIYANKA..A.P	TMH	Inside	CR/R21/4
+1110	00012070	2000 SOLVED PROBLEMS IN DISCRETE MATHEMATICS		LIPSCHUTZ LORSLIPSON	MCGRAW HILL	Inside	AE/M/R12/D
+1120	00012080	3D GRAPHICS AND ANIMATION (FROM STARTING UP TO STANDINGOUT WITH C.D)		MARK GIAMBRANO	HIGGINBOTHAMS LIMITED	Outside	Outside
+115	00000125	3D GRAPHICS AND ANIMATION (FROM STARTING UP TO STANDINGOUT WITH C.D)	-	CHAKRABORTY S	TECHMEDIA	Inside	-
+1203	00012163	3D STUDIO MAX 3 FUNDAMENTALS	-	PETERSON	TECHMEDIA	Inside	IT/R/AL12A
+236	00000450	3DS MAX 6 BIBLE (WITH CD)	CD 1 OF 1	MURDOCK.L KELLY	WILEY	Inside	..
+237	00000451	3DS MAX 6 BIBLE (WITH CD)	CD 2 OF 2	MURDOCK.L KELLY	WILEY	Inside	..
+4156	00043971	3DS MAX 8 BIBLE	RP2006	MURDICJ,KELLY L	WILEY INDIA PVT.LTD	Inside	CR/R2/D
+3461	00038396	3DS MAX(R) 2008 IN SIMPLE STEPS	1STED	KOGENT SOLUTIONS INC	DREAMTECH	Inside	 
+3462	00038397	3DS MAX(R) 2008 IN SIMPLE STEPS	1STED	KOGENT SOLUTIONS INC	DREAMTECH	Inside	CR/R1/C
+3463	00038398	3DS MAX(R) 2008 IN SIMPLE STEPS	1STED	KOGENT SOLUTIONS INC	DREAMTECH	Outside	Outside
+4111	00043464	3G NETWORKS ARCHITECTURE, PROTOCOLS AND PROCEDURES BASED ON 3GPP SPECIFICATIONS FOR UMTS WCDMA NETWORKS	8THRP2012	KASERA,SUMIT	TMH	Inside	IT/R/AL12C
+4518	00047703	3G WIRELESS NETWORKS	2ND ED	SMITH,CLINT COTTERS DANIEL	TMH	Outside	Outside
+2548	00028837	802.11 SECURITY	ED1S2002	POTTER,BRUCE FLECK,BOB	O'REILLY (SPD)	Inside	CR/R17/5
+2549	00028838	802.11 WIRELESS NETWORKS: THE DEFINITIVE GUIDE	ED1STRP 04	GAST,MATHEWS	O'REILLY (SPD)	Inside	EX/R21/5
+3206	00033748	A COURSE IN INFORMATION TECHNOLOGY FOR GRADUATES	1ST ED	GOPIKRISHNA M. THANKACHAN SMITHA	NEW AGE INTERNATIONAL (P) LTD, PUBLICATIONS,	Inside	CR/R19/2
+3207	00033749	A COURSE IN INFORMATION TECHNOLOGY FOR GRADUATES	1ST ED	GOPIKRISHNA M. THANKACHAN SMITHA	NEW AGE INTERNATIONAL (P) LTD, PUBLICATIONS,	Inside	CR/R19/1
+3515	00039180	A DISCIPLINE FOR SOFTWARE ENGINEERING	1ST ED	HUMPHREY WATTS S	PEARSON EDUCATION	Outside	Outside
+3516	00039181	A DISCIPLINE FOR SOFTWARE ENGINEERING	1ST ED	HUMPHREY WATTS S	PEARSON EDUCATION	Inside	IT/R13/1
+4237	00044325	A DISCIPLINE FOR SOFTWARE ENGINEERING	7TH IMP2012	HUMPHREY WATTS S ETC.	PEARSON	Inside	IT/R13/1
+1	2	3	4	5	6	7	8	9	10	...	>>
+	F	SC	152.85	TAMIL NADU	60000.00
+ 	NITISH KANNA V	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	151.14	TAMILNADU	300000.00
+ 	AJAYKUMAR M	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	151.14	TAMILNADU	90000.00
+ 	JAYAHARINI P	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	149.00	TAMIL NADU	300000.00
+-	GOSHAN RAJ S	MANAGEMENT SEAT ACTD CATEGORY III	M	DNC	147.78	TAMILNADU	240000.00
+278998	GAYATHRI P	GOVT SCHOOL STUDENTS ACTD	F	MBC	146.61	TAMILNADU	36000.00
+ 	DYANESH S G	MINORITY SEAT ACTD CATEGORY III	M	BC	146.27	TAMILNADU	96000.00
+ 	SABARI VITHYA V	MANAGEMENT SEAT ACTD CATEGORY III	F	DNC	143.81	TAMIL NADU	400000.00
+ 	KUSHAL SINGH J	MANAGEMENT SEAT ACTD CATEGORY III	M	OC	138.50	TAMILNADU	200000.00
+ 	MIRUTHULA U C	MANAGEMENT SEAT ACTD CATEGORY III	F	BC	134.50	TAMILNADU	94000.00
+-	KIRUTHIGA RANI S	MANAGEMENT SEAT ACTD CATEGORY III	F	MBC	134.20	TAMILNADU	180000.00
+-	PRASANNA P	MANAGEMENT SEAT ACTD CATEGORY III	M	BC	129.00	TAMILNADU	400000.00
+-	MANI KANDA RAVI M	MANAGEMENT SEAT ACTD CATEGORY III	M	DNC	122.50	TAMILNADU	300000.00
+
+
+Memorandum of Understanding (MoU) with Multinational Companies:
+SI. No
+Foreign Collaborations
+Academic Year
+1
+Honeywell Technology Solutions, Madurai.	2016-2019
+Extended up to 2024
+2
+MoU – KLNCE and Linyi Top, China.	2019-2024 (5 Years)
+3.
+Prompt Infotech, Coimbatore.	2023-2026 (3 Years)
+
+Foreign Collaborations, if any
+Foreign Collaborations
+Academic Year
+MoU – KLNCE and Infotop, China (5 Years)	
+2019-2020
+2020-2021
+Consultancy activities
+Sl.No
+Foreign Collaborations
+Academic Year
+1
+Honeywell Technology Solutions
+Infotop China	
+2018-2019
+2
+Honeywell Technology Solutions
+Infotop China	
+2019-2020
+3
+Honeywell Technology Solutions	
+2020-2021
+
+
+
