@@ -8,6 +8,10 @@ from langchain_community.llms.fake import FakeListLLM
 from langchain_classic.chains.combine_documents import create_stuff_documents_chain
 from langchain_classic.chains import create_retrieval_chain
 from langchain_openai import ChatOpenAI
+import os
+import dotenv
+dotenv.load_dotenv()
+
 
 
 EMBEDDING_MODEL_NAME = "BAAI/bge-large-en-v1.5"
@@ -22,7 +26,7 @@ def initialize_qwen3_groq_llm():
     No local GPU load — runs fully on Groq's hardware.
     """
     try:
-        GROQ_API_KEY = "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"  # ⚠️ add your key
+        GROQ_API_KEY =  os.getenv("GROQ_API_KEY") # ⚠️ add your key
 
         llm = ChatOpenAI(
             model=LLM_MODEL_NAME,   # Example name; check Groq’s exact model ID via their docs/dashboard
